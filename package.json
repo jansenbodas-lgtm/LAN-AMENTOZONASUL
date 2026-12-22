@@ -1,5 +1,5 @@
 {
-  "name": "lancamentos-zona-sul",
+  "name": "lancamentozonasul",
   "private": true,
   "version": "1.0.0",
   "description": "Portal de lançamentos na Zona Sul do Rio (site estático, sem compilação)",

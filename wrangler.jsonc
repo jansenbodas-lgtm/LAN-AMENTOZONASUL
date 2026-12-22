@@ -1,5 +1,5 @@
 {
-  "name": "lancamentos-zona-sul",
+  "name": "lancamentozonasul",
   "main": "worker.js",
   "compatibility_date": "2025-06-01",
   // Endereço próprio: definir antes de publicar, ex.:

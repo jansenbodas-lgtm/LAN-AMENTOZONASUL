@@ -231,9 +231,9 @@
       <section class="hero${EMPS.length ? "" : " sem-lista"}">
         <div class="wrap hero-grid${mosaic.length ? "" : " hero-solo"}">
           <div class="hero-copy">
-            <span class="eyebrow">Zona Sul do Rio · Lançamentos</span>
+            <span class="eyebrow">Ipanema · Leblon · Zona Sul</span>
             <h1>Sal na pele, sol no corpo, <em>chave na mão.</em></h1>
-            <p class="lede">Morar na Zona Sul é descer para o mar no fim da tarde e voltar com o calor ainda na pele. Investir aqui é ter um pedaço do verão que o mundo inteiro deseja.</p>
+            <p class="lede">Ipanema e Leblon no fim da tarde: o mar logo ali, o corpo ainda quente de sol e a noite inteira pela frente. Para morar ou investir, poucos lugares despertam tanto desejo.</p>
             <p class="lede">${EMPS.length ? "Escolha por bairro, tipologia, preço ou prazo de entrega." : "A seleção de lançamentos está chegando. Conte o que você procura e um consultor responde pelo WhatsApp."}</p>
             <div class="hero-cta">
               ${EMPS.length ? `<a class="btn btn-light" href="#lista" id="heroVer">Ver empreendimentos</a>` : ""}
@@ -246,6 +246,7 @@
             return `<a class="frame f${i + 1}" href="#${esc(m.slug)}" style="--r:${m.r || 0}deg;--d:${7 + (i % 3) * 1.5}s;--delay:${-i * 1.3}s"><img src="${esc(mini(m.src))}" onerror="this.onerror=null;this.src='${esc(m.src)}'" alt="${esc((e.nome || "") + " " + (e.assinatura || ""))}" ${i > 2 ? 'loading="lazy"' : ""}><span>${esc(e.nome || "")}</span></a>`;
           }).join("")}</div>` : ""}
         </div>
+        <span class="foto-cred">Perspectiva ilustrada: LeBleu Signature Studios</span>
       </section>
 
       ${EMPS.length ? `<section class="wrap finder">
@@ -295,14 +296,15 @@
         <p class="note">Valores "a partir de" são referência e podem mudar sem aviso. Imagens ilustrativas.</p>
       </section>` : ""}
       ${depoimentosHTML()}
-      <section class="wrap">
-        <div class="cta-band">
+      <section class="cta-foto">
+        <div class="wrap"><div class="cta-band">
           <div>
             <h2>O próximo verão pode ser na sua varanda.</h2>
             <p>Conte o que você precisa e um consultor monta uma seleção de imóveis na Zona Sul para você.</p>
           </div>
           <button class="btn btn-wa" type="button" data-lead="geral">${ICON.wa} Falar com um consultor</button>
-        </div>
+        </div></div>
+        <span class="foto-cred">Perspectiva ilustrada: LeBleu Signature Studios</span>
       </section>`;
 
     const rerender = () => { const y = window.scrollY; renderHome(); window.scrollTo(0, y); };

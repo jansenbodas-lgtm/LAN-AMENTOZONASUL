@@ -14,38 +14,22 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#0E4B57">
+<meta name="theme-color" content="#FBF3E3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Manrope:wght@400;500;600;700&display=swap">
 <style>
 /* Layout: faixa de busca no topo, resultados em grade; páginas de empreendimento com capa larga + coluna de conteúdo e cartão de contato fixo */
 :root{
-  --bg:#F3F6F5; --surface:#FFFFFF; --surface-2:#E7EEEC;
-  --ink:#0D2A30; --muted:#4F666B; --line:#D3DEDB;
-  --lagoon:#0E6B66; --lagoon-ink:#FFFFFF; --sun:#E9A23B;
+  --bg:#FBF3E3; --surface:#FFFDF8; --surface-2:#F4E7CE;
+  --ink:#0B2E4A; --muted:#4A6274; --line:#E8D9BB;
+  --lagoon:#0C6799; --lagoon-ink:#FFFFFF; --sun:#D98A2B;
   --wa:#137A3C; --wa-ink:#FFFFFF; --danger:#B4232C;
   --f-display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --f-body:"Manrope", "Segoe UI", system-ui, -apple-system, sans-serif;
   --r:14px; --r-sm:9px;
   --shadow:0 1px 2px rgba(13,42,48,.06), 0 8px 24px rgba(13,42,48,.08);
   color-scheme:light;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0B1A1D; --surface:#11262A; --surface-2:#173236;
-  --ink:#E6F0EE; --muted:#9DB4B2; --line:#24423F;
-  --lagoon:#3BB3A9; --lagoon-ink:#04201E; --sun:#F0B556;
-  --wa:#2DBE68; --wa-ink:#03200F; --danger:#F07178;
-  --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
-  color-scheme:dark;
-}}
-:root[data-theme="dark"]{
-  --bg:#0B1A1D; --surface:#11262A; --surface-2:#173236;
-  --ink:#E6F0EE; --muted:#9DB4B2; --line:#24423F;
-  --lagoon:#3BB3A9; --lagoon-ink:#04201E; --sun:#F0B556;
-  --wa:#2DBE68; --wa-ink:#03200F; --danger:#F07178;
-  --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
-  color-scheme:dark;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -632,6 +616,35 @@ footer .jbi{color:var(--muted)}
 .hero h1 em{white-space:nowrap}
 @media (min-width:1000px){.fbar{grid-template-columns:repeat(5,minmax(0,1fr))}.fbtn{padding-inline:8px}}
 .hero-solo .hero-copy{max-width:760px}
+
+/* ===== Tema praia: areia creme, mar em vários azuis, luz de fim de tarde ===== */
+.hero{background:#FDF6E8 url(img/praia/mar.svg) 50% 50%/cover no-repeat;color:var(--ink)}
+.hero::before{content:none}
+.hero .eyebrow{color:#0C6799}
+.hero h1{color:var(--ink)}
+.hero h1 em{color:#0C6799}
+.hero .lede{color:#23465F;font-weight:500}
+.hero-solo .hero-copy{max-width:min(560px,46vw)}
+.hero-solo{min-height:clamp(560px,52vw,760px)}
+.hero-list,.hero-list b{color:var(--ink)}
+.hero .btn-light{background:#0C6799;color:#fff}
+.hero .btn-outline-light{color:var(--ink);border-color:rgba(11,46,74,.45);background:rgba(255,253,248,.7)}
+.sem-lista{margin-bottom:0}
+.sem-lista .hero-grid{padding-bottom:clamp(40px,6vw,80px)}
+.search-panel{box-shadow:0 20px 50px rgba(90,60,20,.2)}
+.calcadao{height:52px;background:url(img/praia/calcadao.svg) 50% 0/120px 52px repeat-x}
+.cta-band{background:#F9CF97 url(img/praia/por-do-sol.svg) 100% 100%/cover no-repeat;color:var(--ink);min-height:340px;align-items:start}
+.cta-band::before{content:none}
+.cta-band p{opacity:1;color:#23465F;font-weight:500;max-width:44ch}
+.cta-band .btn-wa{align-self:end}
+footer{background:#093C67;border-top:0}
+footer .wrap,footer a,footer .jbi{color:#F4E7CE}
+@media (max-width:900px){
+  .hero{background:url(img/praia/mar-celular.svg) 50% 100%/max(100%,500px) auto no-repeat,linear-gradient(#FDF6E8,#F5E3C1)}
+  .hero .hero-grid.hero-solo{min-height:0;padding-bottom:max(400px,80vw)}
+  .hero-solo .hero-copy{max-width:600px}
+}
+@media (max-width:640px){.cta-band{min-height:460px;background-position:78% 100%}.cta-band .btn-wa{align-self:end}}
 </style>
 </head>
 <body>
@@ -644,6 +657,7 @@ footer .jbi{color:var(--muted)}
 
 <main id="app"></main>
 
+<div class="calcadao" aria-hidden="true"></div>
 <footer>
   <div class="wrap">
     <span class="jbi">JBI <span>IMÓVEIS</span></span><span>Rafael Bodas · CRECI 46697 · Carla Jansen · CRECI 94190</span><span>Imagens ilustrativas. Valores sujeitos a alteração e disponibilidade.</span>

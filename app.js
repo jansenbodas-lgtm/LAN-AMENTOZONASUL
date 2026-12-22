@@ -228,12 +228,13 @@
     const mosaic = (window.HERO_MOSAICO || []).filter((m) => empBySlug(m.slug)).slice(0, 6);
 
     app.innerHTML = `
-      <section class="hero">
+      <section class="hero${EMPS.length ? "" : " sem-lista"}">
         <div class="wrap hero-grid${mosaic.length ? "" : " hero-solo"}">
           <div class="hero-copy">
             <span class="eyebrow">Zona Sul do Rio · Lançamentos</span>
-            <h1>Seu próximo endereço na <em>Zona Sul</em> começa aqui.</h1>
-            <p class="lede">${EMPS.length ? "Compare os lançamentos por bairro, tipologia, faixa de preço ou prazo de entrega e fale direto com um consultor." : "Estamos preparando a seleção de lançamentos da Zona Sul. Conte o que você procura e um consultor responde pelo WhatsApp."}</p>
+            <h1>Sal na pele, sol no corpo, <em>chave na mão.</em></h1>
+            <p class="lede">Morar na Zona Sul é descer para o mar no fim da tarde e voltar com o calor ainda na pele. Investir aqui é ter um pedaço do verão que o mundo inteiro deseja.</p>
+            <p class="lede">${EMPS.length ? "Escolha por bairro, tipologia, preço ou prazo de entrega." : "A seleção de lançamentos está chegando. Conte o que você procura e um consultor responde pelo WhatsApp."}</p>
             <div class="hero-cta">
               ${EMPS.length ? `<a class="btn btn-light" href="#lista" id="heroVer">Ver empreendimentos</a>` : ""}
               <button class="btn btn-outline-light" type="button" data-lead="geral">${ICON.wa} Falar com consultor</button>
@@ -297,7 +298,7 @@
       <section class="wrap">
         <div class="cta-band">
           <div>
-            <h2>Não achou o que procura?</h2>
+            <h2>O próximo verão pode ser na sua varanda.</h2>
             <p>Conte o que você precisa e um consultor monta uma seleção de imóveis na Zona Sul para você.</p>
           </div>
           <button class="btn btn-wa" type="button" data-lead="geral">${ICON.wa} Falar com um consultor</button>

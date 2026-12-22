@@ -1,0 +1,18 @@
+{
+  "name": "lancamentos-zona-sul",
+  "main": "worker.js",
+  "compatibility_date": "2025-06-01",
+  // Endereço próprio: definir antes de publicar, ex.:
+  // "routes": [{ "pattern": "zonasul.exemplo.com.br", "custom_domain": true }],
+  "workers_dev": true,
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/admin"]
+  },
+  "vars": {
+    "CRM_URL": "https://crm.lancamentobarra.com.br",
+    "META_PIXEL_ID": ""
+  },
+  "keep_vars": true
+}

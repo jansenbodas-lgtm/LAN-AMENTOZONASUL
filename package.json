@@ -1,0 +1,10 @@
+{
+  "name": "lancamentos-zona-sul",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Portal de lançamentos na Zona Sul do Rio (site estático, sem compilação)",
+  "scripts": {
+    "build": "node scripts/produtos.js",
+    "deploy": "npm run build && wrangler deploy"
+  }
+}

@@ -5,10 +5,10 @@ window.CONFIG = {
   marca: "JBI Imóveis",
   crm: "https://crm.lancamentobarra.com.br",
   whatsapp: "5521996903909",   // número que recebe as conversas do botão de WhatsApp (Rafael)
-  // Anúncios: vazio = tag desligada. Preencher só quando a campanha da Zona Sul for definida,
-  // para não misturar as conversões com as da Barra.
-  googleAdsId: "",
-  googleAdsLeadLabel: "",
+  // Anúncios: vazio = tag desligada. O ID é o da conta (o mesmo do site da Barra); o rótulo é só da
+  // conversão "ZONA SUL - Formulário", para não misturar com as da Barra e do SWELL.
+  googleAdsId: "AW-10894823435",
+  googleAdsLeadLabel: "YTmZCNTb59cdEIugh8so",
   metaPixelId: ""
 };
 

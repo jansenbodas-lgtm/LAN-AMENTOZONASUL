@@ -61,7 +61,6 @@
     try {
       if (typeof window.gtag !== "function") return;
       window.gtag("set", "user_data", { email: lead.email.toLowerCase(), phone_number: "+" + lead.telefone.replace(/\D/g, "") });
-      window.gtag("event", "generate_lead", { send_to: C.googleAdsId, empreendimento: lead.empreendimentoSlug });
       window.gtag("event", "conversion", { send_to: C.googleAdsId + "/" + C.googleAdsLeadLabel, transaction_id: lead.event_id });
     } catch (_) {}
   }

@@ -13,7 +13,7 @@ window.TEXTOS = {
   ver: T("Escolher o meu endereço", "Choose my address", "Elegir mi dirección"),
   cred: T("Perspectiva ilustrada: LeBleu Signature Studios", "Artist's impression: LeBleu Signature Studios", "Perspectiva ilustrada: LeBleu Signature Studios"),
   listaK: T("A seleção", "The selection", "La selección"),
-  listaT: T("Doze histórias. Uma delas começa com você.", "Twelve stories. One of them begins with you.", "Doce historias. Una de ellas empieza contigo."),
+  listaT: T("Onze histórias. Uma delas começa com você.", "Eleven stories. One of them begins with you.", "Once historias. Una de ellas empieza contigo."),
   listaP: T("Cada endereço tem um humor, uma luz, uma noite diferente. Entre devagar e repare em qual deles acelera o seu pulso.", "Each address has its own mood, its own light, its own kind of night. Step in slowly and notice which one quickens your pulse.", "Cada dirección tiene su humor, su luz, su noche. Entra despacio y fíjate cuál te acelera el pulso."),
   fBairro: T("Bairro", "Neighbourhood", "Barrio"), fTipo: T("Tipologia", "Type", "Tipología"), fPreco: T("Preço", "Price", "Precio"), fMom: T("Momento", "Stage", "Etapa"),
   qualquer: T("Todos", "All", "Todos"), limpar: T("Limpar filtros", "Clear filters", "Limpiar filtros"),

@@ -471,7 +471,7 @@ dialog::backdrop{background:color-mix(in srgb,var(--e) 78%,transparent)}
 /* L'azur: mar, areia clara e aço corten */
 .t-lazur .abre,.t-lazur .gal,.t-lazur .plantas,.t-lazur .outros{background:var(--papel) url(/img/e/lazur/papel.webp) 50% 50%/cover no-repeat}
 .t-lazur .nums{background:linear-gradient(rgba(18,72,82,.42),rgba(18,72,82,.42)),#2A6F7A url(/img/e/lazur/mar-fundo.webp) 50% 50%/cover no-repeat}
-.t-lazur .esc{background:#5E3425 url(/img/e/lazur/corten.webp) 0 0/796px}
+.t-lazur .esc{background:#5E3425 url(/img/e/lazur/corten.webp) 0 0/1400px}
 
 /* Amaré: páginas brancas e as ondas azuis da capa */
 .t-amare .nums,.t-amare .esc{background:linear-gradient(rgba(45,60,105,.5),rgba(45,60,105,.5)),#2D3C69 url(/img/e/amare/ondas-fundo.webp) 50% 0/760px}
@@ -492,7 +492,7 @@ dialog::backdrop{background:color-mix(in srgb,var(--e) 78%,transparent)}
 .t-arti .abre h2{color:#8A5E34}
 
 /* OBA: verde fechado com escamas douradas */
-.t-oba .nums,.t-oba .esc{background:linear-gradient(rgba(4,28,26,.5),rgba(4,28,26,.5)),#051E1E url(/img/e/oba/fundo.webp) 50% 50%/900px}
+.t-oba .nums,.t-oba .esc{background:linear-gradient(rgba(4,28,26,.5),rgba(4,28,26,.5)),#051E1E url(/img/e/oba/fundo.webp) 50% 0/300px}
 .t-oba .esc h2,.t-oba .esc .k,.t-oba .esc dt{color:var(--a)}
 
 /* Jaguaripe: capa terracota com a montanha */

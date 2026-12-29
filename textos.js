@@ -1,7 +1,7 @@
 /* Textos da interface em três idiomas (as histórias ficam em empreendimentos.js) */
 window.TEXTOS = {
   titulo: T("Lançamentos na Zona Sul do Rio · JBI Imóveis", "New homes in Rio's South Zone · JBI Imóveis", "Proyectos en la Zona Sur de Río · JBI Imóveis"),
-  desc: T("Ipanema, Leblon, Arpoador, Laranjeiras e Humaitá: conheça a história de cada lançamento e fale com um consultor da JBI Imóveis.", "Ipanema, Leblon, Arpoador, Laranjeiras and Humaitá: discover the story behind each project and talk to a JBI Imóveis consultant.", "Ipanema, Leblon, Arpoador, Laranjeiras y Humaitá: conoce la historia de cada proyecto y habla con un consultor de JBI Imóveis."),
+  desc: T("Ipanema, Leblon, Arpoador, Urca, Laranjeiras e Humaitá: conheça a história de cada lançamento e fale com um consultor da JBI Imóveis.", "Ipanema, Leblon, Arpoador, Urca, Laranjeiras and Humaitá: discover the story behind each project and talk to a JBI Imóveis consultant.", "Ipanema, Leblon, Arpoador, Urca, Laranjeiras y Humaitá: conoce la historia de cada proyecto y habla con un consultor de JBI Imóveis."),
   idioma: T("Idioma", "Language", "Idioma"),
   todos: T("Empreendimentos", "Projects", "Proyectos"),
   falar: T("Falar com consultor", "Talk to a consultant", "Hablar con un consultor"),
@@ -13,7 +13,7 @@ window.TEXTOS = {
   ver: T("Escolher o meu endereço", "Choose my address", "Elegir mi dirección"),
   cred: T("Perspectiva ilustrada: LeBleu Signature Studios", "Artist's impression: LeBleu Signature Studios", "Perspectiva ilustrada: LeBleu Signature Studios"),
   listaK: T("A seleção", "The selection", "La selección"),
-  listaT: T("Sete histórias. Uma delas começa com você.", "Seven stories. One of them begins with you.", "Siete historias. Una de ellas empieza contigo."),
+  listaT: T("Dez histórias. Uma delas começa com você.", "Ten stories. One of them begins with you.", "Diez historias. Una de ellas empieza contigo."),
   listaP: T("Cada endereço tem um humor, uma luz, uma noite diferente. Entre devagar e repare em qual deles acelera o seu pulso.", "Each address has its own mood, its own light, its own kind of night. Step in slowly and notice which one quickens your pulse.", "Cada dirección tiene su humor, su luz, su noche. Entra despacio y fíjate cuál te acelera el pulso."),
   fBairro: T("Bairro", "Neighbourhood", "Barrio"), fTipo: T("Tipologia", "Type", "Tipología"), fPreco: T("Preço", "Price", "Precio"), fMom: T("Momento", "Stage", "Etapa"),
   qualquer: T("Todos", "All", "Todos"), limpar: T("Limpar filtros", "Clear filters", "Limpiar filtros"),

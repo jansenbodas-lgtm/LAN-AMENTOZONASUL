@@ -4,15 +4,15 @@
   "seo": {
     "pt": {
       "titulo": "Lançamentos na Zona Sul do Rio · JBI Imóveis",
-      "desc": "Ipanema, Leblon, Arpoador, Laranjeiras e Humaitá: conheça a história de cada lançamento e fale com um consultor da JBI Imóveis."
+      "desc": "Ipanema, Leblon, Arpoador, Urca, Laranjeiras e Humaitá: conheça a história de cada lançamento e fale com um consultor da JBI Imóveis."
     },
     "en": {
       "titulo": "New homes in Rio's South Zone · JBI Imóveis",
-      "desc": "Ipanema, Leblon, Arpoador, Laranjeiras and Humaitá: discover the story behind each project and talk to a JBI Imóveis consultant."
+      "desc": "Ipanema, Leblon, Arpoador, Urca, Laranjeiras and Humaitá: discover the story behind each project and talk to a JBI Imóveis consultant."
     },
     "es": {
       "titulo": "Proyectos en la Zona Sur de Río · JBI Imóveis",
-      "desc": "Ipanema, Leblon, Arpoador, Laranjeiras y Humaitá: conoce la historia de cada proyecto y habla con un consultor de JBI Imóveis."
+      "desc": "Ipanema, Leblon, Arpoador, Urca, Laranjeiras y Humaitá: conoce la historia de cada proyecto y habla con un consultor de JBI Imóveis."
     }
   },
   "empreendimentos": [
@@ -112,6 +112,90 @@
         "es": {
           "titulo": "SWELL Ipanema All Suites: studios en la cuadra de la playa | JBI Imóveis",
           "desc": "Suites en la cuadra de la playa de Ipanema, con arquitectura de Bernardes. Un lugar donde el mundo llega en olas."
+        }
+      }
+    },
+    {
+      "slug": "rio-signature",
+      "nome": "Riô",
+      "assinatura": "Signature Résidence & Spa",
+      "incorporadora": "SIG",
+      "bairro": "Ipanema",
+      "endereco": "Rua Maria Quitéria, 19, Ipanema",
+      "status": "lancamento",
+      "entrega": "Outubro de 2027 (previsão)",
+      "tabela": "novembro de 2026",
+      "precoAPartirDe": null,
+      "precoReferencia": 8358078,
+      "unidadesNaTabela": 1,
+      "tipologias": [
+        {
+          "tipologia": "Cobertura duplex",
+          "metragem": "129 m²",
+          "valor": 8358078
+        }
+      ],
+      "pagina": "/rio-signature",
+      "foto": "/img/e/rio-signature/capa-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "Riô Signature Résidence & Spa, Ipanema: última cobertura duplex | JBI Imóveis",
+          "desc": "Uma única cobertura duplex a 100 metros do mar de Ipanema, com spa L'Occitane en Provence no prédio. As outras trinta portas já têm dono."
+        },
+        "en": {
+          "titulo": "Riô Signature Résidence & Spa, Ipanema: the last duplex penthouse | JBI Imóveis",
+          "desc": "One single duplex penthouse 100 metres from Ipanema beach, with a L'Occitane en Provence spa in the building. The other thirty doors already have owners."
+        },
+        "es": {
+          "titulo": "Riô Signature Résidence & Spa, Ipanema: último penthouse dúplex | JBI Imóveis",
+          "desc": "Un único penthouse dúplex a 100 metros del mar de Ipanema, con spa L'Occitane en Provence en el edificio. Las otras treinta puertas ya tienen dueño."
+        }
+      }
+    },
+    {
+      "slug": "arc",
+      "nome": "ARC",
+      "assinatura": "Ipanema",
+      "incorporadora": "SIG",
+      "bairro": "Ipanema",
+      "endereco": "Rua Alberto de Campos, 84, Ipanema",
+      "status": "lancamento",
+      "entrega": "Setembro de 2027 (previsão)",
+      "tabela": "dezembro de 2026",
+      "precoAPartirDe": 2993434,
+      "precoReferencia": null,
+      "unidadesNaTabela": 5,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "94 m²",
+          "valor": 2993434
+        },
+        {
+          "tipologia": "Garden de 2 quartos",
+          "metragem": "116 m²",
+          "valor": 3878718
+        },
+        {
+          "tipologia": "Cobertura duplex",
+          "metragem": "139 m²",
+          "valor": 4785819
+        }
+      ],
+      "pagina": "/arc",
+      "foto": "/img/e/arc/capa-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "ARC Ipanema: 2 quartos, garden e cobertura entre a praia e a Lagoa | JBI Imóveis",
+          "desc": "Uma casa dos anos 30 abre o portão. Atrás dela, 32 apartamentos entre a praia e a Lagoa. Em Ipanema, isso não se repete."
+        },
+        "en": {
+          "titulo": "ARC Ipanema: 2-bedroom, garden and penthouse homes by beach and lagoon | JBI Imóveis",
+          "desc": "A house from the 1930s opens its gate. Behind it, 32 homes between the beach and the lagoon. In Ipanema, this does not happen twice."
+        },
+        "es": {
+          "titulo": "ARC Ipanema: 2 dormitorios, garden y penthouse entre la playa y la Laguna | JBI Imóveis",
+          "desc": "Una casa de los años 30 abre el portón. Detrás, 32 apartamentos entre la playa y la Laguna. En Ipanema, esto no se repite."
         }
       }
     },
@@ -243,6 +327,48 @@
         "es": {
           "titulo": "IPA Studios Design, Ipanema: studios terminados con rooftop 360º | JBI Imóveis",
           "desc": "Studios de más de 80 m² en Ipanema, terminados. Una forma 360º de vivir, con la llave en la mano ahora."
+        }
+      }
+    },
+    {
+      "slug": "oba",
+      "nome": "OBA",
+      "assinatura": "Urca",
+      "incorporadora": "SIG",
+      "bairro": "Urca",
+      "endereco": "Rua Odílio Bacelar, 16, Urca",
+      "status": "pronto",
+      "entrega": "Pronto (habite-se em março de 2026)",
+      "tabela": "dezembro de 2026",
+      "precoAPartirDe": 1601635,
+      "precoReferencia": null,
+      "unidadesNaTabela": 3,
+      "tipologias": [
+        {
+          "tipologia": "Studio garden",
+          "metragem": "71 m²",
+          "valor": 1601635
+        },
+        {
+          "tipologia": "Studio com varanda",
+          "metragem": "75–76 m²",
+          "valor": 2002338
+        }
+      ],
+      "pagina": "/oba",
+      "foto": "/img/e/oba/capa-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "OBA Urca: studios prontos em casa art déco aos pés do Pão de Açúcar | JBI Imóveis",
+          "desc": "Uma casa art déco aos pés do Pão de Açúcar, restaurada e pronta. Três studios ainda esperam por dono."
+        },
+        "en": {
+          "titulo": "OBA Urca: ready studios in an art deco house below Sugarloaf | JBI Imóveis",
+          "desc": "An art deco house at the foot of Sugarloaf, restored and ready. Three studios await their owners."
+        },
+        "es": {
+          "titulo": "OBA Urca: studios terminados en casa art déco junto al Pan de Azúcar | JBI Imóveis",
+          "desc": "Una casa art déco a los pies del Pan de Azúcar, restaurada y terminada. Tres studios esperan a sus dueños."
         }
       }
     },

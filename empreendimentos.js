@@ -206,6 +206,171 @@ window.EMPREENDIMENTOS = [
     "Memoria de incorporación del 16/10/2026, protocolo nº 723549, 5º Registro de Inmuebles. Proyecto legal: DC Arquitetura. Sin cocheras. Algunos servicios se pagan por uso."),
   seo: { t: T("SWELL Ipanema All Suites: studios na quadra da praia", "SWELL Ipanema All Suites: studios on the beach block", "SWELL Ipanema All Suites: studios en la cuadra de la playa") }
 },
+/* -------------------------------------------------------------------- RIÔ */
+{
+  slug: "rio-signature", nome: "Riô", assinatura: "Signature Résidence & Spa", bairro: "Ipanema", status: "lancamento",
+  endereco: "Rua Maria Quitéria, 19, Ipanema", mapa: "Rua Maria Quitéria, 19, Ipanema, Rio de Janeiro",
+  incorporadora: "SIG", arquitetura: T("Arquitetura e interiores: Cité Arquitetura", "Architecture and interiors: Cité Arquitetura", "Arquitectura e interiores: Cité Arquitetura"),
+  entrega: T("Outubro de 2027 (previsão)", "October 2027 (expected)", "Octubre de 2027 (previsión)"),
+  tema: { classe: "rio", escuro: "#2F1A12", acento: "#E6B793", tinta: "#33201A", realce: "#8A4030", papel: "#F5EFE8", papel2: "#E2D6C7", claro: "#FBF3EA",
+    titulo: "Jost", corpo: "Barlow", fontes: "Jost:wght@300;400;500&family=Barlow:wght@400;500;600;700" },
+  tabela: T("novembro de 2026", "November 2026", "noviembre de 2026"),
+  precoDe: 8358078, precoTipo: "ref", totalUnidades: 31, simDiaria: 1700,
+  fotos: { capa: "capa", hero: "hero", final: "porsol", rio: "aerea" },
+  tipos: [ { id: "cobertura", nome: T("Cobertura duplex", "Duplex penthouse", "Penthouse dúplex"), area: "129 m²", preco: 8358078 } ],
+  unidades: [["803","cobertura",129.45,8358078]],
+  fluxo: [
+    { pct: 10, nome: T("Sinal", "Down payment", "Seña") }, { pct: 17, nome: T("10 mensais", "10 monthly payments", "10 mensuales") }, { pct: 5, nome: T("Parcela única, jun/2027", "Single payment, Jun 2027", "Cuota única, jun 2027") },
+    { pct: 3, nome: T("Parcela única, out/2027", "Single payment, Oct 2027", "Cuota única, oct 2027") }, { pct: 64.5, nome: T("Financiamento, nov/2027", "Balance / mortgage, Nov 2027", "Saldo / financiación, nov 2027") }, { pct: 0.5, nome: T("Parcela final, dez/2029", "Final payment, Dec 2029", "Cuota final, dic 2029") }
+  ],
+  plantas: [ { src: "p-inf", nome: T("Piso inferior (planta da 801)", "Lower floor (layout of 801)", "Piso inferior (planta de la 801)") }, { src: "p-sup", nome: T("Piso superior (planta da 801)", "Upper floor (layout of 801)", "Piso superior (planta de la 801)") } ],
+  numeros: [
+    { n: "100 m", t: T("da orla de Ipanema", "from the Ipanema seafront", "de la costanera de Ipanema") }, { n: "31", t: T("apartamentos no prédio inteiro", "homes in the whole building", "apartamentos en todo el edificio") },
+    { n: "1", t: T("cobertura ainda livre", "penthouse still available", "penthouse todavía libre") }, { n: "2027", t: T("entrega prevista em outubro", "completion expected in October", "entrega prevista en octubre") }
+  ],
+  galeria: ["piscina","massagem","spa","academia","lobby","recepcao","sala","cozinha","terraco","terracohidro","suite","banheiro","studio","fachada","acesso","calcadao"],
+  lazer: [
+    T("Spa by L'Occitane en Provence"), T("Espelho d'água com cascata", "Reflecting pool with waterfall", "Espejo de agua con cascada"), T("Hidromassagem", "Whirlpool", "Hidromasaje"), T("Sauna a vapor", "Steam room", "Sauna de vapor"), T("Sala de massagem", "Massage room", "Sala de masajes"), T("Espaço fitness", "Fitness room", "Espacio fitness"),
+    T("Recepção bilíngue", "Bilingual reception", "Recepción bilingüe"), T("Concierge"), T("Grab & Go"), T("Lavanderia", "Laundry", "Lavandería"), T("Kit praia", "Beach kit", "Kit de playa"), T("Carregador de veículo elétrico", "EV charging", "Cargador para auto eléctrico"), T("Fechadura eletrônica", "Keyless entry", "Cerradura electrónica"), T("Bicicletário", "Bike room", "Bicicletero")
+  ],
+  perto: [[T("Praia de Ipanema", "Ipanema beach", "Playa de Ipanema"), T("100 m")], [T("Quadrilátero do Charme", "The \"Charm Quadrangle\"", "Cuadrilátero del Encanto"), T("você já está nele", "you are already in it", "ya estás en él")], [T("Postos 9 e 10", "Lifeguard posts 9 and 10", "Puestos 9 y 10"), T("entre um e outro", "right in between", "entre uno y otro")], [T("Praça Nossa Senhora da Paz"), T("a pé", "on foot", "a pie")]],
+  shortStay: true,
+  claim: T("Internacionalmente carioca.", "Internationally carioca.", "Internacionalmente carioca."),
+  resumo: T("Uma única cobertura duplex a 100 metros do mar de Ipanema, com spa L'Occitane en Provence no prédio. As outras trinta portas já têm dono.",
+    "One single duplex penthouse 100 metres from Ipanema beach, with a L'Occitane en Provence spa in the building. The other thirty doors already have owners.",
+    "Un único penthouse dúplex a 100 metros del mar de Ipanema, con spa L'Occitane en Provence en el edificio. Las otras treinta puertas ya tienen dueño."),
+  abertura: {
+    t: T("Atemporal. Sublime. Singular. Como Ipanema.", "Timeless. Sublime. Singular. Like Ipanema.", "Atemporal. Sublime. Singular. Como Ipanema."),
+    p: T("O vento desarruma o cabelo, o vestido cola no corpo, os pés afundam na areia molhada. Atrás de você, o Dois Irmãos. À sua frente, cem metros até a porta de casa. Foi aqui que o Rio aprendeu a ser desejado, e é aqui que o Riô assina o próprio nome.",
+      "The wind undoes your hair, the dress clings to your body, your feet sink into wet sand. Behind you, Dois Irmãos. Ahead, a hundred metres to your own front door. This is where Rio learned to be desired, and where Riô signs its name.",
+      "El viento desordena el pelo, el vestido se pega al cuerpo, los pies se hunden en la arena mojada. Detrás de ti, el Dois Irmãos. Delante, cien metros hasta la puerta de casa. Aquí Río aprendió a ser deseado, y aquí el Riô firma su nombre.")
+  },
+  capitulos: [
+    { forma: "cheia", texto: "esq", fotos: ["carro"], k: T("Atemporal", "Timeless", "Atemporal"), t: T("Há um tipo de elegância que não olha o relógio", "There is an elegance that never checks the time", "Hay una elegancia que no mira el reloj"),
+      p: T("Pérolas, volante de madeira, o mar passando devagar pela janela. O Quadrilátero do Charme sempre foi assim: vitrines, mesas na calçada, gente bonita sem pressa de chegar. A Maria Quitéria fica bem no meio dele.",
+        "Pearls, a wooden steering wheel, the sea drifting past the window. Ipanema's Charm Quadrangle has always been like this: shop windows, tables on the pavement, beautiful people in no hurry to arrive. Maria Quitéria runs right through it.",
+        "Perlas, volante de madera, el mar que pasa despacio por la ventanilla. El Cuadrilátero del Encanto siempre fue así: vidrieras, mesas en la vereda, gente linda sin apuro por llegar. Maria Quitéria está en pleno centro.") },
+    { forma: "lado", fotos: ["massagem","rosto"], k: T("Sublime", "Sublime", "Sublime"), t: T("Um spa francês no andar de baixo", "A French spa just downstairs", "Un spa francés en el piso de abajo"),
+      p: T("Você desce descalço. Meia-luz, madeira morna, óleo entre as mãos, o som da cascata cobrindo o resto do mundo. Um andar inteiro assinado pela L'Occitane en Provence, só para quem mora aqui. O corpo entende antes da cabeça.",
+        "You go down barefoot. Half-light, warm wood, oil between the hands, a waterfall drowning out the rest of the world. An entire floor by L'Occitane en Provence, for residents only. The body understands before the mind does.",
+        "Bajas descalzo. Media luz, madera tibia, aceite entre las manos, el sonido de la cascada que tapa el resto del mundo. Un piso entero firmado por L'Occitane en Provence, solo para quienes viven aquí. El cuerpo entiende antes que la cabeza.") },
+    { forma: "cheia", texto: "esq", fotos: ["sala"], k: T("Singular", "Singular", "Singular"), t: T("Dois andares, uma assinatura", "Two floors, one signature", "Dos pisos, una firma"),
+      p: T("Embaixo, a intimidade: suíte, closet, um banho sem hora para acabar. Em cima, a sala que se abre para o terraço e para os amigos. O traço é da Cité Arquitetura: cores claras, texturas naturais, a bruma da manhã de Ipanema recriada dentro de casa.",
+        "Downstairs, privacy: suite, walk-in closet, a bath with no end time. Upstairs, a living room that opens to the terrace and to friends. Designed by Cité Arquitetura: pale colours, natural textures, Ipanema's morning mist recreated indoors.",
+        "Abajo, la intimidad: suite, vestidor, un baño sin hora de terminar. Arriba, la sala que se abre a la terraza y a los amigos. El trazo es de Cité Arquitetura: colores claros, texturas naturales, la bruma de la mañana de Ipanema recreada en casa.") },
+    { forma: "duo", fotos: ["terracohidro","banheiro"], k: T("Exclusivo", "Exclusive", "Exclusivo"), t: T("O seu pedaço de céu em Ipanema", "Your own piece of Ipanema sky", "Tu pedazo de cielo en Ipanema"),
+      p: T("Terraço descoberto, brisa salgada, uma taça suando sobre a madeira. Lá embaixo a cidade continua. Aqui em cima, a noite é de quem você convidar.",
+        "An open terrace, salt breeze, a glass sweating on the wood. Down below the city carries on. Up here, the night belongs to whoever you invite.",
+        "Terraza abierta, brisa salada, una copa helada sobre la madera. Abajo la ciudad sigue. Aquí arriba, la noche es de quien tú invites.") }
+  ],
+  frase: { foto: "noite", t: T("Sinta a brisa do mar no seu terraço.", "Feel the sea breeze on your terrace.", "Siente la brisa del mar en tu terraza.") },
+  escassez: {
+    t: T("Trinta já foram. Resta uma.", "Thirty are gone. One is left.", "Treinta ya se fueron. Queda una."),
+    p: T("O espelho de vendas da SIG mostra 30 das 31 unidades vendidas. A que resta é a 803, uma das duas coberturas duplex do prédio. Quando ela sair, o Riô fecha a porta. Não há segunda chance numa história de um só exemplar.",
+      "SIG's sales chart shows 30 of the 31 homes sold. The one left is 803, one of only two duplex penthouses in the building. When it goes, Riô closes its doors. There is no second chance in an edition of one.",
+      "El cuadro de ventas de SIG muestra 30 de las 31 unidades vendidas. La que queda es la 803, uno de los dos penthouses dúplex del edificio. Cuando se venda, el Riô cierra la puerta. No hay segunda oportunidad cuando queda un solo ejemplar."),
+    itens: [["31", T("unidades no prédio", "homes in the building", "unidades en el edificio")], ["30", T("vendidas", "sold", "vendidas")], ["1", T("livre: a cobertura 803", "available: penthouse 803", "libre: el penthouse 803")]]
+  },
+  investir: {
+    t: T("O que é único não tem concorrente.", "What is unique has no competitor.", "Lo único no tiene competencia."),
+    p: [
+      T("A 100 metros da orla: o book cita diária média anual de R$ 1.700 no aluguel por temporada da quadra da praia, em pesquisa da incorporadora. É referência, não promessa.", "100 metres from the seafront: the brochure cites an average nightly rate of R$ 1,700 for short stays on the beach block, from the developer's own survey. A reference, not a promise.", "A 100 metros de la costanera: el book cita una tarifa media anual de R$ 1.700 por noche en alquiler temporario en la cuadra de la playa, según un estudio de la desarrolladora. Es referencia, no promesa."),
+      T("O book prevê parceria com empresa de locação por temporada, recepção bilíngue e concierge.", "The brochure provides for a partnership with a short-stay manager, bilingual reception and concierge.", "El book prevé una alianza con una empresa de alquiler temporario, recepción bilingüe y concierge."),
+      T("Até out/2027 você paga 35% do valor. O restante fica para o financiamento.", "Until Oct 2027 you pay 35% of the price. The balance comes later, with a mortgage or your own funds.", "Hasta oct 2027 pagas el 35% del valor. El saldo queda para la financiación.")
+    ]
+  },
+  fim: { t: T("Uma porta. Uma chave. Um nome.", "One door. One key. One name.", "Una puerta. Una llave. Un nombre."), p: T("Fale com o Rafael e confirme hoje se a 803 ainda está livre.", "Talk to Rafael and check today whether 803 is still available.", "Habla con Rafael y confirma hoy si la 803 sigue libre.") },
+  legal: T("Memorial de incorporação prenotado em 14/10/2024 sob o nº 692376, 5º Ofício de Registro de Imóveis. As imagens da cobertura mostram as unidades 801 e 802. O spa pode sofrer ajustes conforme os padrões da marca L'Occitane. Kits de piscina, spa e churrasqueira não fazem parte do contrato. Alguns serviços são pagos por uso.",
+    "Development filing no. 692376 lodged on 14 Oct 2024, 5th Real Estate Registry. Penthouse images show units 801 and 802. The spa may be adjusted to L'Occitane brand standards. Pool, spa and barbecue kits are not part of the contract. Some services are pay-per-use.",
+    "Memoria de incorporación prenotada el 14/10/2024 con el nº 692376, 5º Registro de Inmuebles. Las imágenes del penthouse muestran las unidades 801 y 802. El spa puede tener ajustes según los estándares de L'Occitane. Los kits de piscina, spa y parrilla no forman parte del contrato. Algunos servicios se pagan por uso."),
+  seo: { t: T("Riô Signature Résidence & Spa, Ipanema: última cobertura duplex", "Riô Signature Résidence & Spa, Ipanema: the last duplex penthouse", "Riô Signature Résidence & Spa, Ipanema: último penthouse dúplex") }
+},
+/* -------------------------------------------------------------------- ARC */
+{
+  slug: "arc", nome: "ARC", assinatura: "Ipanema", bairro: "Ipanema", status: "lancamento",
+  endereco: "Rua Alberto de Campos, 84, Ipanema", mapa: "Rua Alberto de Campos, 84, Ipanema, Rio de Janeiro",
+  incorporadora: "SIG", arquitetura: T("Fachada: PBA, Paulo Baruki. Interiores: SER Arquitetura e Melina Romano. Paisagismo: Heloísa Guinle Dantas", "Façade: PBA, Paulo Baruki. Interiors: SER Arquitetura and Melina Romano. Landscaping: Heloísa Guinle Dantas", "Fachada: PBA, Paulo Baruki. Interiores: SER Arquitetura y Melina Romano. Paisajismo: Heloísa Guinle Dantas"),
+  entrega: T("Setembro de 2027 (previsão)", "September 2027 (expected)", "Septiembre de 2027 (previsión)"),
+  tema: { classe: "arc", escuro: "#12333D", acento: "#EADFA9", tinta: "#22363C", realce: "#2B6273", papel: "#F8F6EA", papel2: "#D3E3E8", claro: "#F7F6EC",
+    titulo: "Urbanist", corpo: "Urbanist", fontes: "Urbanist:wght@300;400;500;600;700" },
+  tabela: T("dezembro de 2026", "December 2026", "diciembre de 2026"),
+  precoDe: 2993434, precoTipo: "de", totalUnidades: 32,
+  fotos: { capa: "capa", hero: "hero", final: "sol", rio: "coqueiro" },
+  tipos: [
+    { id: "2q", nome: T("2 quartos", "2 bedrooms", "2 dormitorios"), area: "94 m²", preco: 2993434 },
+    { id: "garden", nome: T("Garden de 2 quartos", "2-bedroom garden home", "Garden de 2 dormitorios"), area: "116 m²", preco: 3878718 },
+    { id: "cobertura", nome: T("Cobertura duplex", "Duplex penthouse", "Penthouse dúplex"), area: "139 m²", preco: 4785819 }
+  ],
+  unidades: [["104","garden",115.90,3878718],["204","2q",94.29,2993434],["404","2q",94.29,3212745],["504","2q",94.29,3305752],["803","cobertura",138.93,4785819]],
+  fluxo: [
+    { pct: 10, nome: T("Sinal", "Down payment", "Seña") }, { pct: 14, nome: T("8 mensais", "8 monthly payments", "8 mensuales") }, { pct: 3, nome: T("Parcela única, jun/2027", "Single payment, Jun 2027", "Cuota única, jun 2027") },
+    { pct: 3, nome: T("Parcela única, set/2027", "Single payment, Sep 2027", "Cuota única, sep 2027") }, { pct: 69.5, nome: T("Financiamento, out/2027", "Balance / mortgage, Oct 2027", "Saldo / financiación, oct 2027") }, { pct: 0.5, nome: T("Parcela final, jan/2030", "Final payment, Jan 2030", "Cuota final, ene 2030") }
+  ],
+  plantas: [
+    { src: "p-204", nome: T("2 quartos com closet · final 04", "2 bedrooms with closet · stack 04", "2 dormitorios con vestidor · línea 04") }, { src: "p-204b", nome: T("2 quartos com dependência · final 04", "2 bedrooms with service room · stack 04", "2 dormitorios con dependencia · línea 04") },
+    { src: "p-104", nome: T("Garden · 104") }, { src: "p-803i", nome: T("Cobertura 803 · piso inferior", "Penthouse 803 · lower floor", "Penthouse 803 · piso inferior") }, { src: "p-803s", nome: T("Cobertura 803 · piso superior", "Penthouse 803 · upper floor", "Penthouse 803 · piso superior") }
+  ],
+  numeros: [
+    { n: "1930", t: T("a década da casa preservada", "the decade of the preserved house", "la década de la casa preservada") }, { n: "32", t: T("apartamentos, e só", "homes, and no more", "apartamentos, y nada más") },
+    { n: "5", t: T("ainda livres", "still available", "todavía libres") }, { n: "2027", t: T("entrega prevista em setembro", "completion expected in September", "entrega prevista en septiembre") }
+  ],
+  galeria: ["lobby","terraco","hidro","academia","sauna","cozinha","gourmet","reuniao","hall","varanda","living","sala","jardim","garden","cobertura","brinquedoteca","piscina","fachada","fachada2"],
+  lazer: [
+    T("Terraço com hidromassagem", "Terrace with whirlpool", "Terraza con hidromasaje"), T("Sauna"), T("Academia", "Gym", "Gimnasio"), T("Espaço gourmet", "Gourmet lounge", "Espacio gourmet"), T("Sala de reunião e coworking", "Meeting room and coworking", "Sala de reuniones y coworking"), T("Brinquedoteca", "Playroom", "Sala de juegos infantil"),
+    T("Jardim frontal", "Front garden", "Jardín frontal"), T("1 vaga por apartamento da tabela", "1 parking space per listed home", "1 cochera por apartamento de la lista"), T("Recarga para carro elétrico", "EV charging", "Carga para auto eléctrico"), T("Fechadura eletrônica", "Keyless entry", "Cerradura electrónica"), T("Controle de acesso 24 horas", "24-hour access control", "Control de acceso 24 horas"), T("Gerador", "Generator", "Generador")
+  ],
+  perto: [[T("Lagoa Rodrigo de Freitas", "Rodrigo de Freitas Lagoon", "Laguna Rodrigo de Freitas"), T("ao lado", "next door", "al lado")], [T("Praia de Ipanema", "Ipanema beach", "Playa de Ipanema"), T("a pé", "on foot", "a pie")], [T("Praça Nossa Senhora da Paz e metrô", "Praça Nossa Senhora da Paz and metro", "Praça Nossa Senhora da Paz y metro"), T("a pé", "on foot", "a pie")], [T("Praça General Osório e metrô", "Praça General Osório and metro", "Praça General Osório y metro"), T("a pé", "on foot", "a pie")]],
+  shortStay: false,
+  claim: T("Onde os tempos se encontram.", "Where the ages meet.", "Donde los tiempos se encuentran."),
+  resumo: T("Uma casa dos anos 30 abre o portão. Atrás dela, 32 apartamentos entre a praia e a Lagoa. Em Ipanema, isso não se repete.",
+    "A house from the 1930s opens its gate. Behind it, 32 homes between the beach and the lagoon. In Ipanema, this does not happen twice.",
+    "Una casa de los años 30 abre el portón. Detrás, 32 apartamentos entre la playa y la Laguna. En Ipanema, esto no se repite."),
+  abertura: {
+    t: T("Antes de ser prédio, foi casa. E a casa ficou.", "Before the building there was a house. And the house stayed.", "Antes de ser edificio, fue casa. Y la casa se quedó."),
+    p: T("Você empurra o portão e o barulho da rua fica para trás. Vem o cheiro de jasmim. As pedras do caminho ainda guardam o calor da tarde. No fim do jardim, um arco dos anos 30 espera por você, como esperou por gente que dançava bossa nova com a janela aberta.",
+      "You push the gate and the noise of the street falls away. Then comes the scent of jasmine. The stones on the path still hold the heat of the afternoon. At the end of the garden an arch from the 1930s is waiting for you, as it once waited for people who danced to bossa nova with the windows open.",
+      "Empujas el portón y el ruido de la calle queda atrás. Llega el perfume del jazmín. Las piedras del camino todavía guardan el calor de la tarde. Al final del jardín, un arco de los años 30 te espera, como esperó a quienes bailaban bossa nova con la ventana abierta.")
+  },
+  capitulos: [
+    { forma: "duo", fotos: ["portal","mulher"], k: T("O arco", "The arch", "El arco"), t: T("Uma curva que atravessou noventa anos", "A curve that crossed ninety years", "Una curva que atravesó noventa años"),
+      p: T("O portal da casa deu nome ao edifício. É patrimônio preservado: ninguém pode mudar a sua forma nem a sua cor. Tudo em volta vai mudar com o tempo. Esse arco, não. E é por ele que você vai entrar todos os dias.",
+        "The doorway of the house gave the building its name. It is protected heritage: no one may change its shape or its colour. Everything around it will change with time. Not this arch. And you will walk through it every single day.",
+        "El portal de la casa le dio nombre al edificio. Es patrimonio preservado: nadie puede cambiar su forma ni su color. Todo alrededor cambiará con el tiempo. Ese arco, no. Y por él entrarás todos los días.") },
+    { forma: "cheia", texto: "esq", fotos: ["trilha"], k: T("Entre duas águas", "Between two waters", "Entre dos aguas"), t: T("Mar de manhã. Lagoa no fim do dia.", "Sea in the morning. Lagoon at dusk.", "Mar por la mañana. Laguna al caer el día."),
+      p: T("Poucos passos para um lado, sal e onda. Poucos passos para o outro, remo e luz dourada. Você corre com o Cristo à vista, volta com a pele quente e a única dúvida da semana é em qual das duas margens vai terminar a tarde.",
+        "A few steps one way, salt and waves. A few steps the other, rowing and golden light. You run with Christ in sight, come back with warm skin, and the week's only question is which shore will end your afternoon.",
+        "Unos pasos hacia un lado, sal y olas. Unos pasos hacia el otro, remo y luz dorada. Corres con el Cristo a la vista, vuelves con la piel tibia y la única duda de la semana es en cuál de las dos orillas terminará la tarde.") },
+    { forma: "lado", fotos: ["terraco","sauna"], k: T("A Casa ARC", "Casa ARC", "La Casa ARC"), t: T("A antiga morada virou o seu refúgio", "The old residence is now your retreat", "La antigua morada es ahora tu refugio"),
+      p: T("Sob as telhas de outro século, uma hidro ao ar livre. Atrás das janelas em arco, a mesa longa, a sauna, a academia. Os salões que já receberam famílias inteiras agora recebem só trinta e duas.",
+        "Under the roof tiles of another century, an open-air whirlpool. Behind the arched windows, the long table, the sauna, the gym. Rooms that once welcomed whole families now welcome only thirty-two.",
+        "Bajo las tejas de otro siglo, un hidromasaje al aire libre. Detrás de las ventanas en arco, la mesa larga, el sauna, el gimnasio. Los salones que recibieron a familias enteras ahora reciben solo a treinta y dos.") },
+    { forma: "cheia", texto: "esq", fotos: ["suite"], k: T("O agora", "The present", "El ahora"), t: T("A luz entra. Ninguém precisa levantar.", "The light comes in. No one has to get up.", "La luz entra. Nadie tiene que levantarse."),
+      p: T("Madeira, linho, a cortina que respira com a brisa. Nos 2 quartos de 94 m², o closet vira dependência se você quiser. Nos interiores de Melina Romano, nada pede atenção. Tudo pede demora.",
+        "Wood, linen, a curtain breathing with the breeze. In the 94 m² two-bedroom homes the closet can become a service room if you prefer. In Melina Romano's interiors nothing asks for attention. Everything asks you to linger.",
+        "Madera, lino, la cortina que respira con la brisa. En los 2 dormitorios de 94 m², el vestidor se vuelve dependencia si quieres. En los interiores de Melina Romano nada pide atención. Todo pide demora.") }
+  ],
+  frase: { foto: "passaros", t: T("Ipanema é um convite para sair. O ARC é um convite para ficar.", "Ipanema invites you out. ARC invites you to stay.", "Ipanema invita a salir. ARC invita a quedarse.") },
+  escassez: {
+    t: T("De 32, cinco portas ainda abertas.", "Out of 32, five doors still open.", "De 32, cinco puertas todavía abiertas."),
+    p: T("O espelho de vendas da SIG mostra 27 unidades vendidas. Restam um garden, três apartamentos de 2 quartos e uma cobertura duplex. Casas dos anos 30 preservadas não se constroem de novo: quando a quinta porta fechar, este endereço sai do mercado.",
+      "SIG's sales chart shows 27 homes sold. What remains: one garden home, three two-bedroom apartments and one duplex penthouse. Preserved houses from the 1930s cannot be built again: once the fifth door closes, this address leaves the market.",
+      "El cuadro de ventas de SIG muestra 27 unidades vendidas. Quedan un garden, tres apartamentos de 2 dormitorios y un penthouse dúplex. Las casas preservadas de los años 30 no se construyen de nuevo: cuando se cierre la quinta puerta, esta dirección sale del mercado."),
+    itens: [["32", T("unidades no prédio", "homes in the building", "unidades en el edificio")], ["27", T("vendidas", "sold", "vendidas")], ["5", T("livres", "available", "libres")]]
+  },
+  investir: {
+    t: T("Patrimônio, no sentido inteiro da palavra.", "Heritage, in every sense of the word.", "Patrimonio, en todo el sentido de la palabra."),
+    p: [
+      T("Entrega prevista para setembro de 2027: pouca espera entre a assinatura e a chave.", "Completion expected in September 2027: a short wait between signature and key.", "Entrega prevista para septiembre de 2027: poca espera entre la firma y la llave."),
+      T("Até a entrega você paga 30% do valor. O restante fica para o financiamento.", "Until completion you pay 30% of the price. The balance comes later, with a mortgage or your own funds.", "Hasta la entrega pagas el 30% del valor. El saldo queda para la financiación."),
+      T("Endereço entre a praia e a Lagoa, com vaga na garagem e duas estações de metrô no bairro.", "An address between beach and lagoon, with a parking space and two metro stations in the neighbourhood.", "Una dirección entre la playa y la Laguna, con cochera y dos estaciones de metro en el barrio.")
+    ]
+  },
+  fim: { t: T("O arco está aberto. Entre.", "The arch is open. Come in.", "El arco está abierto. Entra."), p: T("Conte se você se viu no jardim, na varanda ou na cobertura. O Rafael confirma quais das cinco ainda estão livres.", "Tell us whether you saw yourself in the garden, on the balcony or in the penthouse. Rafael will confirm which of the five are still available.", "Cuéntanos si te viste en el jardín, en el balcón o en el penthouse. Rafael confirma cuáles de las cinco siguen libres.") },
+  legal: T("Memorial de incorporação prenotado em 06/02/2025 sob o nº 697003, 5º Ofício de Registro de Imóveis. Projeto legal: DC Arquitetura. A Casa ARC é preservada pelo IRPH: a fachada não pode ser alterada.",
+    "Development filing no. 697003 lodged on 6 Feb 2025, 5th Real Estate Registry. Legal project: DC Arquitetura. Casa ARC is protected by IRPH: its façade cannot be altered.",
+    "Memoria de incorporación prenotada el 06/02/2025 con el nº 697003, 5º Registro de Inmuebles. Proyecto legal: DC Arquitetura. La Casa ARC está preservada por el IRPH: su fachada no puede modificarse."),
+  seo: { t: T("ARC Ipanema: 2 quartos, garden e cobertura entre a praia e a Lagoa", "ARC Ipanema: 2-bedroom, garden and penthouse homes by beach and lagoon", "ARC Ipanema: 2 dormitorios, garden y penthouse entre la playa y la Laguna") }
+},
 /* ------------------------------------------------------------------ AMARÉ */
 {
   slug: "amare", nome: "Amaré", assinatura: "Arpoador", bairro: "Arpoador", status: "consulta",
@@ -457,6 +622,85 @@ window.EMPREENDIMENTOS = [
   fim: { t: T("A chave já existe. Falta a sua mão.", "The key already exists. It is only missing your hand.", "La llave ya existe. Falta tu mano."), p: T("Este você pode visitar. Combine com o Rafael e veja a vista ao vivo.", "This one you can visit. Arrange it with Rafael and see the view in person.", "Este lo puedes visitar. Coordina con Rafael y mira la vista en persona.") },
   legal: T("Memorial de incorporação nº 652496, de 11/4/2022, 5º Ofício de Registro de Imóveis.", "Development filing no. 652496 of 11 Apr 2022, 5th Real Estate Registry.", "Memoria de incorporación nº 652496, del 11/4/2022, 5º Registro de Inmuebles."),
   seo: { t: T("IPA Studios Design, Ipanema: studios prontos com rooftop 360º", "IPA Studios Design, Ipanema: ready studios with a 360º rooftop", "IPA Studios Design, Ipanema: studios terminados con rooftop 360º") }
+},
+/* --------------------------------------------------------------- OBA URCA */
+{
+  slug: "oba", nome: "OBA", assinatura: "Urca", bairro: "Urca", status: "pronto",
+  endereco: "Rua Odílio Bacelar, 16, Urca", mapa: "Rua Odílio Bacelar, 16, Urca, Rio de Janeiro",
+  incorporadora: "SIG", arquitetura: T("Arquitetura: Cité Arquitetura. Paisagismo: Embyá", "Architecture: Cité Arquitetura. Landscaping: Embyá", "Arquitectura: Cité Arquitetura. Paisajismo: Embyá"),
+  entrega: T("Pronto (habite-se em março de 2026)", "Ready (occupancy permit March 2026)", "Terminado (habilitación en marzo de 2026)"),
+  tema: { classe: "oba", escuro: "#06231F", acento: "#DDBB90", tinta: "#14302B", realce: "#855F35", papel: "#F6F0EC", papel2: "#EADFD8", claro: "#FAF4EC",
+    titulo: "Josefin Sans", corpo: "Open Sans", fontes: "Josefin+Sans:wght@300;400;600&family=Open+Sans:wght@400;500;600;700" },
+  tabela: T("dezembro de 2026", "December 2026", "diciembre de 2026"),
+  precoDe: 1601635, precoTipo: "de", totalUnidades: 32,
+  fotos: { capa: "capa", hero: "hero", final: "mureta", rio: "enseada" },
+  tipos: [
+    { id: "garden", nome: T("Studio garden", "Garden studio", "Studio garden"), area: "71 m²", preco: 1601635 },
+    { id: "studio", nome: T("Studio com varanda", "Studio with veranda", "Studio con galería"), area: "75–76 m²", preco: 2002338 }
+  ],
+  unidades: [["101","studio",76.42,2002338],["102","garden",71.47,1601635],["201","studio",75.07,2047123]],
+  fluxo: [ { pct: 30, nome: T("Sinal", "Down payment", "Seña") }, { pct: 69.5, nome: T("Financiamento, jan/2027", "Balance / mortgage, Jan 2027", "Saldo / financiación, ene 2027") }, { pct: 0.5, nome: T("Parcela final, jan/2030", "Final payment, Jan 2030", "Cuota final, ene 2030") } ],
+  plantas: [ { src: "p-102", nome: T("Studio garden · 102", "Garden studio · 102", "Studio garden · 102") }, { src: "p-101", nome: T("Studio com varanda · 101", "Studio with veranda · 101", "Studio con galería · 101") }, { src: "p-201", nome: T("Studio com varanda · 201", "Studio with veranda · 201", "Studio con galería · 201") } ],
+  numeros: [
+    { n: "3", t: T("studios ainda livres", "studios still available", "studios todavía libres") }, { n: "12", t: T("apartamentos na casa art déco", "homes in the art deco house", "apartamentos en la casa art déco") },
+    { n: "76 m²", t: T("no maior deles", "in the largest of them", "en el más grande") }, { n: "0", t: T("meses de espera de obra", "months waiting for construction", "meses de espera de obra") }
+  ],
+  galeria: ["studio101","studio201","studio102","spa","academia","gourmet","reuniao","lobby","hall","edificio","noite","bondinho2","barcos"],
+  lazer: [
+    T("Spa com hidromassagem", "Spa with whirlpool", "Spa con hidromasaje"), T("Sauna a vapor", "Steam room", "Sauna de vapor"), T("Academia", "Gym", "Gimnasio"), T("Espaço gourmet com varanda", "Gourmet lounge with veranda", "Espacio gourmet con galería"), T("Sala de reunião", "Meeting room", "Sala de reuniones"),
+    T("Jardim contemplativo", "Contemplative garden", "Jardín contemplativo"), T("Lavanderia", "Laundry", "Lavandería"), T("Central de delivery", "Delivery room", "Central de delivery"), T("Bicicletário com recarga", "Bike room with charging", "Bicicletero con carga"), T("Fechadura eletrônica", "Keyless entry", "Cerradura electrónica"), T("Gerador de emergência", "Emergency generator", "Generador de emergencia")
+  ],
+  perto: [[T("Mureta da Urca", "Urca sea wall", "Mureta da Urca"), T("no bairro", "in the neighbourhood", "en el barrio")], [T("Praia Vermelha", "Praia Vermelha beach", "Praia Vermelha"), T("no bairro", "in the neighbourhood", "en el barrio")], [T("Bondinho do Pão de Açúcar", "Sugarloaf cable car", "Teleférico del Pan de Azúcar"), T("no bairro", "in the neighbourhood", "en el barrio")], [T("Pista Cláudio Coutinho", "Cláudio Coutinho trail", "Sendero Cláudio Coutinho"), T("no bairro", "in the neighbourhood", "en el barrio")]],
+  shortStay: false,
+  claim: T("Seja vizinho do pôr do sol mais encantador do Rio.", "Be neighbours with Rio's most enchanting sunset.", "Sé vecino del atardecer más encantador de Río."),
+  resumo: T("Uma casa art déco aos pés do Pão de Açúcar, restaurada e pronta. Três studios ainda esperam por dono.",
+    "An art deco house at the foot of Sugarloaf, restored and ready. Three studios await their owners.",
+    "Una casa art déco a los pies del Pan de Azúcar, restaurada y terminada. Tres studios esperan a sus dueños."),
+  abertura: {
+    t: T("Quem mora na Urca vive em um estado de espírito.", "Living in Urca is a state of mind.", "Quien vive en Urca vive en un estado de ánimo."),
+    p: T("Existe um Rio que fala baixo. Barcos balançando, casas claras sob a pedra, um copo gelado apoiado na mureta enquanto o céu passa do ouro ao vinho. Todo carioca sabe chegar. Quase nenhum consegue ficar. O bairro é pequeno, cercado de mar e de montanha, e guarda os seus endereços como quem guarda um segredo.",
+      "There is a Rio that speaks softly. Boats swaying, pale houses beneath the rock, a cold glass resting on the sea wall while the sky turns from gold to wine. Every local knows how to get here. Almost none manage to stay. The neighbourhood is small, hemmed in by sea and mountain, and keeps its addresses the way one keeps a secret.",
+      "Existe un Río que habla bajito. Barcos que se mecen, casas claras bajo la roca, una copa helada apoyada en la mureta mientras el cielo pasa del oro al vino. Todo carioca sabe llegar. Casi ninguno logra quedarse. El barrio es pequeño, rodeado de mar y montaña, y guarda sus direcciones como quien guarda un secreto.")
+  },
+  capitulos: [
+    { forma: "duo", fotos: ["bondinho","poente"], k: T("O bairro", "The neighbourhood", "El barrio"), t: T("O charme de ontem, com a luz de hoje", "Yesterday's charm in today's light", "El encanto de ayer con la luz de hoy"),
+      p: T("O bondinho sobe devagar, como subia nas fotos dos seus avós. O mundo inteiro atravessa o oceano para ver o Pão de Açúcar por uma tarde. Você vai vê-lo de chinelo, a caminho do pão.",
+        "The cable car climbs slowly, just as it did in your grandparents' photographs. People cross oceans to see Sugarloaf for one afternoon. You will see it in flip-flops, on your way to buy bread.",
+        "El teleférico sube despacio, como subía en las fotos de tus abuelos. El mundo entero cruza el océano para ver el Pan de Azúcar una tarde. Tú lo verás en ojotas, camino a la panadería.") },
+    { forma: "cheia", texto: "esq", fotos: ["edificio"], k: T("A casa", "The house", "La casa"), t: T("O art déco e o contemporâneo em uma nota só", "Art deco and contemporary in a single note", "El art déco y lo contemporáneo en una sola nota"),
+      p: T("De um lado, a casa preservada, com os detalhes originais restaurados. Do outro, um edifício novo que aprendeu com ela. Os vitrais da escada viraram azulejo, os gradis antigos inspiraram os novos. O projeto é da Cité Arquitetura, os jardins são da Embyá.",
+        "On one side, the preserved house with its original details restored. On the other, a new building that learned from it. The stained glass of the staircase became tile; the old ironwork inspired the new. Architecture by Cité Arquitetura, gardens by Embyá.",
+        "De un lado, la casa preservada, con sus detalles originales restaurados. Del otro, un edificio nuevo que aprendió de ella. Los vitrales de la escalera se volvieron azulejo, las rejas antiguas inspiraron las nuevas. El proyecto es de Cité Arquitetura, los jardines son de Embyá.") },
+    { forma: "lado", fotos: ["studio101","grade"], k: T("O interior", "Inside", "El interior"), t: T("Piso de desenho antigo, manhã sem relógio", "Old patterned floors, mornings without a clock", "Piso de dibujo antiguo, mañana sin reloj"),
+      p: T("Studios de 71 a 76 m², com varanda ou jardim próprio. O café passa, a porta fica aberta, o vento traz cheiro de mato e de mar. Tem tamanho de casa e a leveza de quem mora só com o que ama.",
+        "Studios from 71 to 76 m², with a veranda or a private garden. Coffee brews, the door stays open, the breeze carries forest and sea. The size of a house, with the lightness of living only with what you love.",
+        "Studios de 71 a 76 m², con galería o jardín propio. El café se hace, la puerta queda abierta, la brisa trae olor a selva y a mar. Tiene tamaño de casa y la liviandad de vivir solo con lo que amas.") },
+    { forma: "cheia", texto: "esq", fotos: ["spa"], k: T("O corpo", "The body", "El cuerpo"), t: T("Uma pausa que começa na pele", "A pause that begins on the skin", "Una pausa que empieza en la piel"),
+      p: T("Hidro, vapor, a pele ainda úmida sobre a madeira. Os azulejos foram desenhados só para o OBA, a partir dos vitrais da casa. Lá fora, as árvores da Odílio Bacelar fazem sombra. Ninguém está com pressa.",
+        "Whirlpool, steam, skin still damp against the wood. The tiles were drawn exclusively for OBA, from the stained glass of the house. Outside, the trees of Odílio Bacelar cast their shade. No one is in a hurry.",
+        "Hidromasaje, vapor, la piel todavía húmeda sobre la madera. Los azulejos fueron diseñados solo para OBA, a partir de los vitrales de la casa. Afuera, los árboles de Odílio Bacelar dan sombra. Nadie tiene apuro.") }
+  ],
+  frase: { foto: "barcos", t: T("O melhor lugar para viver é o seu.", "The best place to live is your own.", "El mejor lugar para vivir es el tuyo.") },
+  escassez: {
+    t: T("Vinte e nove já têm dono. Faltam três.", "Twenty-nine have owners. Three remain.", "Veintinueve ya tienen dueño. Faltan tres."),
+    p: T("O prédio novo está todo vendido. Restam três studios, e os três ficam dentro da casa art déco: 101, 102 e 201. O imóvel é preservado por decreto. Não existe outra igual para esperar.",
+      "The new building is completely sold. Three studios remain, all inside the art deco house: 101, 102 and 201. Protection by decree covers the property. There is no other like it to wait for.",
+      "El edificio nuevo está todo vendido. Quedan tres studios, y los tres están dentro de la casa art déco: 101, 102 y 201. El inmueble está preservado por decreto. No hay otra igual que esperar."),
+    itens: [["32", T("unidades no conjunto", "homes in the project", "unidades en el conjunto")], ["29", T("vendidas", "sold", "vendidas")], ["3", T("livres, na casa art déco", "available, in the art deco house", "libres, en la casa art déco")]]
+  },
+  investir: {
+    t: T("Raro para morar. Raro para ter.", "Rare to live in. Rare to own.", "Raro para vivir. Raro para tener."),
+    p: [
+      T("Pronto: com a chave na mão, você mora, aluga ou guarda, sem esperar obra.", "Ready: with the key in hand you can live in it, let it or simply hold it, with no construction wait.", "Terminado: con la llave en la mano puedes vivir, alquilar o conservar, sin esperar obra."),
+      T("Imóvel preservado, aos pés do Pão de Açúcar, um dos cartões-postais mais conhecidos do país.", "A protected property at the foot of Sugarloaf, one of the country's best-known landmarks.", "Inmueble preservado, a los pies del Pan de Azúcar, una de las postales más conocidas del país."),
+      T("Fluxo curto: 30% de sinal e o saldo em jan/2027, com financiamento.", "Short payment plan: 30% down and the balance in Jan 2027, with a mortgage or your own funds.", "Plan corto: 30% de seña y el saldo en ene 2027, con financiación.")
+    ]
+  },
+  fim: { t: T("O sol já vai se pôr. Venha ver de casa.", "The sun is about to set. Watch it from home.", "El sol ya va a ponerse. Míralo desde casa."), p: T("Este está pronto para visitar. Combine com o Rafael e conheça os três studios.", "This one is ready to visit. Arrange it with Rafael and see the three studios.", "Este está listo para visitar. Coordina con Rafael y conoce los tres studios.") },
+  legal: T("Memorial de incorporação prenotado em 30/10/2023 sob o nº 371374, 3º Ofício de Registro de Imóveis. As três unidades da tabela não têm vaga de garagem. Conjunto preservado pelo Decreto 7451/88: a fachada não pode ser alterada.",
+    "Development filing no. 371374 lodged on 30 Oct 2023, 3rd Real Estate Registry. The three listed homes have no parking space. Protected by Decree 7451/88: the façade cannot be altered.",
+    "Memoria de incorporación prenotada el 30/10/2023 con el nº 371374, 3º Registro de Inmuebles. Las tres unidades de la lista no tienen cochera. Conjunto preservado por el Decreto 7451/88: la fachada no puede modificarse."),
+  seo: { t: T("OBA Urca: studios prontos em casa art déco aos pés do Pão de Açúcar", "OBA Urca: ready studios in an art deco house below Sugarloaf", "OBA Urca: studios terminados en casa art déco junto al Pan de Azúcar") }
 },
 /* --------------------------------------------------------------------- CÉU */
 {

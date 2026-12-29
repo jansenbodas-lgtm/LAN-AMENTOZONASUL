@@ -143,7 +143,7 @@
     const precos = FAIXAS.filter((x) => EMPS.some((e) => [...e.unidades.map((u) => u[3]), ...e.tipos.map((y) => y.preco)].some((p) => p != null && p >= x.min && p < x.max)));
     app.innerHTML = `
       <section class="hero"><div class="wrap hero-copy">
-        <span class="k">Ipanema · Leblon · Arpoador · Laranjeiras · Humaitá</span>
+        <span class="k">Ipanema · Leblon · Arpoador · Urca · Laranjeiras · Humaitá</span>
         <h1>${t("h1a")} <em>${t("h1b")}</em></h1>
         <p>${t("heroP")}</p>
         <div class="cta-row"><a class="btn btn-light" href="#lista">${t("ver")}</a><button class="btn btn-line" type="button" data-lead>${WA} ${t("falar")}</button></div>
@@ -184,6 +184,9 @@
     ipa: '<svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="198"/><path d="M200 200 L200 2 A198 198 0 0 1 398 200 Z" class="cheio"/></svg>',
     amare: '<svg viewBox="0 0 1200 420" preserveAspectRatio="none"><path d="M0 400 C180 400 190 250 330 250 S470 120 640 120 S820 20 1200 20 M0 300 C140 300 170 150 300 150 S430 30 620 30 S760 -40 900 -40"/></svg>',
     ceu: '<svg viewBox="0 0 900 300"><path d="M210 40 H140 A110 110 0 0 0 140 260 H210 M560 40 H340 V260 H560 M340 150 H530 M400 0 H500 M640 40 V170 A90 90 0 0 0 820 170 V40"/></svg>',
+    arc: '<svg viewBox="0 0 600 420"><path d="M0 420 A420 420 0 0 1 420 0 H600 M110 420 A310 310 0 0 1 420 110 H600"/></svg>',
+    rio: '<svg viewBox="0 0 1200 420" preserveAspectRatio="none"><path d="M-40 0 C30 90 -90 170 -10 250 S-30 360 20 420 M24 0 C94 90 -26 170 54 250 S34 360 84 420 M88 0 C158 90 38 170 118 250 S98 360 148 420 M152 0 C222 90 102 170 182 250 S162 360 212 420 M216 0 C286 90 166 170 246 250 S226 360 276 420 M280 0 C350 90 230 170 310 250 S290 360 340 420 M344 0 C414 90 294 170 374 250 S354 360 404 420 M408 0 C478 90 358 170 438 250 S418 360 468 420 M472 0 C542 90 422 170 502 250 S482 360 532 420 M536 0 C606 90 486 170 566 250 S546 360 596 420 M600 0 C670 90 550 170 630 250 S610 360 660 420 M664 0 C734 90 614 170 694 250 S674 360 724 420 M728 0 C798 90 678 170 758 250 S738 360 788 420 M792 0 C862 90 742 170 822 250 S802 360 852 420 M856 0 C926 90 806 170 886 250 S866 360 916 420 M920 0 C990 90 870 170 950 250 S930 360 980 420 M984 0 C1054 90 934 170 1014 250 S994 360 1044 420 M1048 0 C1118 90 998 170 1078 250 S1058 360 1108 420 M1112 0 C1182 90 1062 170 1142 250 S1122 360 1172 420 M1176 0 C1246 90 1126 170 1206 250 S1186 360 1236 420"/></svg>',
+    oba: '<svg viewBox="0 0 1200 200" preserveAspectRatio="xMidYMax slice"><path d="M-100 200 V100 A100 100 0 0 1 100 100 V200 M0 200 V100 A100 100 0 0 1 200 100 V200 M100 200 V100 A100 100 0 0 1 300 100 V200 M200 200 V100 A100 100 0 0 1 400 100 V200 M300 200 V100 A100 100 0 0 1 500 100 V200 M400 200 V100 A100 100 0 0 1 600 100 V200 M500 200 V100 A100 100 0 0 1 700 100 V200 M600 200 V100 A100 100 0 0 1 800 100 V200 M700 200 V100 A100 100 0 0 1 900 100 V200 M800 200 V100 A100 100 0 0 1 1000 100 V200 M900 200 V100 A100 100 0 0 1 1100 100 V200 M1000 200 V100 A100 100 0 0 1 1200 100 V200 M1100 200 V100 A100 100 0 0 1 1300 100 V200"/></svg>',
     hum: '<svg viewBox="0 0 600 240"><path d="M0 238 H600 M60 238 V90 A60 60 0 0 1 180 90 V238 M240 238 V90 A60 60 0 0 1 360 90 V238 M420 238 V90 A60 60 0 0 1 540 90 V238"/></svg>'
   };
   const capitulo = (e, c, i) => {
@@ -229,7 +232,7 @@
         : `<figure class="inv-foto">${img(e, e.galeria[4])}</figure>`}
       </div></section>
       ${e.precoDe && e.fluxo.length ? `<section class="sim"><div class="wrap sim-grid"><div><span class="k">${t("simK")}</span><h2>${t("simT")}</h2><p>${t("simP")}</p><div class="sim-ctl">
-        ${[["preco", "simPreco", 500000, 6000000, 10000, e.precoDe], ["diaria", "simDiaria", 200, 4000, 10, e.simDiaria || 800], ["ocup", "simOcup", 20, 95, 5, 60], ["custo", "simCusto", 10, 60, 5, 30]].map(([id, r, a, b, s, v]) => `<label><span>${t(r)}<output id="o-${id}"></output></span><input type="range" id="s-${id}" min="${a}" max="${b}" step="${s}" value="${v}"></label>`).join("")}</div></div>
+        ${[["preco", "simPreco", 500000, 9000000, 10000, e.precoDe], ["diaria", "simDiaria", 200, 4000, 10, e.simDiaria || 800], ["ocup", "simOcup", 20, 95, 5, 60], ["custo", "simCusto", 10, 60, 5, 30]].map(([id, r, a, b, s, v]) => `<label><span>${t(r)}<output id="o-${id}"></output></span><input type="range" id="s-${id}" min="${a}" max="${b}" step="${s}" value="${v}"></label>`).join("")}</div></div>
         <div class="sim-out" aria-live="polite"><div><small>${t("simBruta")}</small><b id="r-bruta"></b></div><div><small>${t("simLiq")}</small><b id="r-liq"></b></div><div class="g"><small>${t("simAno")}</small><b id="r-ano"></b><span id="r-pct"></span></div></div>
         <p class="mini sim-nota">${t("simN")}</p></div></section>` : ""}
       <section class="plantas" id="plantas"><div class="wrap"><span class="k">${t("plK")}</span><h2>${t("plT")}</h2>

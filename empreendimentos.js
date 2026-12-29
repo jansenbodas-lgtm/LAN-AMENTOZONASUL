@@ -123,7 +123,7 @@ window.EMPREENDIMENTOS = [
       [T("13 a 21/2", "13–21 Feb", "13 al 21/2"), T("de 2027: Rio Open, no Jockey Club Brasileiro", "2027: Rio Open at the Jockey Club Brasileiro", "de 2027: Rio Open en el Jockey Club Brasileiro"), "ro"]
     ]
   },
-  fim: { t: T("Descubra um Leblon para poucos.", "Discover a Leblon for the few.", "Descubre un Leblon para pocos."), p: T("Conte qual planta mexeu com você. O Rafael mostra as unidades, os andares e a tabela.", "Tell us which layout moved you. Rafael will walk you through units, floors and prices.", "Cuéntanos qué planta te movió. Rafael te muestra unidades, pisos y precios.") },
+  fim: { t: T("Descubra um Leblon para poucos.", "Discover a Leblon for the few.", "Descubre un Leblon para pocos."), p: T("Informe a planta de sua preferência. O Rafael mostra as unidades, os andares e a tabela.", "Let us know which layout you prefer. Rafael will walk you through units, floors and prices.", "Indícanos la planta que prefieres. Rafael te muestra unidades, pisos y precios.") },
   legal: T("Memorial de incorporação prenotado em 29/10/2026 sob o nº 605219, 2º Ofício de Registro de Imóveis. Projeto legal: DC Arquitetura. Alguns serviços são pagos por uso.",
     "Development filing no. 605219 lodged on 29 Oct 2026 at the 2nd Real Estate Registry. Legal project by DC Arquitetura. Some services are charged per use.",
     "Memoria de incorporación prenotada el 29/10/2026 con el nº 605219, 2º Registro de Inmuebles. Proyecto legal: DC Arquitetura. Algunos servicios se pagan por uso."),

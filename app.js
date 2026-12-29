@@ -115,6 +115,16 @@
       </span>
     </a>`;
 
+  // Leva à seção; se as fotos acima carregarem depois e empurrarem a página, acerta a posição,
+  // a menos que a pessoa já tenha mexido na tela.
+  const busca = new URLSearchParams(location.search);
+  function irPara(alvo) {
+    if (!alvo) return;
+    const q = ["wheel", "touchstart", "keydown", "pointerdown"], vai = () => $(alvo).scrollIntoView({ behavior: "instant" });
+    const tempos = [300, 900, 1800, 3000].map((ms) => setTimeout(vai, ms));
+    q.forEach((n) => addEventListener(n, () => tempos.forEach(clearTimeout), { once: true, passive: true }));
+  }
+
   /* ---------- HOME ---------- */
   const semAcento = (b) => b.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
   const f = { bairro: "", tipo: "", preco: "", mom: "" };
@@ -137,6 +147,9 @@
   function home() {
     document.title = t("titulo");
     const m = hash.match(/^(bairro|tipo|preco|momento)-(.+)$/); if (m) f[m[1] === "momento" ? "mom" : m[1]] = m[2];
+    // ?bairro=ipanema, ?tipo=studio, ?momento=pronto: links dos anúncios que abrem a lista já filtrada
+    let porLink = false;
+    [["bairro", "bairro"], ["tipo", "tipo"], ["momento", "mom"]].forEach(([q, k]) => { const v = busca.get(q); if (v && /^[a-z0-9-]+$/.test(v)) { f[k] = v; if (filtrar().length) porLink = true; else f[k] = ""; } });
     const bairros = [...new Set(EMPS.map((e) => e.bairro))].map((b) => ({ id: semAcento(b), label: b }));
     const sel = (k, rot, ops) => `<label><span>${t(rot)}</span><select data-f="${k}"><option value="">${t("qualquer")}</option>${ops.map((o) => `<option value="${o.id}" ${f[k] === o.id ? "selected" : ""}>${esc(L(o.label))}</option>`).join("")}</select></label>`;
     const tipos = TIPOS.filter((x) => EMPS.some((e) => e.tipos.some((y) => y.id === x.id)));
@@ -161,7 +174,7 @@
     lista();
     $("#filtros").addEventListener("change", (ev) => { f[ev.target.dataset.f] = ev.target.value; lista(); });
     $("#limpar").onclick = () => { Object.keys(f).forEach((k) => f[k] = ""); $$("#filtros select").forEach((s) => s.value = ""); lista(); };
-    if (hash === "lista" || m) $("#lista").scrollIntoView();
+    if (porLink) irPara("#lista"); else if (hash === "lista" || m) $("#lista").scrollIntoView();
   }
 
   function depoimentos() {
@@ -226,11 +239,11 @@
       ${caps.slice(0, 2).join("")}
       <section class="nums"><dl class="wrap">${e.numeros.map((n) => `<div><dt>${esc(lang === "en" ? n.n.replace("9.300", "9,300").replace("2 e 3", "2 & 3").replace("Nº", "No.") : lang === "es" ? n.n.replace(" e ", " y ") : n.n)}</dt><dd>${esc(L(n.t))}</dd></div>`).join("")}</dl></section>
       ${caps.slice(2).join("")}
-      <section class="gal"><div class="wrap gal-head"><div><span class="k">${t("galK")}</span><h2>${esc(L(e.voz.gal))}</h2></div><div class="gal-nav"><button type="button" data-g="-1" aria-label="${t("ant")}">←</button><button type="button" data-g="1" aria-label="${t("prox")}">→</button></div></div>
+      <section class="gal" id="fotos"><div class="wrap gal-head"><div><span class="k">${t("galK")}</span><h2>${esc(L(e.voz.gal))}</h2></div><div class="gal-nav"><button type="button" data-g="-1" aria-label="${t("ant")}">←</button><button type="button" data-g="1" aria-label="${t("prox")}">→</button></div></div>
         <div class="gal-faixa" id="faixa" tabindex="0" aria-label="${t("galK")}">${e.galeria.map((k) => `<button type="button" data-zoom="${foto(e, k)}" aria-label="${t("ampliar")}">${img(e, k, 'loading="lazy"', "(max-width:900px) 85vw, 640px")}</button>`).join("")}</div>
         <p class="wrap mini">${t("galNota")}</p></section>
       ${rioHTML(e)}
-      <section class="inv"><div class="wrap inv-grid">
+      <section class="inv" id="pagamento"><div class="wrap inv-grid">
         <div class="inv-txt"><span class="k">${t("investK")}</span><h2>${esc(L(e.investir.t))}</h2><ul>${e.investir.p.map((p) => `<li>${esc(L(p))}</li>`).join("")}</ul>${cta(e, "receber", "", "btn-real")}</div>
         ${e.fluxo.length ? `<div class="fluxo"><h3>${t("fluxoT")}</h3>${refs.length > 1 ? `<label><span>${t("fluxoU")}</span><select id="fluxoSel">${refs.map((r, i) => `<option value="${r.v}" ${i === ini ? "selected" : ""}>${esc(r.r)} · ${brl(r.v)}</option>`).join("")}</select></label>` : `<p class="fluxo-ref">${esc(refs[0].r)}: <b>${brl(refs[0].v)}</b></p>`}<div id="fluxo"></div><p class="mini">${t("fluxoN", { m: mes })}</p></div>`
         : `<figure class="inv-foto">${img(e, e.galeria[4])}</figure>`}
@@ -246,8 +259,8 @@
         ${e.unidades.length ? `<div class="wrap tab"><h3>${t("tabT")}</h3><div class="tab-x"><table class="${e.unidades.length > 7 ? "curta" : ""}" id="tab"><thead><tr><th>${t("tabU")}</th><th>${t("tabTipo")}</th><th>${t("tabA")}</th><th>${t("tabV")}</th><th></th></tr></thead><tbody>${[...e.unidades].sort((a, b) => a[3] - b[3]).map((u) => `<tr><td>${u[0]}</td><td>${esc(tipoNome(u[1]))}</td><td>${u[2] ? area(u[2]) : t("consulta")}</td><td><b>${brl(u[3])}</b></td><td><button class="linkish" type="button" data-lead="${e.slug}" data-tipo="${u[1]}" data-unid="${u[0]}">${t("tabQ")} →</button></td></tr>`).join("")}</tbody></table></div>
           ${e.unidades.length > 7 ? `<button class="btn btn-line" type="button" id="tabMais">${t("tabMais", { n: e.unidades.length })}</button>` : ""}<p class="mini">${t("tabN", { m: mes })}</p></div>` : ""}
       </section>
-      <section class="vida"><div class="wrap vida-grid"><div><span class="k">${esc(L(e.voz.laz))}</span><ul class="laz">${e.lazer.map((x) => `<li>${esc(L(x))}</li>`).join("")}</ul></div>
-        <div><span class="k">${t("locK")}</span><ul class="perto">${e.perto.map((p) => `<li><span>${esc(L(p[0]))}</span><b>${esc(L(p[1]))}</b></li>`).join("")}</ul><p class="end">${esc(e.endereco)}</p><a class="linkish" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.mapa)}" target="_blank" rel="noopener">${t("mapa")} →</a></div></div></section>
+      <section class="vida"><div class="wrap vida-grid"><div id="lazer"><span class="k">${esc(L(e.voz.laz))}</span><ul class="laz">${e.lazer.map((x) => `<li>${esc(L(x))}</li>`).join("")}</ul></div>
+        <div id="local"><span class="k">${t("locK")}</span><ul class="perto">${e.perto.map((p) => `<li><span>${esc(L(p[0]))}</span><b>${esc(L(p[1]))}</b></li>`).join("")}</ul><p class="end">${esc(e.endereco)}</p><a class="linkish" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.mapa)}" target="_blank" rel="noopener">${t("mapa")} →</a></div></div></section>
       <section class="fim">${img(e, e.fotos.final, 'loading="lazy"', "100vw")}<div class="wrap">${logo(e)}<h2>${esc(L(e.fim.t))}</h2><p>${esc(L(e.fim.p))}</p>${cta(e)}</div></section>
       <section class="outros"><div class="wrap"><h2>${esc(L(e.voz.outros))}</h2><div class="outros-g">${EMPS.filter((o) => o !== e).map((o) => `<a href="${url(o.slug)}" style="--e:${o.tema.escuro}">${img(o, o.fotos.capa, 'loading="lazy"', "(max-width:900px) 50vw, 25vw")}${logo(o)}<small>${esc(o.bairro)}</small></a>`).join("")}</div>
         <p class="mini">${esc(t("incorpT", { i: lang === "en" ? e.incorporadora.replace(" e ", " and ") : lang === "es" ? e.incorporadora.replace(" e ", " y ") : e.incorporadora, a: L(e.arquitetura) }))} ${esc(L(e.legal))} ${t("legal")}</p></div></section>
@@ -266,8 +279,8 @@
       const s = $("#fluxoSel"); mostra(s ? +s.value : e.precoDe);
       if (s) s.onchange = () => { mostra(+s.value); };
     }
-    // ?ver=plantas|precos: links dos anúncios que abrem direto na seção
-    const ver = new URLSearchParams(location.search).get("ver"); if (/^(plantas|precos)$/.test(ver)) setTimeout(() => $("#" + ver).scrollIntoView(), 300);
+    // ?ver=plantas|precos|fotos|pagamento|lazer|local: links dos anúncios que abrem direto na seção
+    irPara({ plantas: "#plantas", precos: "#precos", fotos: "#fotos", pagamento: "#pagamento", lazer: "#lazer", local: "#local" }[busca.get("ver")]);
   }
 
   /* ---------- foto ampliada ---------- */

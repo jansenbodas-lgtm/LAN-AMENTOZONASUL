@@ -13,14 +13,15 @@ window.TEXTOS = {
   ver: T("Escolher o meu endereço", "Choose my address", "Elegir mi dirección"),
   cred: T("Perspectiva ilustrada: LeBleu Signature Studios", "Artist's impression: LeBleu Signature Studios", "Perspectiva ilustrada: LeBleu Signature Studios"),
   listaK: T("A seleção", "The selection", "La selección"),
-  listaT: T("Dez histórias. Uma delas começa com você.", "Ten stories. One of them begins with you.", "Diez historias. Una de ellas empieza contigo."),
+  listaT: T("Doze histórias. Uma delas começa com você.", "Twelve stories. One of them begins with you.", "Doce historias. Una de ellas empieza contigo."),
   listaP: T("Cada endereço tem um humor, uma luz, uma noite diferente. Entre devagar e repare em qual deles acelera o seu pulso.", "Each address has its own mood, its own light, its own kind of night. Step in slowly and notice which one quickens your pulse.", "Cada dirección tiene su humor, su luz, su noche. Entra despacio y fíjate cuál te acelera el pulso."),
   fBairro: T("Bairro", "Neighbourhood", "Barrio"), fTipo: T("Tipologia", "Type", "Tipología"), fPreco: T("Preço", "Price", "Precio"), fMom: T("Momento", "Stage", "Etapa"),
   qualquer: T("Todos", "All", "Todos"), limpar: T("Limpar filtros", "Clear filters", "Limpiar filtros"),
   nada: T("Nenhum empreendimento com essa combinação agora.", "No project matches this combination right now.", "Ningún proyecto con esa combinación por ahora."),
   entrar: T("Entrar na história", "Step into the story", "Entrar en la historia"),
   aPartir: T("a partir de", "from", "desde"), referencia: T("referência de tabela", "list reference", "referencia de lista"), consulta: T("Sob consulta", "On request", "A consultar"),
-  st_lancamento: T("Lançamento", "New launch", "Lanzamiento"), st_obras: T("Em obras", "Under construction", "En obra"), st_pronto: T("Pronto para morar", "Ready to move in", "Listo para vivir"), st_consulta: T("Consulte o prazo", "Ask for completion date", "Consulta el plazo"),
+  st_lancamento: T("Lançamento", "New launch", "Lanzamiento"), st_obras: T("Em obras", "Under construction", "En obra"), st_pronto: T("Pronto para morar", "Ready to move in", "Listo para vivir"), st_consulta: T("Consulte o prazo", "Ask for completion date", "Consulta el plazo"), st_vendido: T("100% vendido", "Sold out", "100% vendido"),
+  espera: T("Entrar na lista de espera", "Join the waiting list", "Entrar en la lista de espera"), esperaK: T("Lista de espera", "Waiting list", "Lista de espera"), avisar: T("Avisar se surgir revenda", "Tell me about resales", "Avisarme si hay reventa"), conhecer: T("Conhecer o {e}", "Discover {e}", "Conocer {e}"),
 
   rioK: T("O Rio", "Rio", "Río"),
   rioT: T("O mundo inteiro quer passar as férias aqui.", "The whole world wants to holiday here.", "El mundo entero quiere pasar sus vacaciones aquí."),
@@ -79,6 +80,7 @@ window.TEXTOS = {
   okT2: T("Falta um toque, {n}.", "One tap left, {n}.", "Falta un toque, {n}."), okP2: T("Não conseguimos registrar seus dados agora. Chame o Rafael no WhatsApp para garantir o atendimento.", "We could not save your details just now. Message Rafael on WhatsApp to make sure you are looked after.", "No pudimos registrar tus datos ahora. Escríbele a Rafael por WhatsApp para asegurar la atención."),
   okWa: T("Falar com o Rafael no WhatsApp", "Message Rafael on WhatsApp", "Hablar con Rafael por WhatsApp"), okNum: T("Ou ligue: +55 21 99690-3909", "Or call: +55 21 99690-3909", "O llama: +55 21 99690-3909"),
   waMsg: T("Olá, Rafael! Sou {n}. Acabei de ver {e} no site e tenho interesse em {t}. Pode me enviar tabela e disponibilidade?", "Hello Rafael! I'm {n}. I just saw {e} on the website and I'm interested in {t}. Could you send me prices and availability?", "¡Hola, Rafael! Soy {n}. Acabo de ver {e} en el sitio y me interesa {t}. ¿Me envías precios y disponibilidad?"),
+  waEspera: T("Olá, Rafael! Sou {n}. Vi no site que o {e} está 100% vendido e quero entrar na lista de espera. Tenho interesse em {t}. O que ainda está disponível no Leblon?", "Hello Rafael! I'm {n}. I saw on the website that {e} is sold out and I'd like to join the waiting list. I'm interested in {t}. What is still available in Leblon?", "¡Hola, Rafael! Soy {n}. Vi en el sitio que {e} está 100% vendido y quiero entrar en la lista de espera. Me interesa {t}. ¿Qué sigue disponible en Leblon?"),
   waGeral: T("os lançamentos da Zona Sul", "the South Zone projects", "los proyectos de la Zona Sur"), waOpc: T("conhecer as opções", "seeing the options", "conocer las opciones"),
   fechar: T("Fechar", "Close", "Cerrar"), ant: T("Anterior", "Previous", "Anterior"), prox: T("Próxima", "Next", "Siguiente"), ampliar: T("Ampliar", "Enlarge", "Ampliar")
 };

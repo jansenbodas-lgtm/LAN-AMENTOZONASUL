@@ -64,6 +64,53 @@
       }
     },
     {
+      "slug": "lazur",
+      "nome": "L'azur",
+      "assinatura": "Leblon Praia Studios",
+      "incorporadora": "Brix",
+      "bairro": "Leblon",
+      "endereco": "Rua General Urquiza, 16, Leblon",
+      "status": "lancamento",
+      "entrega": "Sob consulta",
+      "tabela": null,
+      "precoAPartirDe": null,
+      "precoReferencia": null,
+      "unidadesNaTabela": null,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "32–38 m²",
+          "valor": null
+        },
+        {
+          "tipologia": "Double suíte",
+          "metragem": "55–70 m²",
+          "valor": null
+        },
+        {
+          "tipologia": "Cobertura duplex",
+          "metragem": "77–96 m²",
+          "valor": null
+        }
+      ],
+      "pagina": "/lazur",
+      "foto": "/img/e/lazur/varanda801-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "L'azur Leblon Praia Studios: vista mar na General Urquiza | JBI Imóveis",
+          "desc": "Studios, double suítes e coberturas na General Urquiza, 16, a poucos passos da Praia do Leblon. Todas as unidades com vista para o mar."
+        },
+        "en": {
+          "titulo": "L'azur Leblon Praia Studios: sea-view homes near the beach | JBI Imóveis",
+          "desc": "Studios, double suites and penthouses at Rua General Urquiza, 16, a few steps from Leblon beach. Every home has a sea view."
+        },
+        "es": {
+          "titulo": "L'azur Leblon Praia Studios: vista al mar en Leblon | JBI Imóveis",
+          "desc": "Studios, dobles suites y penthouses en General Urquiza, 16, a pocos pasos de la playa de Leblon. Todas las unidades con vista al mar."
+        }
+      }
+    },
+    {
       "slug": "swell",
       "nome": "SWELL",
       "assinatura": "Ipanema All Suites",
@@ -453,6 +500,68 @@
         "es": {
           "titulo": "HUM Humaitá: 2 y 3 dormitorios con vista al Cristo | JBI Imóveis",
           "desc": "Histórico, único, moderno. Una casona preservada y 92 apartamentos entre Lagoa, Jardim Botânico y Botafogo."
+        }
+      }
+    },
+    {
+      "slug": "dias-ferreira",
+      "nome": "Dias Ferreira",
+      "assinatura": "Leblon Studios",
+      "incorporadora": "Brix",
+      "bairro": "Leblon",
+      "endereco": "Rua Dias Ferreira, 618, Leblon",
+      "status": "vendido",
+      "entrega": "Julho de 2028",
+      "tabela": null,
+      "precoAPartirDe": null,
+      "precoReferencia": null,
+      "unidadesNaTabela": null,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "29–35 m²",
+          "valor": null
+        },
+        {
+          "tipologia": "Quarto e sala",
+          "metragem": "29–30 m²",
+          "valor": null
+        },
+        {
+          "tipologia": "Double suíte",
+          "metragem": "41–58 m²",
+          "valor": null
+        },
+        {
+          "tipologia": "Garden",
+          "metragem": "51–59 m²",
+          "valor": null
+        },
+        {
+          "tipologia": "2 quartos",
+          "metragem": "42 m²",
+          "valor": null
+        },
+        {
+          "tipologia": "Cobertura linear",
+          "metragem": "38–113 m²",
+          "valor": null
+        }
+      ],
+      "pagina": "/dias-ferreira",
+      "foto": "/img/e/dias-ferreira/noite-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "Dias Ferreira Leblon Studios: 100% vendido, lista de espera | JBI Imóveis",
+          "desc": "42 residências e 4 lojas na Dias Ferreira, 618. Todas vendidas. Entre na lista de espera ou conheça outro endereço da Brix, a poucas quadras, perto do mar."
+        },
+        "en": {
+          "titulo": "Dias Ferreira Leblon Studios: sold out, waiting list | JBI Imóveis",
+          "desc": "42 homes and 4 shops at Rua Dias Ferreira, 618. All sold. Join the waiting list, or discover another Brix address, a few blocks away and close to the sea."
+        },
+        "es": {
+          "titulo": "Dias Ferreira Leblon Studios: 100% vendido, lista de espera | JBI Imóveis",
+          "desc": "42 residencias y 4 locales en Dias Ferreira, 618. Todo vendido. Entra en la lista de espera o conoce otra dirección de Brix, a pocas cuadras y cerca del mar."
         }
       }
     }

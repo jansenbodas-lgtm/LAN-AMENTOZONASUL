@@ -34,7 +34,8 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} }
   };
   const WA = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>';
-  const precoTxt = (e) => e.precoDe ? `<small>${t(e.precoTipo === "ref" ? "referencia" : "aPartir")}</small> <b>${brl(e.precoDe)}</b>` : `<b>${t("consulta")}</b>`;
+  const vendido = (e) => !!e && e.status === "vendido", semPreco = (e) => vendido(e) ? "st_vendido" : "consulta";
+  const precoTxt = (e) => e.precoDe ? `<small>${t(e.precoTipo === "ref" ? "referencia" : "aPartir")}</small> <b>${brl(e.precoDe)}</b>` : `<b>${t(semPreco(e))}</b>`;
 
   /* ---------- origem do lead (UTM) ---------- */
   const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "gbraid", "wbraid", "fbclid"];
@@ -187,6 +188,8 @@
     arc: '<svg viewBox="0 0 600 420"><path d="M0 420 A420 420 0 0 1 420 0 H600 M110 420 A310 310 0 0 1 420 110 H600"/></svg>',
     rio: '<svg viewBox="0 0 1200 420" preserveAspectRatio="none"><path d="M-40 0 C30 90 -90 170 -10 250 S-30 360 20 420 M24 0 C94 90 -26 170 54 250 S34 360 84 420 M88 0 C158 90 38 170 118 250 S98 360 148 420 M152 0 C222 90 102 170 182 250 S162 360 212 420 M216 0 C286 90 166 170 246 250 S226 360 276 420 M280 0 C350 90 230 170 310 250 S290 360 340 420 M344 0 C414 90 294 170 374 250 S354 360 404 420 M408 0 C478 90 358 170 438 250 S418 360 468 420 M472 0 C542 90 422 170 502 250 S482 360 532 420 M536 0 C606 90 486 170 566 250 S546 360 596 420 M600 0 C670 90 550 170 630 250 S610 360 660 420 M664 0 C734 90 614 170 694 250 S674 360 724 420 M728 0 C798 90 678 170 758 250 S738 360 788 420 M792 0 C862 90 742 170 822 250 S802 360 852 420 M856 0 C926 90 806 170 886 250 S866 360 916 420 M920 0 C990 90 870 170 950 250 S930 360 980 420 M984 0 C1054 90 934 170 1014 250 S994 360 1044 420 M1048 0 C1118 90 998 170 1078 250 S1058 360 1108 420 M1112 0 C1182 90 1062 170 1142 250 S1122 360 1172 420 M1176 0 C1246 90 1126 170 1206 250 S1186 360 1236 420"/></svg>',
     oba: '<svg viewBox="0 0 1200 200" preserveAspectRatio="xMidYMax slice"><path d="M-100 200 V100 A100 100 0 0 1 100 100 V200 M0 200 V100 A100 100 0 0 1 200 100 V200 M100 200 V100 A100 100 0 0 1 300 100 V200 M200 200 V100 A100 100 0 0 1 400 100 V200 M300 200 V100 A100 100 0 0 1 500 100 V200 M400 200 V100 A100 100 0 0 1 600 100 V200 M500 200 V100 A100 100 0 0 1 700 100 V200 M600 200 V100 A100 100 0 0 1 800 100 V200 M700 200 V100 A100 100 0 0 1 900 100 V200 M800 200 V100 A100 100 0 0 1 1000 100 V200 M900 200 V100 A100 100 0 0 1 1100 100 V200 M1000 200 V100 A100 100 0 0 1 1200 100 V200 M1100 200 V100 A100 100 0 0 1 1300 100 V200"/></svg>',
+    lazur: '<svg viewBox="0 0 1200 300" preserveAspectRatio="none"><path d="M0 90 C150 0 250 0 400 90 S650 180 800 90 S1050 0 1200 90 M0 180 C150 90 250 90 400 180 S650 270 800 180 S1050 90 1200 180 M0 270 C150 180 250 180 400 270 S650 360 800 270 S1050 180 1200 270"/></svg>',
+    dias: '<svg viewBox="0 0 900 420"><path d="M0 60 H640 A120 120 0 0 1 760 180 V420 M0 130 H620 A90 90 0 0 1 710 220 V420 M0 200 H600 A60 60 0 0 1 660 260 V420 M0 270 H580 A30 30 0 0 1 610 300 V420"/></svg>',
     hum: '<svg viewBox="0 0 600 240"><path d="M0 238 H600 M60 238 V90 A60 60 0 0 1 180 90 V238 M240 238 V90 A60 60 0 0 1 360 90 V238 M420 238 V90 A60 60 0 0 1 540 90 V238"/></svg>'
   };
   const capitulo = (e, c, i) => {
@@ -194,7 +197,8 @@
     if (c.forma === "cheia") return `<section class="cap cheia ${i % 2 && c.texto !== "esq" ? "dir" : ""}">${img(e, c.fotos[0], 'loading="lazy"', "100vw")}<div class="wrap">${txt}</div></section>`;
     return `<section class="cap ${c.forma} ${i % 2 ? "inv" : ""}"><div class="wrap cap-grid"><div class="cap-fotos">${c.fotos.map((k, j) => `<figure class="f${j + 1}">${img(e, k)}</figure>`).join("")}</div>${txt}</div></section>`;
   };
-  const cta = (e, k = "quero", tipo = "", cls = "btn-acc") => `<button class="btn ${cls}" type="button" data-lead="${e.slug}" data-tipo="${tipo}">${t(k)}</button>`;
+  // vendido: o 1º botão vira lista de espera e o 2º leva ao projeto em `alternativa`
+  const cta = (e, k = "quero", tipo = "", cls = "btn-acc") => vendido(e) && k === "receber" && emp(e.alternativa) ? `<a class="btn ${cls}" href="${url(e.alternativa)}">${t("conhecer", { e: emp(e.alternativa).nome })}</a>` : `<button class="btn ${cls}" type="button" data-lead="${e.slug}" data-tipo="${tipo}">${t(vendido(e) ? "espera" : k)}</button>`;
 
   function pagina(e) {
     const th = e.tema, S = (x) => document.body.style.setProperty(...x);
@@ -215,7 +219,7 @@
           <h1>${esc(L(e.claim))}</h1>
           <p class="e-res">${esc(L(e.resumo))}</p>
           <div class="cta-row">${cta(e)}${cta(e, "receber", "", "btn-line")}</div>
-          <ul class="e-fatos"><li><small>${t("enderecoL")}</small>${esc(e.endereco)}</li><li><small>${t("entregaL")}</small>${esc(L(e.entrega))}</li><li>${e.precoDe ? `<small>${t(e.precoTipo === "ref" ? "referencia" : "aPartir")}</small>${brl(e.precoDe)}` : `<small>${t("fPreco")}</small>${t("consulta")}`}</li></ul>
+          <ul class="e-fatos"><li><small>${t("enderecoL")}</small>${esc(e.endereco)}</li><li><small>${t("entregaL")}</small>${esc(L(e.entrega))}</li><li>${e.precoDe ? `<small>${t(e.precoTipo === "ref" ? "referencia" : "aPartir")}</small>${brl(e.precoDe)}` : `<small>${t("fPreco")}</small>${t(semPreco(e))}`}</li></ul>
         </div>
       </section>
       <section class="abre"><div class="traco" aria-hidden="true">${TRACO[th.classe]}</div><div class="wrap"><h2>${esc(L(e.abertura.t))}</h2><p>${esc(L(e.abertura.p))}</p></div></section>
@@ -238,7 +242,7 @@
       <section class="plantas" id="plantas"><div class="wrap"><span class="k">${t("plK")}</span><h2>${t("plT")}</h2>
         <div class="abas" role="group" aria-label="${t("plK")}">${e.plantas.map((p, i) => `<button type="button" data-pl="${i}" aria-pressed="${!i}">${esc(L(p.nome))}</button>`).join("")}</div>
         <button class="pl-foto" type="button" id="plFoto" aria-label="${t("ampliar")}"><img alt="" id="plImg"></button>
-        <div class="tipos">${e.tipos.map((x) => `<div><h3>${esc(L(x.nome))}</h3><span>${x.area}</span><p>${x.preco ? `<small>${t(e.precoTipo === "ref" ? "referencia" : "aPartir")}</small> ${brl(x.preco)}` : t("consulta")}</p><button class="linkish" type="button" data-lead="${e.slug}" data-tipo="${x.id}">${t("plBtn")} →</button></div>`).join("")}</div>
+        <div class="tipos">${e.tipos.map((x) => `<div><h3>${esc(L(x.nome))}</h3><span>${x.area}</span><p>${x.preco ? `<small>${t(e.precoTipo === "ref" ? "referencia" : "aPartir")}</small> ${brl(x.preco)}` : t(semPreco(e))}</p><button class="linkish" type="button" data-lead="${e.slug}" data-tipo="${x.id}">${t(vendido(e) ? "avisar" : "plBtn")} →</button></div>`).join("")}</div>
       </div></section>
       <section class="frase">${img(e, e.frase.foto, 'loading="lazy"', "100vw")}<p class="wrap">${esc(L(e.frase.t))}</p></section>
       <section class="esc" id="precos"><div class="wrap esc-grid"><div><span class="k">${t("escK")}</span><h2>${esc(L(e.escassez.t))}</h2><p>${esc(L(e.escassez.p))}</p>${cta(e, "quero", "", "btn-claro")}</div>
@@ -297,7 +301,7 @@
     ctx = { e, unid };
     const ops = e ? e.tipos.map((x) => ({ pt: x.nome.pt, v: L(x.nome) + " · " + x.area, id: x.id })) : TIPOS.filter((x) => EMPS.some((y) => y.tipos.some((z) => z.id === x.id))).map((x) => ({ pt: x.label.pt, v: L(x.label), id: x.id }));
     $("#f-tipologia").innerHTML = `<option value="">${t("lEsc")}</option>` + ops.map((o) => `<option value="${esc(o.pt)}" ${o.id === (tipo || (!e && f.tipo)) ? "selected" : ""}>${esc(o.v)}</option>`).join("") + `<option value="Ainda não decidiu">${t("lNao")}</option>`;
-    $("#leadEyebrow").textContent = e ? e.nome + " " + e.assinatura + (unid ? " · " + unid : "") : "JBI Imóveis";
+    $("#leadEyebrow").textContent = e ? e.nome + " " + e.assinatura + (unid ? " · " + unid : "") + (vendido(e) ? " · " + t("esperaK") : "") : "JBI Imóveis";
     $("#leadSubmit").textContent = t("lEnviar"); $("#leadSubmit").disabled = false;
     form.hidden = false; $("#leadOk").hidden = true; $$(".err", form).forEach((x) => x.hidden = true);
     const s = ls.get("leadDraft", {}); ["nome", "telefone", "email"].forEach((k) => { if (s[k] && !form[k].value) form[k].value = s[k]; });
@@ -320,7 +324,7 @@
     const lead = {
       nome, telefone: v("telefone"), email, tipologia: v("tipologia") + (ctx.unid ? " · unidade " + ctx.unid : ""),
       empreendimento: e ? `${e.nome} ${e.assinatura}` : "Portal Lançamentos Zona Sul", empreendimentoSlug: e ? e.slug : "geral",
-      busca: e ? "Página do empreendimento" : buscaTxt() || "Página inicial", idioma: { pt: "Português", en: "Inglês", es: "Espanhol" }[lang],
+      busca: vendido(e) ? "Lista de espera (100% vendido)" : e ? "Página do empreendimento" : buscaTxt() || "Página inicial", idioma: { pt: "Português", en: "Inglês", es: "Espanhol" }[lang],
       origem: utm.utm_source ? [utm.utm_source, utm.utm_medium, utm.utm_campaign].filter(Boolean).join(" / ") : "Site",
       utm, pagina: location.href, referrer: document.referrer || "", ...metaIds(), aceiteContato: $("#f-ok").checked
     };
@@ -328,7 +332,7 @@
     const btn = $("#leadSubmit"); btn.disabled = true; btn.textContent = t("lEnviando");
     const ok = await Store.add(lead); if (ok) anunciosLead(lead);
     const n = nome.split(/\s+/)[0], decidiu = v("tipologia") !== "Ainda não decidiu";
-    const msg = t("waMsg", { n: nome, e: e ? lead.empreendimento : t("waGeral"), t: decidiu ? tipoTela + (ctx.unid ? " (" + ctx.unid + ")" : "") : t("waOpc") });
+    const msg = t(vendido(e) ? "waEspera" : "waMsg", { n: nome, e: e ? lead.empreendimento : t("waGeral"), t: decidiu ? tipoTela + (ctx.unid ? " (" + ctx.unid + ")" : "") : t("waOpc") });
     $("#okTitle").textContent = t(ok ? "okT" : "okT2", { n }); $("#okText").textContent = t(ok ? "okP" : "okP2");
     $("#okWa").innerHTML = WA + " " + t("okWa"); $("#okWa").href = `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(msg)}`; $("#okNum").textContent = t("okNum");
     form.hidden = true; $("#leadOk").hidden = false; $("#okWa").focus();

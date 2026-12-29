@@ -112,6 +112,83 @@ window.EMPREENDIMENTOS = [
     "Memoria de incorporación prenotada el 29/10/2026 con el nº 605219, 2º Registro de Inmuebles. Proyecto legal: DC Arquitetura. Algunos servicios se pagan por uso."),
   seo: { t: T("LeBleu Signature Studios, Leblon: studios a 250 m da praia", "LeBleu Signature Studios, Leblon: studios 250 m from the beach", "LeBleu Signature Studios, Leblon: studios a 250 m de la playa") }
 },
+/* ------------------------------------------------------------------- LAZUR */
+{
+  slug: "lazur", nome: "L'azur", assinatura: "Leblon Praia Studios", bairro: "Leblon", status: "lancamento",
+  endereco: "Rua General Urquiza, 16, Leblon", mapa: "Rua General Urquiza, 16, Leblon, Rio de Janeiro",
+  incorporadora: "Brix", arquitetura: T("Arquitetura: Marcelo de Mattos Bezerra, com colaboração de Guilherme Lozinsky e consultoria do a+ arquitetura. Interiores: Jean de Just. Arte: Aura Galeria. Construção: RASA", "Architecture: Marcelo de Mattos Bezerra, with Guilherme Lozinsky and consultancy by a+ arquitetura. Interiors: Jean de Just. Art: Aura Galeria. Construction: RASA", "Arquitectura: Marcelo de Mattos Bezerra, con la colaboración de Guilherme Lozinsky y consultoría de a+ arquitetura. Interiores: Jean de Just. Arte: Aura Galeria. Construcción: RASA"),
+  entrega: T("Sob consulta", "On request", "A consultar"),
+  tema: { classe: "lazur", escuro: "#123F49", acento: "#E0BE96", tinta: "#2B2320", realce: "#86402A", papel: "#F4F2EC", papel2: "#E4DDD1", claro: "#FBFAF6",
+    titulo: "Tenor Sans", corpo: "Figtree", fontes: "Tenor+Sans&family=Figtree:wght@300;400;500;600" },
+  tabela: null, precoDe: null, precoTipo: null, totalUnidades: 23,
+  fotos: { capa: "varanda801", hero: "cobertura", final: "inclinada", rio: "praia" },
+  tipos: [ { id: "studio", nome: T("Studio"), area: "32–38 m²", preco: null }, { id: "double", nome: T("Double suíte", "Double suite", "Doble suite"), area: "55–70 m²", preco: null }, { id: "cobertura", nome: T("Cobertura duplex", "Duplex penthouse", "Penthouse dúplex"), area: "77–96 m²", preco: null } ],
+  unidades: [], fluxo: [],
+  plantas: [
+    { src: "p-302", nome: T("Studio · 32 m²") }, { src: "p-301", nome: T("Studio · 37 m²") }, { src: "p-303", nome: T("Studio · 38 m²") }, { src: "p-101", nome: T("Studio 101 · 37 m²") }, { src: "p-201", nome: T("Double 201 · 55 m²") }, { src: "p-502", nome: T("Double 502 · 70 m²") }, { src: "p-902", nome: T("Cobertura 902 · 77 m²", "Penthouse 902 · 77 m²", "Penthouse 902 · 77 m²") }, { src: "p-903", nome: T("Cobertura 903 · 96 m²", "Penthouse 903 · 96 m²", "Penthouse 903 · 96 m²") }
+  ],
+  numeros: [
+    { n: "100%", t: T("das unidades com vista para o mar", "of the homes with a sea view", "de las unidades con vista al mar") }, { n: "23", t: T("unidades no prédio inteiro", "homes in the whole building", "unidades en todo el edificio") }, { n: "32–96", t: T("m² privativos", "m² of private area", "m² privados") }, { n: "2", t: T("coberturas duplex", "duplex penthouses", "penthouses dúplex") }
+  ],
+  galeria: ["terraco903","varanda803","suite802","piscina","repouso","suite502","tacas","cobertura903","academia","vista902","sauna","noite","drama","entrada","market"],
+  lazer: [
+    T("Piscina climatizada", "Heated pool", "Piscina climatizada"), T("Sauna a vapor", "Steam sauna", "Sauna de vapor"), T("Banheira recovery", "Recovery tub", "Bañera recovery"), T("Espaço contemplativo", "Contemplation space", "Espacio contemplativo"), T("Academia", "Gym", "Gimnasio"), T("Minimercado", "Mini market", "Minimercado"), T("Lavanderia", "Laundry", "Lavandería"), T("Reconhecimento facial na entrada", "Facial recognition at the entrance", "Reconocimiento facial en la entrada"), T("Fechadura biométrica", "Biometric door lock", "Cerradura biométrica")
+  ],
+  perto: [[T("Praia do Leblon", "Leblon beach", "Playa de Leblon"), T("a poucos passos", "a few steps", "a pocos pasos")], [T("Rua Dias Ferreira", "Rua Dias Ferreira", "Rua Dias Ferreira"), T("próxima", "nearby", "cerca")], [T("Shopping Leblon", "Shopping Leblon mall", "Shopping Leblon"), T("no bairro", "in the neighbourhood", "en el barrio")], [T("Baixo Bebê", "Baixo Bebê beach area", "Baixo Bebê"), T("no bairro", "in the neighbourhood", "en el barrio")]],
+  shortStay: false,
+  claim: T("O azul entra antes de você.", "The blue walks in before you do.", "El azul entra antes que tú."),
+  resumo: T("Studios, double suítes e coberturas na General Urquiza, 16, a poucos passos da Praia do Leblon. Todas as unidades com vista para o mar.",
+    "Studios, double suites and penthouses at Rua General Urquiza, 16, a few steps from Leblon beach. Every home has a sea view.",
+    "Studios, dobles suites y penthouses en General Urquiza, 16, a pocos pasos de la playa de Leblon. Todas las unidades con vista al mar."),
+  abertura: {
+    t: T("Você vai lembrar da primeira vez que abriu esta cortina.", "You will remember the first time you opened this curtain.", "Vas a recordar la primera vez que abriste esta cortina."),
+    p: T("O quarto ainda no escuro, o lençol morno, o barulho das ondas chegando baixinho. Você levanta descalço, puxa o tecido e o azul ocupa tudo: a parede, a cama, a pele. Ninguém diz nada por um tempo. É assim que o dia começa na General Urquiza, 16.",
+      "The room still dark, the sheets warm, the sound of the waves arriving softly. You get up barefoot, draw the fabric and the blue takes over everything: the wall, the bed, your skin. Nobody speaks for a while. This is how the day begins at General Urquiza, 16.",
+      "El cuarto todavía a oscuras, la sábana tibia, el sonido de las olas llegando bajito. Te levantas descalzo, corres la tela y el azul lo ocupa todo: la pared, la cama, la piel. Nadie dice nada por un rato. Así empieza el día en General Urquiza, 16.")
+  },
+  capitulos: [
+    { forma: "cheia", fotos: ["irmaos"], k: T("O lugar", "The place", "El lugar"), t: T("Entre o azul do mar e o Dois Irmãos", "Between the blue of the sea and the Dois Irmãos peaks", "Entre el azul del mar y el Dois Irmãos"),
+      p: T("Do lado de cá, a areia do Leblon. Do lado de lá, a montanha que o mundo inteiro fotografa. O L'azur nasce num dos últimos terrenos tão próximos do mar, na parte mais tranquila do bairro. É perto o bastante para voltar da praia ainda molhado.",
+        "On this side, the sand of Leblon. On the other, the mountain the whole world photographs. L'azur rises on one of the last plots this close to the sea, in the quietest part of the neighbourhood. Close enough to walk home from the beach still wet.",
+        "De este lado, la arena de Leblon. Del otro, la montaña que todo el mundo fotografía. L'azur nace en uno de los últimos terrenos tan cercanos al mar, en la parte más tranquila del barrio. Lo bastante cerca para volver de la playa todavía mojado.") },
+    { forma: "duo", fotos: ["janela","suite802"], k: T("A manhã", "The morning", "La mañana"), t: T("Todos os quartos olham para fora", "Every room looks outward", "Todos los cuartos miran hacia afuera"),
+      p: T("O arquiteto virou as salas para a frente, para a vista e para a brisa. Por dentro, Jean de Just misturou a leveza carioca com o charme parisiense: madeira clara, pedra, linho. Dá vontade de ficar na cama. Dá vontade de não ficar sozinho nela.",
+        "The architect turned the living spaces to the front, to the view and the breeze. Inside, Jean de Just blended Rio's lightness with Parisian charm: pale wood, stone, linen. It makes you want to stay in bed. And not to stay there alone.",
+        "El arquitecto giró las salas hacia el frente, hacia la vista y la brisa. Por dentro, Jean de Just mezcló la ligereza carioca con el encanto parisino: madera clara, piedra, lino. Dan ganas de quedarse en la cama. Y de no quedarse solo en ella.") },
+    { forma: "cheia", fotos: ["piscina"], k: T("L'azur Spa"), t: T("Depois da praia, a pausa", "After the beach, the pause", "Después de la playa, la pausa"),
+      p: T("Tire o sal com calma. No subsolo, a luz desce entre folhas e pedra bruta até a piscina climatizada. Duas taças na borda, sauna a vapor, um silêncio que quase não existe no Rio. O tempo aqui obedece a você.",
+        "Rinse off the salt slowly. Below ground, light falls through leaves and rough stone onto the heated pool. Two glasses on the edge, a steam sauna, a silence almost unheard of in Rio. Here, time does as you say.",
+        "Quítate la sal con calma. En el subsuelo, la luz baja entre hojas y piedra hasta la piscina climatizada. Dos copas en el borde, sauna de vapor, un silencio que casi no existe en Río. Aquí el tiempo te obedece.") },
+    { forma: "lado", fotos: ["cobertura903","inclinada"], k: T("As coberturas", "The penthouses", "Las penthouses"), t: T("Duas chaves abrem o céu", "Two keys open the sky", "Dos llaves abren el cielo"),
+      p: T("São só duas coberturas duplex, a 902 e a 903. Pérgola de madeira, espaço para a hidro, mesa posta para o jantar e o mar inteiro como convidado. O sol se põe, alguém acende uma vela, e ninguém olha o relógio.",
+        "There are only two duplex penthouses, 902 and 903. A timber pergola, room for a hot tub, a table set for dinner and the whole sea as your guest. The sun goes down, someone lights a candle, and nobody checks the time.",
+        "Son solo dos penthouses dúplex, la 902 y la 903. Pérgola de madera, espacio para el hidromasaje, la mesa puesta para la cena y el mar entero como invitado. Cae el sol, alguien enciende una vela y nadie mira el reloj.") },
+    { forma: "cheia", fotos: ["noite"], k: T("A noite", "The night", "La noche"), t: T("Luz acesa, varanda aberta, Leblon lá embaixo", "Lights on, balcony open, Leblon below", "Luz encendida, balcón abierto, Leblon abajo"),
+      p: T("Jantar na Dias Ferreira, voltar a pé, com o vento do mar na nuca. Aço corten, madeira e vidro guardam 23 unidades. Quem passa na calçada olha para cima e imagina quem mora ali.",
+        "Dinner on Dias Ferreira, then the walk home with the sea breeze on the back of your neck. Corten steel, timber and glass hold 23 homes. People on the pavement look up and wonder who lives there.",
+        "Cenar en Dias Ferreira y volver a pie, con el viento del mar en la nuca. Acero corten, madera y vidrio guardan 23 unidades. Quien pasa por la vereda mira hacia arriba e imagina quién vive ahí.") }
+  ],
+  frase: { foto: "mulher", t: T("Há um azul que transforma tudo à sua volta.", "There is a blue that transforms everything around it.", "Hay un azul que transforma todo a su alrededor.") },
+  escassez: {
+    t: T("O mar não aumenta de tamanho. A quadra da praia também não.", "The sea does not get any bigger. Neither does the beach block.", "El mar no crece. La cuadra de la playa tampoco."),
+    p: T("Vinte e três unidades no prédio inteiro. Duas coberturas. Um terreno que a própria incorporadora descreve como um dos últimos tão próximos do mar. Na outra ponta da mesma rua, na esquina com a Dias Ferreira, um prédio da Brix já está 100% vendido.",
+      "Twenty-three homes in the whole building. Two penthouses. A plot the developer itself describes as one of the last this close to the sea. At the other end of the same street, on the corner of Dias Ferreira, a Brix building is already 100% sold.",
+      "Veintitrés unidades en todo el edificio. Dos penthouses. Un terreno que la propia desarrolladora describe como uno de los últimos tan cercanos al mar. En la otra punta de la misma calle, en la esquina con Dias Ferreira, un edificio de Brix ya está 100% vendido."),
+    itens: [["23", T("unidades no total", "homes in total", "unidades en total")], ["2", T("coberturas duplex", "duplex penthouses", "penthouses dúplex")], ["1", T("double suíte de 70 m²", "double suite of 70 m²", "doble suite de 70 m²")]]
+  },
+  investir: {
+    t: T("O azul que todo hóspede procura", "The blue every guest is looking for", "El azul que todo huésped busca"),
+    p: [
+      T("Studio compacto, vista para o mar e Leblon no mesmo endereço: três coisas que raramente aparecem juntas.", "A compact studio, a sea view and Leblon at one address: three things that rarely come together.", "Studio compacto, vista al mar y Leblon en una misma dirección: tres cosas que rara vez aparecen juntas."),
+      T("Um estudo da operadora Charlie (nov/2025), feito para outro prédio da Brix no Leblon, aponta diárias médias de R$ 553 a R$ 855 na região para studios e quarto e sala de padrão superior e luxo. Fonte: AirDNA. É dado histórico, sem garantia de rentabilidade.", "A study by operator Charlie (Nov 2025), made for another Brix building in Leblon, shows average nightly rates of R$553 to R$855 in the area for upscale and luxury studios and one-bedrooms. Source: AirDNA. Historical data, with no guarantee of returns.", "Un estudio de la operadora Charlie (nov/2025), hecho para otro edificio de Brix en Leblon, indica tarifas medias de R$ 553 a R$ 855 por noche en la zona para studios y un dormitorio de categoría superior y lujo. Fuente: AirDNA. Dato histórico, sin garantía de rentabilidad."),
+      T("A obra é por administração: o comprador paga o custo da construção, não um preço fechado. O Rafael mostra as contas antes de você decidir.", "The building is delivered at cost: buyers pay the actual construction cost rather than a fixed price. Rafael goes through the numbers with you before you decide.", "La obra es por administración: el comprador paga el costo de la construcción, no un precio cerrado. Rafael te muestra las cuentas antes de decidir.")
+    ]
+  },
+  fim: { t: T("A cortina ainda está fechada. Abra.", "The curtain is still closed. Open it.", "La cortina sigue cerrada. Ábrela."), p: T("Diga qual planta fez você parar. O Rafael confirma valores, prazo e o que ainda está disponível.", "Tell us which layout made you stop. Rafael will confirm prices, completion date and what is still available.", "Dinos qué planta te hizo detenerte. Rafael confirma valores, plazo y lo que sigue disponible.") },
+  legal: T("Obra por administração. Licença de obras 01/0447/2025A. Hidro, deck e piscina das coberturas são kits contratados à parte.", "Built under a construction-at-cost contract. Building permit 01/0447/2025A. Hot tub, deck and pool in the penthouses are optional kits at extra cost.", "Obra por administración. Licencia de obra 01/0447/2025A. Hidromasaje, deck y piscina de las penthouses son kits contratados aparte."),
+  seo: { t: T("L'azur Leblon Praia Studios: vista mar na General Urquiza", "L'azur Leblon Praia Studios: sea-view homes near the beach", "L'azur Leblon Praia Studios: vista al mar en Leblon") }
+  /* Fontes: L'azur Book Versão Digital (07/11/2025), book de plantas e lâmina. 23 = soma do quadro de áreas. Sem tabela de preços no material. */
+},
 /* ------------------------------------------------------------------- SWELL */
 {
   slug: "swell", nome: "SWELL", assinatura: "Ipanema All Suites", bairro: "Ipanema", status: "lancamento",
@@ -863,5 +940,78 @@ window.EMPREENDIMENTOS = [
   fim: { t: T("Suba os degraus. A casa é sua.", "Climb the steps. The house is yours.", "Sube los escalones. La casa es tuya."), p: T("Conte quantos quartos você procura. O Rafael confirma valores e disponibilidade.", "Tell us how many bedrooms you need. Rafael will confirm prices and availability.", "Cuéntanos cuántos dormitorios buscas. Rafael confirma valores y disponibilidad.") },
   legal: T("", "", ""),
   seo: { t: T("HUM Humaitá: 2 e 3 quartos com vista para o Cristo", "HUM Humaitá: 2 and 3 bedrooms with a view of Christ", "HUM Humaitá: 2 y 3 dormitorios con vista al Cristo") }
+},
+/* ----------------------------------------------------------- DIAS FERREIRA */
+{
+  slug: "dias-ferreira", nome: "Dias Ferreira", assinatura: "Leblon Studios", bairro: "Leblon", status: "vendido", alternativa: "lazur",
+  endereco: "Rua Dias Ferreira, 618, Leblon", mapa: "Rua Dias Ferreira, 618, Leblon, Rio de Janeiro",
+  incorporadora: "Brix", arquitetura: T("Arquitetura: A+ Arquitetura. Interiores: La Rous Studio. Curadoria de arte: Galeria Aura", "Architecture: A+ Arquitetura. Interiors: La Rous Studio. Art curation: Galeria Aura", "Arquitectura: A+ Arquitetura. Interiores: La Rous Studio. Curaduría de arte: Galeria Aura"),
+  entrega: T("Julho de 2028", "July 2028", "Julio de 2028"),
+  tema: { classe: "dias", escuro: "#3E3A34", acento: "#D3CDB4", tinta: "#2F2B26", realce: "#76552F", papel: "#ECE9E2", papel2: "#CFCBBC", claro: "#F7F5F0",
+    titulo: "Syncopate", corpo: "Barlow", fontes: "Syncopate:wght@400;700&family=Barlow:wght@300;400;500;600" },
+  tabela: null, precoDe: null, precoTipo: null, totalUnidades: 42,
+  fotos: { capa: "noite", hero: "piscina2", final: "gourmet", rio: "palmeiras" },
+  tipos: [ { id: "studio", nome: T("Studio"), area: "29–35 m²", preco: null }, { id: "1q", nome: T("Quarto e sala", "1 bedroom", "1 dormitorio"), area: "29–30 m²", preco: null }, { id: "double", nome: T("Double suíte", "Double suite", "Doble suite"), area: "41–58 m²", preco: null }, { id: "garden", nome: T("Garden"), area: "51–59 m²", preco: null }, { id: "2q", nome: T("2 quartos", "2 bedrooms", "2 dormitorios"), area: "42 m²", preco: null }, { id: "cobertura", nome: T("Cobertura linear", "Penthouse", "Penthouse"), area: "38–113 m²", preco: null } ],
+  unidades: [], fluxo: [],
+  plantas: [
+    { src: "p-201", nome: T("Studio · 35 m²") }, { src: "p-306", nome: T("Quarto e sala · 30 m²", "1 bedroom · 30 m²", "1 dormitorio · 30 m²") }, { src: "p-505", nome: T("Double · 41 m²") }, { src: "p-207", nome: T("Double garden · 59 m²") }, { src: "p-803", nome: T("2 quartos · 42 m²", "2 bedrooms · 42 m²", "2 dormitorios · 42 m²") }, { src: "p-801", nome: T("Cobertura 801 · 55 m²", "Penthouse 801 · 55 m²", "Penthouse 801 · 55 m²") }, { src: "p-802", nome: T("Cobertura 802 · 82 m²", "Penthouse 802 · 82 m²", "Penthouse 802 · 82 m²") }, { src: "p-604", nome: T("Cobertura 604 · 113 m²", "Penthouse 604 · 113 m²", "Penthouse 604 · 113 m²") }
+  ],
+  numeros: [
+    { n: "100%", t: T("vendido", "sold", "vendido") }, { n: "42", t: T("residências", "homes", "residencias") }, { n: "4", t: T("lojas no térreo", "street-level shops", "locales a la calle") }, { n: "2028", t: T("entrega prevista para julho", "completion due in July", "entrega prevista para julio") }
+  ],
+  galeria: ["fachada","jardins","piscina","studio","lobby","double","garden","terraco","ducha","academia","sauna","coworking","market","lavanderia","bicicletario","bar"],
+  lazer: [
+    T("Piscina no rooftop", "Rooftop pool", "Piscina en el rooftop"), T("Spa e banheira de imersão", "Spa and soaking tub", "Spa y bañera de inmersión"), T("Sauna"), T("Academia", "Gym", "Gimnasio"), T("Espaço gourmet com self bar", "Gourmet lounge with self bar", "Espacio gourmet con self bar"), T("Lobby com biblioteca", "Lobby with library", "Lobby con biblioteca"), T("Coworking"), T("Minimercado e maleiro", "Mini market and luggage room", "Minimercado y guardaequipaje"), T("Lavanderia 24 h", "24-hour laundry", "Lavandería 24 h"), T("Bicicletário", "Bike storage", "Bicicletero")
+  ],
+  perto: [[T("Praia do Leblon", "Leblon beach", "Playa de Leblon"), T("a poucos passos", "a few steps", "a pocos pasos")], [T("Metrô Antero de Quental", "Antero de Quental metro", "Metro Antero de Quental"), T("a pé", "walking distance", "a pie")], [T("CT Boucherie, Sushi Leblon, Celeiro", "CT Boucherie, Sushi Leblon, Celeiro", "CT Boucherie, Sushi Leblon, Celeiro"), T("na rua", "on the street", "en la calle")], [T("Livraria Argumento", "Argumento bookshop", "Librería Argumento"), T("na rua", "on the street", "en la calle")]],
+  shortStay: true,
+  claim: T("A rua mais desejada do Leblon já escolheu os seus donos.", "Leblon's most desired street has already chosen its owners.", "La calle más deseada de Leblon ya eligió a sus dueños."),
+  resumo: T("42 residências e 4 lojas na Dias Ferreira, 618. Todas vendidas. Entre na lista de espera ou conheça outro endereço da Brix, a poucas quadras, perto do mar.",
+    "42 homes and 4 shops at Rua Dias Ferreira, 618. All sold. Join the waiting list, or discover another Brix address, a few blocks away and close to the sea.",
+    "42 residencias y 4 locales en Dias Ferreira, 618. Todo vendido. Entra en la lista de espera o conoce otra dirección de Brix, a pocas cuadras y cerca del mar."),
+  abertura: {
+    t: T("Algumas ruas a gente atravessa. Nesta, a gente fica.", "Some streets you cross. On this one, you stay.", "Algunas calles se cruzan. En esta, uno se queda."),
+    p: T("Começa com um café que vira almoço. Depois uma vitrine, um encontro na calçada, uma taça que alguém insiste em pagar. Quando você percebe, já é noite, a rua está acesa e ninguém quer ir embora. As quarenta e duas residências já são de quem resolveu ficar.",
+      "It begins with a coffee that turns into lunch. Then a shop window, a chance meeting on the pavement, a glass someone insists on paying for. Before you know it, it is night, the street is glowing and nobody wants to leave. All forty-two homes now belong to people who decided to stay.",
+      "Empieza con un café que se vuelve almuerzo. Después una vidriera, un encuentro en la vereda, una copa que alguien insiste en pagar. Cuando te das cuenta es de noche, la calle está encendida y nadie quiere irse. Cuarenta y dos residencias ya son de quienes decidieron quedarse.")
+  },
+  capitulos: [
+    { forma: "duo", fotos: ["mesa","vinho"], k: T("Gastronomia", "Food", "Gastronomía"), t: T("O jantar mora no térreo da sua vida", "Dinner lives downstairs", "La cena vive en la planta baja de tu vida"),
+      p: T("CT Boucherie, Sushi Leblon, Celeiro, Belmonte. Do restaurante premiado ao bar de esquina, tudo a passos de casa. Você desce sem reserva, volta sem pressa, e o gosto do vinho sobe com você no elevador.",
+        "CT Boucherie, Sushi Leblon, Celeiro, Belmonte. From award-winning restaurants to the corner bar, all steps from home. You go down without a booking, come back without hurrying, and the taste of wine rides up in the lift with you.",
+        "CT Boucherie, Sushi Leblon, Celeiro, Belmonte. Del restaurante premiado al bar de la esquina, todo a pasos de casa. Bajas sin reserva, vuelves sin prisa, y el sabor del vino sube contigo en el ascensor.") },
+    { forma: "cheia", fotos: ["irmaos"], k: T("O Leblon", "Leblon", "Leblon"), t: T("Entre o mar e a montanha", "Between the sea and the mountain", "Entre el mar y la montaña"),
+      p: T("A poucos passos, a praia. No horizonte, o Dois Irmãos ficando dourado. É a luz que faz estranhos conversarem na areia e que traz gente do mundo inteiro para cá, ano após ano.",
+        "A few steps away, the beach. On the horizon, the Dois Irmãos peaks turning gold. It is the light that makes strangers talk on the sand and brings people from all over the world here, year after year.",
+        "A pocos pasos, la playa. En el horizonte, el Dois Irmãos volviéndose dorado. Es la luz que hace conversar a desconocidos en la arena y que trae gente de todo el mundo, año tras año.") },
+    { forma: "cheia", fotos: ["piscina"], k: T("Rooftop"), t: T("No topo, o Leblon se revela", "At the top, Leblon reveals itself", "En lo alto, Leblon se revela"),
+      p: T("A água acende antes das estrelas. Piscina, spa, sauna e banheira de imersão acima da copa das árvores, com vista para o Morro Dois Irmãos. O tipo de fim de tarde que se conta baixinho.",
+        "The water lights up before the stars. Pool, spa, sauna and soaking tub above the treetops, with a view of the Dois Irmãos peaks. The kind of evening you describe in a whisper.",
+        "El agua se enciende antes que las estrellas. Piscina, spa, sauna y bañera de inmersión sobre la copa de los árboles, con vista al Morro Dois Irmãos. El tipo de atardecer que se cuenta en voz baja.") },
+    { forma: "lado", fotos: ["studio","double"], k: T("Por dentro", "Inside", "Por dentro"), t: T("Madeira escura, luz baixa, porta fechada", "Dark wood, low light, closed door", "Madera oscura, luz baja, puerta cerrada"),
+      p: T("O La Rous Studio desenhou ambientes que abraçam: madeira, tons neutros, texturas que pedem a mão. Lá fora a rua continua. Aqui dentro, só vocês dois sabem que horas são.",
+        "La Rous Studio designed rooms that hold you close: wood, neutral tones, textures that ask to be touched. Outside, the street carries on. In here, only the two of you know what time it is.",
+        "La Rous Studio diseñó ambientes que abrazan: madera, tonos neutros, texturas que piden la mano. Afuera la calle sigue. Aquí dentro, solo ustedes dos saben qué hora es.") }
+  ],
+  frase: { foto: "homem", t: T("Quem chegou primeiro ficou com o pôr do sol.", "Those who came first kept the sunset.", "Quien llegó primero se quedó con el atardecer.") },
+  escassez: {
+    t: T("Vendido. Do térreo ao oitavo andar.", "Sold. From the street to the eighth floor.", "Vendido. De la planta baja al octavo piso."),
+    p: T("As 42 residências e as 4 lojas têm dono. A lista de espera não garante uma unidade: se um proprietário decidir revender, o Rafael avisa você. E, na rua General Urquiza, o L'azur ainda está sendo escrito.",
+      "All 42 homes and 4 shops have owners. The waiting list does not guarantee a unit: if an owner decides to resell, Rafael will let you know. And on Rua General Urquiza, L'azur is still being written.",
+      "Las 42 residencias y los 4 locales tienen dueño. La lista de espera no garantiza una unidad: si un propietario decide revender, Rafael te avisa. Y en la calle General Urquiza, L'azur todavía se está escribiendo."),
+    itens: [["42", T("residências vendidas", "homes sold", "residencias vendidas")], ["4", T("lojas vendidas", "shops sold", "locales vendidos")], ["0", T("unidades disponíveis", "units available", "unidades disponibles")]]
+  },
+  investir: {
+    t: T("O que esta rua acaba de provar", "What this street has just proved", "Lo que esta calle acaba de demostrar"),
+    p: [
+      T("Tudo vendido bem antes da entrega, prevista para julho de 2028. Quando o endereço é raro, a decisão não espera a obra.", "Sold out well before completion, due in July 2028. When the address is rare, the decision does not wait for the building.", "Todo vendido mucho antes de la entrega, prevista para julio de 2028. Cuando la dirección es rara, la decisión no espera la obra."),
+      T("O estudo da operadora Charlie (nov/2025) aponta diárias médias de R$ 553 a R$ 855 na região para studios e quarto e sala de padrão superior e luxo. Fonte: AirDNA. É dado histórico, sem garantia de rentabilidade.", "The study by operator Charlie (Nov 2025) shows average nightly rates of R$553 to R$855 in the area for upscale and luxury studios and one-bedrooms. Source: AirDNA. Historical data, with no guarantee of returns.", "El estudio de la operadora Charlie (nov/2025) indica tarifas medias de R$ 553 a R$ 855 por noche en la zona para studios y un dormitorio de categoría superior y lujo. Fuente: AirDNA. Dato histórico, sin garantía de rentabilidad."),
+      T("Perdeu este? O L'azur, da mesma Brix, fica na General Urquiza, 16, com vista para o mar em todas as unidades.", "Missed this one? L'azur, also by Brix, is at General Urquiza, 16, with a sea view from every home.", "¿Te perdiste este? L'azur, también de Brix, está en General Urquiza, 16, con vista al mar en todas las unidades.")
+    ]
+  },
+  fim: { t: T("Da próxima vez, chegue antes.", "Next time, arrive first.", "La próxima vez, llega antes."), p: T("Deixe seu contato. O Rafael avisa se surgir uma revenda aqui e conta o que ainda está disponível no Leblon.", "Leave your details. Rafael will let you know if a resale comes up here, and tell you what is still available in Leblon.", "Deja tu contacto. Rafael te avisa si surge una reventa aquí y te cuenta qué sigue disponible en Leblon.") },
+  legal: T("Empreendimento 100% vendido, conforme quadro de disponibilidade da incorporadora de 21/12/2026.", "Project 100% sold, according to the developer's availability chart of 21 December 2026.", "Proyecto 100% vendido, según el cuadro de disponibilidad de la desarrolladora del 21/12/2026."),
+  seo: { t: T("Dias Ferreira Leblon Studios: 100% vendido, lista de espera", "Dias Ferreira Leblon Studios: sold out, waiting list", "Dias Ferreira Leblon Studios: 100% vendido, lista de espera") }
+  /* Fontes: book digital PT, ficha técnica, quadro de disponibilidade (21/12/2026) e estudo Charlie (27/11/2025), pasta da Brix. Para reabrir vendas: trocar status. */
 }
 ];

@@ -143,7 +143,7 @@
     const precos = FAIXAS.filter((x) => EMPS.some((e) => [...e.unidades.map((u) => u[3]), ...e.tipos.map((y) => y.preco)].some((p) => p != null && p >= x.min && p < x.max)));
     app.innerHTML = `
       <section class="hero"><div class="wrap hero-copy">
-        <span class="k">Ipanema · Leblon · Humaitá</span>
+        <span class="k">Ipanema · Leblon · Arpoador · Laranjeiras · Humaitá</span>
         <h1>${t("h1a")} <em>${t("h1b")}</em></h1>
         <p>${t("heroP")}</p>
         <div class="cta-row"><a class="btn btn-light" href="#lista">${t("ver")}</a><button class="btn btn-line" type="button" data-lead>${WA} ${t("falar")}</button></div>
@@ -182,11 +182,13 @@
     swell: '<svg viewBox="0 0 300 420"><path d="M60 420 V120 A60 60 0 1 1 120 180 H290"/><circle cx="120" cy="120" r="26"/></svg>',
     arti: '<svg viewBox="0 0 600 420"><path d="M0 90 H230 A130 130 0 0 1 360 220 V420 M360 0 V90 A130 130 0 0 0 490 220 H600"/></svg>',
     ipa: '<svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="198"/><path d="M200 200 L200 2 A198 198 0 0 1 398 200 Z" class="cheio"/></svg>',
+    amare: '<svg viewBox="0 0 1200 420" preserveAspectRatio="none"><path d="M0 400 C180 400 190 250 330 250 S470 120 640 120 S820 20 1200 20 M0 300 C140 300 170 150 300 150 S430 30 620 30 S760 -40 900 -40"/></svg>',
+    ceu: '<svg viewBox="0 0 900 300"><path d="M210 40 H140 A110 110 0 0 0 140 260 H210 M560 40 H340 V260 H560 M340 150 H530 M400 0 H500 M640 40 V170 A90 90 0 0 0 820 170 V40"/></svg>',
     hum: '<svg viewBox="0 0 600 240"><path d="M0 238 H600 M60 238 V90 A60 60 0 0 1 180 90 V238 M240 238 V90 A60 60 0 0 1 360 90 V238 M420 238 V90 A60 60 0 0 1 540 90 V238"/></svg>'
   };
   const capitulo = (e, c, i) => {
     const txt = `<div class="cap-txt"><span class="k">${esc(L(c.k))}</span><h2>${esc(L(c.t))}</h2><p>${esc(L(c.p))}</p></div>`;
-    if (c.forma === "cheia") return `<section class="cap cheia ${i % 2 ? "dir" : ""}">${img(e, c.fotos[0], 'loading="lazy"', "100vw")}<div class="wrap">${txt}</div></section>`;
+    if (c.forma === "cheia") return `<section class="cap cheia ${i % 2 && c.texto !== "esq" ? "dir" : ""}">${img(e, c.fotos[0], 'loading="lazy"', "100vw")}<div class="wrap">${txt}</div></section>`;
     return `<section class="cap ${c.forma} ${i % 2 ? "inv" : ""}"><div class="wrap cap-grid"><div class="cap-fotos">${c.fotos.map((k, j) => `<figure class="f${j + 1}">${img(e, k)}</figure>`).join("")}</div>${txt}</div></section>`;
   };
   const cta = (e, k = "quero", tipo = "", cls = "btn-acc") => `<button class="btn ${cls}" type="button" data-lead="${e.slug}" data-tipo="${tipo}">${t(k)}</button>`;
@@ -227,7 +229,7 @@
         : `<figure class="inv-foto">${img(e, e.galeria[4])}</figure>`}
       </div></section>
       ${e.precoDe && e.fluxo.length ? `<section class="sim"><div class="wrap sim-grid"><div><span class="k">${t("simK")}</span><h2>${t("simT")}</h2><p>${t("simP")}</p><div class="sim-ctl">
-        ${[["preco", "simPreco", 1000000, 6000000, 10000, e.precoDe], ["diaria", "simDiaria", 200, 4000, 50, 800], ["ocup", "simOcup", 20, 95, 5, 60], ["custo", "simCusto", 10, 60, 5, 30]].map(([id, r, a, b, s, v]) => `<label><span>${t(r)}<output id="o-${id}"></output></span><input type="range" id="s-${id}" min="${a}" max="${b}" step="${s}" value="${v}"></label>`).join("")}</div></div>
+        ${[["preco", "simPreco", 500000, 6000000, 10000, e.precoDe], ["diaria", "simDiaria", 200, 4000, 10, e.simDiaria || 800], ["ocup", "simOcup", 20, 95, 5, 60], ["custo", "simCusto", 10, 60, 5, 30]].map(([id, r, a, b, s, v]) => `<label><span>${t(r)}<output id="o-${id}"></output></span><input type="range" id="s-${id}" min="${a}" max="${b}" step="${s}" value="${v}"></label>`).join("")}</div></div>
         <div class="sim-out" aria-live="polite"><div><small>${t("simBruta")}</small><b id="r-bruta"></b></div><div><small>${t("simLiq")}</small><b id="r-liq"></b></div><div class="g"><small>${t("simAno")}</small><b id="r-ano"></b><span id="r-pct"></span></div></div>
         <p class="mini sim-nota">${t("simN")}</p></div></section>` : ""}
       <section class="plantas" id="plantas"><div class="wrap"><span class="k">${t("plK")}</span><h2>${t("plT")}</h2>

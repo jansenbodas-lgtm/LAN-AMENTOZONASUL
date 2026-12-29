@@ -206,6 +206,95 @@ window.EMPREENDIMENTOS = [
     "Memoria de incorporación del 16/10/2026, protocolo nº 723549, 5º Registro de Inmuebles. Proyecto legal: DC Arquitetura. Sin cocheras. Algunos servicios se pagan por uso."),
   seo: { t: T("SWELL Ipanema All Suites: studios na quadra da praia", "SWELL Ipanema All Suites: studios on the beach block", "SWELL Ipanema All Suites: studios en la cuadra de la playa") }
 },
+/* ------------------------------------------------------------------ AMARÉ */
+{
+  slug: "amare", nome: "Amaré", assinatura: "Arpoador", bairro: "Arpoador", status: "consulta",
+  endereco: "Rua Raul Pompéia, 12, Arpoador (Copacabana)", mapa: "Rua Raul Pompéia, 12, Copacabana, Rio de Janeiro",
+  incorporadora: "Progress (Grupo CTV)", arquitetura: T("Fachada: Cité Arquitetura. Interiores: Dudi Duarte", "Façade: Cité Arquitetura. Interiors: Dudi Duarte", "Fachada: Cité Arquitetura. Interiores: Dudi Duarte"),
+  entrega: T("A confirmar", "To be confirmed", "A confirmar"),
+  tema: { classe: "amare", escuro: "#1F2C57", acento: "#D9BD94", tinta: "#1F2C57", realce: "#22659B", papel: "#F5F8FB", papel2: "#DFE9F3", claro: "#FFFFFF",
+    titulo: "Unbounded", corpo: "Red Hat Display", fontes: "Unbounded:wght@200;300;400&family=Red+Hat+Display:wght@400;500;600;700" },
+  tabela: T("dezembro de 2026", "December 2026", "diciembre de 2026"),
+  precoDe: 1769202, precoTipo: "de", totalUnidades: 22, simDiaria: 580,
+  fotos: { capa: "capa", hero: "hero", final: "porsol", rio: "ipanema" },
+  tipos: [
+    { id: "studio", nome: T("Studio"), area: "30–40 m²", preco: 1769202 },
+    { id: "duplex", nome: T("Duplex 2 quartos", "2-bedroom duplex", "Dúplex 2 dormitorios"), area: "74–83 m²", preco: 3166215 }
+  ],
+  unidades: [["602","duplex",76.68,3166215],["604","studio",40.45,1769202]],
+  fluxo: [
+    { pct: 15, nome: T("Sinal", "Down payment", "Seña") }, { pct: 7.5, nome: T("Parcela de jan/2027", "January 2027 instalment", "Cuota de ene 2027") },
+    { pct: 7.5, nome: T("Parcela única, fev/2027", "Single payment, Feb 2027", "Cuota única, feb 2027") }, { pct: 70, nome: T("Financiamento, mar/2027", "Balance / mortgage, Mar 2027", "Saldo / financiación, mar 2027") }
+  ],
+  plantas: [
+    { src: "p-decorado", nome: T("Studio decorado", "Show studio", "Studio decorado") },
+    { src: "p-pav5", nome: T("5º pavimento · 602 e 604", "5th floor · 602 and 604", "5º piso · 602 y 604") },
+    { src: "p-rooftop", nome: T("Rooftop e andar superior do 602", "Rooftop and upper level of 602", "Rooftop y nivel superior del 602") }
+  ],
+  numeros: [
+    { n: "3 min", t: T("a pé da Praia do Arpoador", "on foot to Arpoador beach", "a pie de la Playa del Arpoador") }, { n: "8 min", t: T("a pé da Pedra do Arpoador", "on foot to Arpoador rock", "a pie de la Piedra del Arpoador") },
+    { n: "22", t: T("unidades no prédio inteiro", "homes in the whole building", "unidades en todo el edificio") }, { n: "2", t: T("na tabela de dezembro", "on the December price list", "en la lista de diciembre") }
+  ],
+  galeria: ["piscina","terraco","lounge","hall","cozinha","compacta","quarto","estar","banheiro","academia","coworking","market","lavanderia","fachada","entrada"],
+  lazer: [
+    T("Piscina no rooftop", "Rooftop pool", "Piscina en el rooftop"), T("Terraço gourmet com churrasqueira", "Gourmet terrace with barbecue", "Terraza gourmet con parrilla"), T("Lounge gourmet", "Gourmet lounge", "Lounge gourmet"), T("Academia", "Gym", "Gimnasio"),
+    T("Coworking"), T("Minimarket"), T("Lavanderia", "Laundry", "Lavandería"), T("Self storage"), T("Fechadura eletrônica", "Keyless entry", "Cerradura electrónica"), T("Infraestrutura para portaria remota", "Remote concierge infrastructure", "Infraestructura para portería remota")
+  ],
+  perto: [
+    [T("Praia do Arpoador", "Arpoador beach", "Playa del Arpoador"), T("3 min a pé", "3 min walk", "3 min a pie")], [T("Parque Garota de Ipanema"), T("3 min a pé", "3 min walk", "3 min a pie")], [T("Pedra do Arpoador", "Arpoador rock", "Piedra del Arpoador"), T("8 min a pé", "8 min walk", "8 min a pie")],
+    [T("Galeria River"), T("1 min a pé", "1 min walk", "1 min a pie")], [T("Hotel Fasano"), T("12 min a pé", "12 min walk", "12 min a pie")]
+  ],
+  shortStay: true,
+  claim: T("Onde as marés se encontram.", "Where the tides meet.", "Donde las mareas se encuentran."),
+  resumo: T("Studios e duplex a três minutos a pé da Praia do Arpoador. Só 22 unidades entre as praias mais desejadas do Rio.",
+    "Studios and duplexes a three-minute walk from Arpoador beach. Only 22 homes between Rio's most desired beaches.",
+    "Studios y dúplex a tres minutos a pie de la Playa del Arpoador. Solo 22 unidades entre las playas más deseadas de Río."),
+  abertura: {
+    t: T("A maré aponta o caminho.", "The tide shows the way.", "La marea señala el camino."),
+    p: T("Ela sobe devagar, molha os pés, recua, volta. No Arpoador, o corpo aprende esse ritmo rápido. Um mergulho, a pedra ainda morna, alguém que se aproxima para ver o mesmo sol cair. O mundo inteiro já desejou este fim de tarde. Você só precisa de três minutos a pé.",
+      "It rises slowly, wets your feet, draws back, returns. At Arpoador the body learns that rhythm quickly. A dive, the rock still warm, someone moving closer to watch the same sun go down. The whole world has longed for this late afternoon. You are only a three-minute walk away.",
+      "Sube despacio, moja los pies, retrocede, vuelve. En el Arpoador el cuerpo aprende rápido ese ritmo. Un chapuzón, la piedra todavía tibia, alguien que se acerca para ver caer el mismo sol. El mundo entero deseó alguna vez este atardecer. Tú solo necesitas tres minutos a pie.")
+  },
+  capitulos: [
+    { forma: "duo", fotos: ["mulher","capa"], k: T("Maré alta", "High tide", "Marea alta"), t: T("Azul na água. Azul na fachada.", "Blue in the water. Blue on the façade.", "Azul en el agua. Azul en la fachada."),
+      p: T("A Cité Arquitetura desenhou o vai e vem das marés: planos que avançam, varandas com cor no teto, um volume de azuis no térreo. A cada passo na calçada o prédio se revela um pouco mais. Como tudo o que é bom, ele não se mostra de uma vez.",
+        "Cité Arquitetura drew the coming and going of the tides: planes that step forward, balconies with coloured ceilings, a volume of blues at street level. With each step along the pavement the building reveals a little more. Like all good things, it does not show itself at once.",
+        "Cité Arquitetura dibujó el ir y venir de las mareas: planos que avanzan, balcones con color en el techo, un volumen de azules en la planta baja. A cada paso el edificio se revela un poco más. Como todo lo bueno, no se muestra de una vez.") },
+    { forma: "cheia", fotos: ["piscina"], k: T("O rooftop", "The rooftop", "El rooftop"), t: T("A noite cai. A água continua acesa.", "Night falls. The water stays lit.", "Cae la noche. El agua sigue encendida."),
+      p: T("Pedra clara, jardim, luz baixa. Lá no alto, a piscina guarda o calor do dia e a conversa perde a pressa. Com 22 unidades no prédio, o rooftop é um segredo dividido entre poucos.",
+        "Pale stone, greenery, low light. Up here the pool holds the warmth of the day and conversation loses its hurry. With 22 homes in the building, the rooftop is a secret shared by few.",
+        "Piedra clara, jardín, luz baja. En lo alto, la piscina guarda el calor del día y la charla pierde la prisa. Con 22 unidades en el edificio, el rooftop es un secreto compartido entre pocos.") },
+    { forma: "lado", fotos: ["lounge","hall"], k: T("A memória", "The memory", "La memoria"), t: T("Aqui já se jogou bridge até tarde", "They once played bridge here until late", "Aquí se jugó al bridge hasta tarde"),
+      p: T("Por muitos anos este endereço abrigou um clube de bridge. O lounge traz essa boemia de volta: sofá sinuoso, luminárias baixas, a penumbra certa. As cartas saíram da mesa. O jogo de olhares ficou.",
+        "For many years this address was home to a bridge club. The lounge brings that bohemian spirit back: a curving sofa, low pendant lamps, just the right half-light. The cards have left the table. The exchange of glances has stayed.",
+        "Durante muchos años esta dirección albergó un club de bridge. El lounge trae de vuelta esa bohemia: sofá sinuoso, lámparas bajas, la penumbra justa. Las cartas dejaron la mesa. El juego de miradas se quedó.") },
+    { forma: "lado", fotos: ["quarto","cozinha"], k: T("O studio", "The studio", "El studio"), t: T("De dia, sala. À noite, o resto da história.", "By day, a living room. By night, the rest of the story.", "De día, sala. De noche, el resto de la historia."),
+      p: T("A cozinha se esconde atrás das portas. A cama se recolhe no armário e volta quando você quiser. No projeto do decorado, cada metro muda de papel conforme a hora. Para morar, para receber ou para deixar a chave com quem veio de longe.",
+        "The kitchen hides behind doors. The bed folds into the cupboard and returns whenever you like. In the show-flat design, every metre changes role with the hour. To live in, to host in, or to hand the key to someone who came from far away.",
+        "La cocina se esconde detrás de las puertas. La cama se guarda en el armario y vuelve cuando quieras. En el proyecto decorado, cada metro cambia de papel según la hora. Para vivir, para recibir o para dejarle la llave a quien vino de lejos.") }
+  ],
+  frase: { foto: "silhuetas", t: T("Arpoador, o encontro das marés.", "Arpoador, where the tides meet.", "Arpoador, el encuentro de las mareas.") },
+  escassez: {
+    t: T("Restam dois nomes na lista.", "Two are left on the list.", "Quedan dos en la lista."),
+    p: T("O prédio inteiro tem 22 unidades: 19 studios e 3 duplex. A tabela de dezembro traz apenas duas, o studio 604 e o duplex 602. Não há segunda torre nem próxima fase. Quando essas duas saírem da lista, resta esperar que alguém queira vender. E quem tem o Arpoador na porta raramente quer.",
+      "The whole building has 22 homes: 19 studios and 3 duplexes. The December list shows just two, studio 604 and duplex 602. There is no second tower and no next phase. Once those two leave the list, all that is left is waiting for someone to sell. And people with Arpoador at their door rarely want to.",
+      "Todo el edificio tiene 22 unidades: 19 studios y 3 dúplex. La lista de diciembre trae solo dos, el studio 604 y el dúplex 602. No hay segunda torre ni próxima etapa. Cuando esas dos salgan de la lista, solo queda esperar a que alguien quiera vender. Y quien tiene el Arpoador en la puerta rara vez quiere."),
+    itens: [["22", T("unidades no prédio", "homes in the building", "unidades en el edificio")], ["2", T("na tabela de dezembro", "on the December list", "en la lista de diciembre")], ["1", T("duplex disponível", "duplex available", "dúplex disponible")]]
+  },
+  investir: {
+    t: T("O endereço que o turista já procura.", "The address travellers already look for.", "La dirección que el turista ya busca."),
+    p: [
+      T("O book prevê a Lobie, especializada em aluguel por temporada: anúncio, check-in, limpeza e prestação de contas pelo aplicativo.", "The brochure provides for Lobie, a short-stay specialist: listing, check-in, cleaning and reporting through an app.", "El book prevé a Lobie, especializada en alquiler temporario: anuncio, check-in, limpieza y rendición de cuentas por aplicación."),
+      T("O estudo da Lobie para os studios trabalha com diária média de R$ 578. É estimativa, não garantia: use o simulador abaixo com os seus números.", "Lobie's study for the studios assumes an average nightly rate of R$ 578. It is an estimate, not a guarantee: try your own numbers in the simulator below.", "El estudio de Lobie para los studios parte de una tarifa media de R$ 578 por noche. Es una estimación, no una garantía: usa el simulador con tus propios números."),
+      T("Fluxo curto: 30% até fev/2027 e 70% em mar/2027, com financiamento sujeito a análise do banco.", "Short payment plan: 30% by Feb 2027 and 70% in Mar 2027, with a mortgage subject to bank approval.", "Plan corto: 30% hasta feb 2027 y 70% en mar 2027, con financiación sujeta a aprobación del banco.")
+    ]
+  },
+  fim: { t: T("A maré volta. A unidade, não.", "The tide returns. The home does not.", "La marea vuelve. La unidad, no."), p: T("Studio 604 ou duplex 602? Conte ao Rafael e ele confirma a disponibilidade.", "Studio 604 or duplex 602? Tell Rafael and he will confirm availability.", "¿Studio 604 o dúplex 602? Cuéntale a Rafael y él confirma la disponibilidad.") },
+  legal: T("Memorial de incorporação prenotado no 5º Ofício de Registro de Imóveis. Projeto aprovado na Prefeitura sob o nº EIS-PRO-2023/11953. Financiamento sujeito à análise do banco.",
+    "Development filing lodged at the 5th Real Estate Registry. Project approved by the City under no. EIS-PRO-2023/11953. Mortgage subject to bank approval.",
+    "Memoria de incorporación prenotada en el 5º Registro de Inmuebles. Proyecto aprobado por la Municipalidad con el nº EIS-PRO-2023/11953. Financiación sujeta a aprobación del banco."),
+  seo: { t: T("Amaré Arpoador: studios e duplex a 3 minutos a pé da praia", "Amaré Arpoador: studios and duplexes 3 minutes' walk from the beach", "Amaré Arpoador: studios y dúplex a 3 minutos a pie de la playa") }
+},
 /* -------------------------------------------------------------------- ARTI */
 {
   slug: "arti", nome: "ARTi", assinatura: "Leblon", bairro: "Leblon", status: "obras",
@@ -368,6 +457,101 @@ window.EMPREENDIMENTOS = [
   fim: { t: T("A chave já existe. Falta a sua mão.", "The key already exists. It is only missing your hand.", "La llave ya existe. Falta tu mano."), p: T("Este você pode visitar. Combine com o Rafael e veja a vista ao vivo.", "This one you can visit. Arrange it with Rafael and see the view in person.", "Este lo puedes visitar. Coordina con Rafael y mira la vista en persona.") },
   legal: T("Memorial de incorporação nº 652496, de 11/4/2022, 5º Ofício de Registro de Imóveis.", "Development filing no. 652496 of 11 Apr 2022, 5th Real Estate Registry.", "Memoria de incorporación nº 652496, del 11/4/2022, 5º Registro de Inmuebles."),
   seo: { t: T("IPA Studios Design, Ipanema: studios prontos com rooftop 360º", "IPA Studios Design, Ipanema: ready studios with a 360º rooftop", "IPA Studios Design, Ipanema: studios terminados con rooftop 360º") }
+},
+/* --------------------------------------------------------------------- CÉU */
+{
+  slug: "ceu", nome: "Céu", assinatura: "Laranjeiras", bairro: "Laranjeiras", status: "lancamento",
+  endereco: "Rua Moura Brasil, 44, Laranjeiras", mapa: "Rua Moura Brasil, 44, Laranjeiras, Rio de Janeiro",
+  incorporadora: "Progress (Grupo CTV)", arquitetura: T("Arquitetura e interiores: Feu Arquitetura", "Architecture and interiors: Feu Arquitetura", "Arquitectura e interiores: Feu Arquitetura"),
+  entrega: T("Dezembro de 2028 (previsão)", "December 2028 (expected)", "Diciembre de 2028 (previsión)"),
+  tema: { classe: "ceu", escuro: "#4A2413", acento: "#F2A65E", tinta: "#4A2413", realce: "#A2431A", papel: "#F8ECD8", papel2: "#EFD9B7", claro: "#FFF8EC",
+    titulo: "Italiana", corpo: "Montserrat Alternates", fontes: "Italiana&family=Montserrat+Alternates:wght@400;500;600;700" },
+  tabela: T("dezembro de 2026", "December 2026", "diciembre de 2026"),
+  precoDe: 600797, precoTipo: "de", totalUnidades: 96, simDiaria: 440,
+  fotos: { capa: "capa", hero: "hero", final: "baia", rio: "horizonte" },
+  tipos: [
+    { id: "studio", nome: T("Studio"), area: "30–35 m²", preco: 600797 },
+    { id: "1q", nome: T("1 quarto", "1 bedroom", "1 dormitorio"), area: "39–45 m²", preco: 696082 },
+    { id: "2q", nome: T("2 quartos", "2 bedrooms", "2 dormitorios"), area: "62 m²", preco: 1085350.31 },
+    { id: "3q", nome: T("3 quartos", "3 bedrooms", "3 dormitorios"), area: "74 m²", preco: 1407209 }
+  ],
+  unidades: [["104","studio",31.08,600797],["110","1q",44.75,788358],["202","2q",61.58,1085350.31],["208","studio",35.46,698088],["209","3q",74.26,1407209],["210","1q",44.75,834496],["308","studio",35.46,734196],["309","3q",74.26,1452344],["402","2q",61.58,1141563.45],["408","studio",35.46,740214],["410","1q",44.75,879631],["502","2q",61.58,1182537],["505","studio",34.87,753738.45],["506","studio",30.35,677927.7],["508","studio",35.46,762781.5],["509","3q",74.26,1541611],["510","1q",44.75,901697],["602","2q",61.58,1217240.8],["604","studio",31.08,696082],["605","studio",34.87,771307],["606","studio",30.35,692070],["607","studio",30.63,692070],["608","studio",35.46,785349],["609","3q",74.26,1586746],["610","1q",44.75,924766],["702","2q",61.58,1255756],["704","studio",31.08,712130],["705","studio",34.87,796382],["706","studio",30.35,707115],["708","studio",35.46,809421],["709","3q",74.26,1633887],["710","1q",44.75,946832],["711","1q",38.81,696082],["801","2q",62.14,1316939],["803","studio",30.8,730184],["804","studio",31.08,734196],["805","studio",34.87,820454],["806","studio",30.35,729181],["807","studio",30.63,729181],["808","studio",35.46,832490],["810","1q",44.75,968898],["902","2q",61.58,1349410.12],["903","studio",30.8,751247],["904","studio",31.08,751247],["905","studio",34.87,844526],["906","studio",30.35,754256],["907","studio",30.63,754256],["908","studio",35.46,859571],["910","1q",44.75,1001997],["911","1q",38.81,751247]],
+  fluxo: [
+    { pct: 12, nome: T("Sinal", "Down payment", "Seña") }, { pct: 5, nome: T("22 mensais", "22 monthly payments", "22 mensuales") },
+    { pct: 8, nome: T("3 semestrais (jun/27, dez/27 e jun/28)", "3 half-yearly payments (Jun 27, Dec 27, Jun 28)", "3 semestrales (jun 27, dic 27 y jun 28)") },
+    { pct: 5, nome: T("Parcela única, nov/2028", "Single payment, Nov 2028", "Cuota única, nov 2028") }, { pct: 70, nome: T("Saldo / financiamento, dez/2028", "Balance / mortgage, Dec 2028", "Saldo / financiación, dic 2028") }
+  ],
+  plantas: [
+    { src: "p-04", nome: T("Studio · final 04", "Studio · stack 04", "Studio · línea 04") }, { src: "p-06", nome: T("Studio · final 06", "Studio · stack 06", "Studio · línea 06") }, { src: "p-08", nome: T("Studio · final 08", "Studio · stack 08", "Studio · línea 08") },
+    { src: "p-11", nome: T("1 quarto · final 11", "1 bedroom · stack 11", "1 dormitorio · línea 11") }, { src: "p-10", nome: T("1 quarto com varanda · final 10", "1 bedroom with balcony · stack 10", "1 dormitorio con balcón · línea 10") },
+    { src: "p-01", nome: T("2 quartos · final 01", "2 bedrooms · stack 01", "2 dormitorios · línea 01") }, { src: "p-02", nome: T("2 quartos · final 02", "2 bedrooms · stack 02", "2 dormitorios · línea 02") }, { src: "p-09", nome: T("3 quartos · final 09", "3 bedrooms · stack 09", "3 dormitorios · línea 09") }
+  ],
+  numeros: [
+    { n: "96", t: T("unidades, de studio a 3 quartos", "homes, from studios to 3 bedrooms", "unidades, de studio a 3 dormitorios") }, { n: "30%", t: T("do valor até novembro de 2028", "of the price by November 2028", "del valor hasta noviembre de 2028") },
+    { n: "400 m", t: T("do Palácio Guanabara", "to Guanabara Palace", "del Palacio Guanabara") }, { n: "850 m", t: T("da Praça São Salvador", "to Praça São Salvador", "de la Praça São Salvador") }
+  ],
+  galeria: ["piscina","deck","bar","lounge","lobby","academia","spa","festas","podcast","market","lavanderia","brinquedoteca","sala","quarto","varanda","infantil","torre","noite"],
+  lazer: [
+    T("Piscina no rooftop com deck molhado", "Rooftop pool with wet deck", "Piscina en el rooftop con deck húmedo"), T("Bar da piscina", "Pool bar", "Bar de la piscina"), T("Lounge externo", "Outdoor lounge", "Lounge exterior"), T("Espaço gourmet", "Gourmet lounge", "Espacio gourmet"),
+    T("Spa com sauna", "Spa with sauna", "Spa con sauna"), T("Academia", "Gym", "Gimnasio"), T("Studio de podcast", "Podcast studio", "Estudio de podcast"), T("Brinquedoteca", "Playroom", "Sala de juegos infantil"), T("Minimarket"), T("Lavanderia", "Laundry", "Lavandería"),
+    T("Bicicletário com tomadas", "Bike room with sockets", "Bicicletero con tomas"), T("Fechadura eletrônica", "Keyless entry", "Cerradura electrónica")
+  ],
+  perto: [
+    [T("Palácio Guanabara", "Guanabara Palace", "Palacio Guanabara"), T("400 m, 6 min a pé", "400 m, 6 min walk", "400 m, 6 min a pie")], [T("Mercado São José"), T("600 m, 8 min a pé", "600 m, 8 min walk", "600 m, 8 min a pie")], [T("Praça São Salvador"), T("850 m, 12 min a pé", "850 m, 12 min walk", "850 m, 12 min a pie")],
+    [T("Parque Guinle"), T("850 m, 4 min de bicicleta", "850 m, 4 min by bike", "850 m, 4 min en bicicleta")], [T("Metrô Flamengo", "Flamengo metro", "Metro Flamengo"), "1,4 km"], [T("Aeroporto Santos Dumont", "Santos Dumont airport", "Aeropuerto Santos Dumont"), T("15 min de carro", "15 min by car", "15 min en auto")]
+  ],
+  shortStay: true,
+  claim: T("De braços abertos para o Rio.", "Open arms to Rio.", "De brazos abiertos a Río."),
+  resumo: T("Studios, 1, 2 e 3 quartos em Laranjeiras, com piscina no rooftop de frente para o Corcovado. O cartão-postal agora tem endereço.",
+    "Studios and 1, 2 and 3-bedroom homes in Laranjeiras, with a rooftop pool facing Corcovado. The postcard now has an address.",
+    "Studios y 1, 2 y 3 dormitorios en Laranjeiras, con piscina en el rooftop frente al Corcovado. La postal ahora tiene dirección."),
+  abertura: {
+    t: T("Você já o conhece. Só não sabia que dava para morar nele.", "You already know it. You just never knew you could live in it.", "Ya lo conoces. Solo no sabías que se podía vivir en él."),
+    p: T("O céu está em muitos lugares, mas é no Rio que ele se exibe. Às seis da tarde ele fica laranja, depois cobre, depois da cor da pele de quem passou o dia na praia. Você olha para cima, o Cristo abre os braços, e alguém ao seu lado esquece o que ia dizer.",
+      "The sky is in many places, but it is in Rio that it shows off. At six in the evening it turns orange, then copper, then the colour of skin after a day at the beach. You look up, Christ opens his arms, and someone beside you forgets what they were about to say.",
+      "El cielo está en muchos lugares, pero es en Río donde se luce. A las seis de la tarde se vuelve naranja, después cobre, después del color de la piel de quien pasó el día en la playa. Miras hacia arriba, el Cristo abre los brazos y alguien a tu lado olvida lo que iba a decir.")
+  },
+  capitulos: [
+    { forma: "duo", fotos: ["guinle","feira"], k: T("O bairro", "The neighbourhood", "El barrio"), t: T("O Rio que todo mundo ama acontece aqui", "The Rio everyone loves happens here", "El Río que todos aman sucede aquí"),
+      p: T("Sombra de mangueira, chorinho na praça, pão saindo do forno. Laranjeiras tem a sofisticação de quem não faz esforço. O Parque Guinle fica a 850 metros, a feira da General Glicério é programa de sábado e o Maracanã, a Lapa e a praia estão sempre logo ali.",
+        "The shade of mango trees, live choro in the square, bread fresh from the oven. Laranjeiras has the sophistication of those who never try too hard. Parque Guinle is 850 metres away, the General Glicério street market is a ritual, and Maracanã, Lapa and the beach are never far.",
+        "Sombra de mangos, chorinho en la plaza, pan recién salido del horno. Laranjeiras tiene la sofisticación de quien no se esfuerza. El Parque Guinle está a 850 metros, la feria de General Glicério es un ritual, y el Maracaná, Lapa y la playa están siempre cerca.") },
+    { forma: "cheia", fotos: ["mulher"], texto: "esq", k: T("O rooftop", "The rooftop", "El rooftop"), t: T("De braços abertos para o prazer", "Open arms to pleasure", "De brazos abiertos al placer"),
+      p: T("A água escorre, o sol seca devagar. Piscina, deck molhado, bar, spa com sauna. Ninguém sobe com pressa. E quem sobe quase nunca quer descer.",
+        "Water runs off, the sun dries you slowly. Pool, wet deck, bar, spa with sauna. No one comes up in a hurry. And hardly anyone wants to go back down.",
+        "El agua resbala, el sol seca despacio. Piscina, deck húmedo, bar, spa con sauna. Nadie sube con prisa. Y casi nadie quiere bajar.") },
+    { forma: "lado", fotos: ["lobby","podcast"], k: T("A chegada", "The arrival", "La llegada"), t: T("A essência do que é chegar em casa", "The essence of coming home", "La esencia de llegar a casa"),
+      p: T("Uma árvore sob um círculo de luz, madeira curva, silêncio. A Feu Arquitetura renovou sem perder a essência e deixou espaço até para a sua voz: há um studio de podcast no prédio. Aqui, até as ideias encontram morada.",
+        "A tree beneath a circle of light, curved timber, silence. Feu Arquitetura renewed the building without losing its essence and made room even for your voice, with a podcast studio. Here, even ideas find a home.",
+        "Un árbol bajo un círculo de luz, madera curva, silencio. Feu Arquitetura renovó sin perder la esencia y dejó lugar hasta para tu voz, con un estudio de podcast. Aquí, hasta las ideas encuentran hogar.") },
+    { forma: "cheia", fotos: ["capa"], k: T("Seis da tarde", "Six in the evening", "Seis de la tarde"), t: T("O Corcovado mergulha com você", "Corcovado takes the plunge with you", "El Corcovado se zambulle contigo"),
+      p: T("O céu pega fogo, a montanha escurece, a piscina devolve tudo em dobro. É o tipo de cena que faz alguém atravessar um oceano. Você só atravessa o corredor e aperta o último andar.",
+        "The sky catches fire, the mountain darkens, the pool gives it all back twice. It is the kind of scene people cross an ocean for. You simply cross the hallway and press the top floor.",
+        "El cielo se enciende, la montaña se oscurece, la piscina lo devuelve todo por duplicado. Es la clase de escena por la que alguien cruza un océano. Tú solo cruzas el pasillo y marcas el último piso.") },
+    { forma: "lado", fotos: ["quarto","varanda"], k: T("O apartamento", "The home", "El apartamento"), t: T("Acorde com o cartão-postal na janela", "Wake with the postcard in your window", "Despierta con la postal en la ventana"),
+      p: T("Studios a partir de 30 m², 1 quarto, 2 e 3 quartos com varanda. No decorado, a montanha entra pela janela do quarto antes do café. A vista varia conforme a coluna e o andar: peça ao Rafael para mostrar qual delas olha para o Cristo.",
+        "Studios from 30 m², one-bedrooms, and two and three-bedroom homes with balconies. In the show flat, the mountain enters the bedroom window before coffee. Views vary by stack and floor: ask Rafael which ones look towards Christ.",
+        "Studios desde 30 m², 1 dormitorio, y 2 y 3 dormitorios con balcón. En el decorado, la montaña entra por la ventana antes del café. La vista varía según la línea y el piso: pídele a Rafael que te muestre cuáles miran al Cristo.") }
+  ],
+  frase: { foto: "bairro", t: T("Privilégio é fazer parte de um cartão-postal.", "Privilege is being part of a postcard.", "Privilegio es formar parte de una postal.") },
+  escassez: {
+    t: T("Todo mundo vê o céu. Poucos têm a chave.", "Everyone sees the sky. Few have the key.", "Todos ven el cielo. Pocos tienen la llave."),
+    p: T("São 96 unidades. Na tabela de dezembro constam 50. Para quem quer espaço, a porta é estreita: só 5 de 3 quartos e 7 de 2 quartos na lista. E o prédio não repete andar, coluna nem vista. A que você escolher é uma só.",
+      "There are 96 homes. The December list shows 50. If you want space, the door is narrow: only 5 three-bedroom and 7 two-bedroom homes are listed. No two combine the same floor, stack and view. The one you choose is the only one.",
+      "Son 96 unidades. En la lista de diciembre figuran 50. Para quien busca espacio, la puerta es angosta: solo 5 de 3 dormitorios y 7 de 2 dormitorios. Y ninguna repite piso, línea y vista. La que elijas es única."),
+    itens: [["96", T("unidades no prédio", "homes in the building", "unidades en el edificio")], ["50", T("na tabela de dezembro", "on the December list", "en la lista de diciembre")], ["5", T("de 3 quartos na lista", "three-bedroom homes listed", "de 3 dormitorios en la lista")]]
+  },
+  investir: {
+    t: T("A entrada mais leve da nossa seleção.", "The lightest way into our selection.", "La entrada más liviana de nuestra selección."),
+    p: [
+      T("Studios a partir de R$ 600.797, o menor valor entre os empreendimentos deste portal com preço divulgado.", "Studios from R$ 600,797, the lowest price among the projects on this site with published prices.", "Studios desde R$ 600.797, el menor valor entre los proyectos de este portal con precio publicado."),
+      T("Até nov/2028 você paga 30% do valor, com 22 mensais que somam só 5%. O saldo de 70% fica para dez/2028.", "By Nov 2028 you pay 30% of the price, with 22 monthly payments adding up to just 5%. The 70% balance is due in Dec 2028.", "Hasta nov 2028 pagas el 30% del valor, con 22 mensuales que suman solo el 5%. El saldo del 70% queda para dic 2028."),
+      T("O estudo da incorporadora para os studios trabalha com diária média de R$ 440. É estimativa, não garantia: use o simulador abaixo com os seus números.", "The developer's study for the studios assumes an average nightly rate of R$ 440. It is an estimate, not a guarantee: try your own numbers in the simulator below.", "El estudio de la desarrolladora para los studios parte de una tarifa media de R$ 440 por noche. Es una estimación, no una garantía: usa el simulador con tus propios números.")
+    ]
+  },
+  fim: { t: T("O céu já está aberto. Suba.", "The sky is already open. Come up.", "El cielo ya está abierto. Sube."), p: T("Studio, 1, 2 ou 3 quartos? Conte ao Rafael o que você procura e receba as unidades da tabela.", "Studio, 1, 2 or 3 bedrooms? Tell Rafael what you are looking for and receive the units on the list.", "¿Studio, 1, 2 o 3 dormitorios? Cuéntale a Rafael qué buscas y recibe las unidades de la lista.") },
+  legal: T("", "", ""),
+  seo: { t: T("Céu Laranjeiras: studios a 3 quartos com rooftop para o Corcovado", "Céu Laranjeiras: studios to 3 bedrooms with a rooftop facing Corcovado", "Céu Laranjeiras: de studios a 3 dormitorios con rooftop al Corcovado") }
 },
 /* --------------------------------------------------------------------- HUM */
 {

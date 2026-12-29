@@ -4,15 +4,15 @@
   "seo": {
     "pt": {
       "titulo": "Lançamentos na Zona Sul do Rio · JBI Imóveis",
-      "desc": "Ipanema, Leblon e Humaitá: conheça a história de cada lançamento e fale com um consultor da JBI Imóveis."
+      "desc": "Ipanema, Leblon, Arpoador, Laranjeiras e Humaitá: conheça a história de cada lançamento e fale com um consultor da JBI Imóveis."
     },
     "en": {
       "titulo": "New homes in Rio's South Zone · JBI Imóveis",
-      "desc": "Ipanema, Leblon and Humaitá: discover the story behind each project and talk to a JBI Imóveis consultant."
+      "desc": "Ipanema, Leblon, Arpoador, Laranjeiras and Humaitá: discover the story behind each project and talk to a JBI Imóveis consultant."
     },
     "es": {
       "titulo": "Proyectos en la Zona Sur de Río · JBI Imóveis",
-      "desc": "Ipanema, Leblon y Humaitá: conoce la historia de cada proyecto y habla con un consultor de JBI Imóveis."
+      "desc": "Ipanema, Leblon, Arpoador, Laranjeiras y Humaitá: conoce la historia de cada proyecto y habla con un consultor de JBI Imóveis."
     }
   },
   "empreendimentos": [
@@ -116,6 +116,48 @@
       }
     },
     {
+      "slug": "amare",
+      "nome": "Amaré",
+      "assinatura": "Arpoador",
+      "incorporadora": "Progress (Grupo CTV)",
+      "bairro": "Arpoador",
+      "endereco": "Rua Raul Pompéia, 12, Arpoador (Copacabana)",
+      "status": "consulta",
+      "entrega": "A confirmar",
+      "tabela": "dezembro de 2026",
+      "precoAPartirDe": 1769202,
+      "precoReferencia": null,
+      "unidadesNaTabela": 2,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "30–40 m²",
+          "valor": 1769202
+        },
+        {
+          "tipologia": "Duplex 2 quartos",
+          "metragem": "74–83 m²",
+          "valor": 3166215
+        }
+      ],
+      "pagina": "/amare",
+      "foto": "/img/e/amare/capa-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "Amaré Arpoador: studios e duplex a 3 minutos a pé da praia | JBI Imóveis",
+          "desc": "Studios e duplex a três minutos a pé da Praia do Arpoador. Só 22 unidades entre as praias mais desejadas do Rio."
+        },
+        "en": {
+          "titulo": "Amaré Arpoador: studios and duplexes 3 minutes' walk from the beach | JBI Imóveis",
+          "desc": "Studios and duplexes a three-minute walk from Arpoador beach. Only 22 homes between Rio's most desired beaches."
+        },
+        "es": {
+          "titulo": "Amaré Arpoador: studios y dúplex a 3 minutos a pie de la playa | JBI Imóveis",
+          "desc": "Studios y dúplex a tres minutos a pie de la Playa del Arpoador. Solo 22 unidades entre las playas más deseadas de Río."
+        }
+      }
+    },
+    {
       "slug": "arti",
       "nome": "ARTi",
       "assinatura": "Leblon",
@@ -201,6 +243,58 @@
         "es": {
           "titulo": "IPA Studios Design, Ipanema: studios terminados con rooftop 360º | JBI Imóveis",
           "desc": "Studios de más de 80 m² en Ipanema, terminados. Una forma 360º de vivir, con la llave en la mano ahora."
+        }
+      }
+    },
+    {
+      "slug": "ceu",
+      "nome": "Céu",
+      "assinatura": "Laranjeiras",
+      "incorporadora": "Progress (Grupo CTV)",
+      "bairro": "Laranjeiras",
+      "endereco": "Rua Moura Brasil, 44, Laranjeiras",
+      "status": "lancamento",
+      "entrega": "Dezembro de 2028 (previsão)",
+      "tabela": "dezembro de 2026",
+      "precoAPartirDe": 600797,
+      "precoReferencia": null,
+      "unidadesNaTabela": 50,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "30–35 m²",
+          "valor": 600797
+        },
+        {
+          "tipologia": "1 quarto",
+          "metragem": "39–45 m²",
+          "valor": 696082
+        },
+        {
+          "tipologia": "2 quartos",
+          "metragem": "62 m²",
+          "valor": 1085350.31
+        },
+        {
+          "tipologia": "3 quartos",
+          "metragem": "74 m²",
+          "valor": 1407209
+        }
+      ],
+      "pagina": "/ceu",
+      "foto": "/img/e/ceu/capa-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "Céu Laranjeiras: studios a 3 quartos com rooftop para o Corcovado | JBI Imóveis",
+          "desc": "Studios, 1, 2 e 3 quartos em Laranjeiras, com piscina no rooftop de frente para o Corcovado. O cartão-postal agora tem endereço."
+        },
+        "en": {
+          "titulo": "Céu Laranjeiras: studios to 3 bedrooms with a rooftop facing Corcovado | JBI Imóveis",
+          "desc": "Studios and 1, 2 and 3-bedroom homes in Laranjeiras, with a rooftop pool facing Corcovado. The postcard now has an address."
+        },
+        "es": {
+          "titulo": "Céu Laranjeiras: de studios a 3 dormitorios con rooftop al Corcovado | JBI Imóveis",
+          "desc": "Studios y 1, 2 y 3 dormitorios en Laranjeiras, con piscina en el rooftop frente al Corcovado. La postal ahora tiene dirección."
         }
       }
     },

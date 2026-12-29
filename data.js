@@ -32,6 +32,7 @@ window.MOMENTOS = [
 window.TIPOLOGIAS = [
   { id: "studio",    label: T("Studio", "Studio", "Studio") },
   { id: "double",    label: T("Double", "Double", "Double") },
+  { id: "duplex",    label: T("Duplex", "Duplex", "Dúplex") },
   { id: "1q",        label: T("1 quarto", "1 bedroom", "1 dormitorio") },
   { id: "2q",        label: T("2 quartos", "2 bedrooms", "2 dormitorios") },
   { id: "3q",        label: T("3 quartos", "3 bedrooms", "3 dormitorios") },

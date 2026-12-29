@@ -9,6 +9,7 @@
  * Os leads não ficam gravados aqui. Se o CRM não responder, a API devolve erro
  * e o navegador guarda o lead para reenviar na próxima visita.
  */
+const OFICIAL = "apartamentos.lancamentozonasul.com.br", ANTIGO = "lancamentozonasul.jansenbodas.workers.dev";
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), {
     status,
@@ -94,6 +95,9 @@ async function pagina(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // O endereço público é o próprio; o antigo (workers.dev) leva à mesma página nele, com os parâmetros do anúncio.
+    if (url.hostname === ANTIGO && (request.method === "GET" || request.method === "HEAD") && !url.pathname.startsWith("/api/"))
+      return Response.redirect("https://" + OFICIAL + url.pathname + url.search, 302);
     if (url.pathname === "/admin") return Response.redirect(env.CRM_URL + "/", 302);
     if (url.pathname === "/api/leads" && request.method === "POST") return novoLead(request, env);
     if (url.pathname.startsWith("/api/")) return json({ error: "Rota não encontrada" }, 404);

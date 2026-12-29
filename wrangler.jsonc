@@ -8,7 +8,7 @@
   "assets": {
     "directory": "./",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*", "/admin"]
+    "run_worker_first": ["/api/*", "/admin", "/"]
   },
   "vars": {
     "CRM_URL": "https://crm.lancamentobarra.com.br",

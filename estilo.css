@@ -428,3 +428,88 @@ dialog::backdrop{background:color-mix(in srgb,var(--e) 78%,transparent)}
 .t-arti .rio-n dt{font-size:clamp(1.5rem,2.7vw,2.35rem)}
 .fixo b{white-space:nowrap}
 @media (max-width:900px){.fixo .btn{padding-inline:14px;font-size:.92rem;line-height:1.25}}
+
+/* =================== Fundos e tons tirados de cada book =================== */
+/* SWELL: pôr do sol taupe, letra branca, horizonte do mar ao fundo */
+.t-swell{--taupe:linear-gradient(180deg,#75635A,#7A6153 55%,#875E45)}
+.t-swell .abre,.t-swell .gal,.t-swell .inv:not(.cap),.t-swell .plantas,.t-swell .outros,.t-swell .modal{background:var(--taupe)}
+.t-swell .cap:not(.inv,.cheia),.t-swell .vida{background:linear-gradient(180deg,#875E45,#75635A)}
+.t-swell .cap.inv{background:#6B4E42}
+.t-swell .abre,.t-swell .esc{background:#6B4E42 url(/img/e/swell/fundo.webp) 50% 100%/cover no-repeat}
+.t-swell .lado .f2{border-color:#7E604F}.t-swell .lado.inv .f2{border-color:#6B4E42}
+.t-swell .fluxo{background:rgba(58,36,27,.34);border-radius:28px}
+.t-swell .fluxo select option{color:#3A2820}
+.t-swell .btn-real,.t-swell .btn-claro{background:#FFF4E6;color:#3A2820}
+.t-swell .gal-nav button:hover{color:#3A2820}
+.t-swell .field input,.t-swell .field select{color:#3A2820}
+.t-swell .err{color:#FFE1D6}.t-swell .field [aria-invalid=true]{border:2px solid #FFC9B8}
+.t-swell .esc .k{color:var(--a)}
+.t-swell .frase p{font-weight:400}
+.t-swell .k{text-transform:uppercase;--kt:.26em}
+/* Plantas direto sobre o fundo, como nos books */
+.t-swell .pl-foto,.t-ipa .pl-foto,.t-ceu .pl-foto,.t-jaguaripe .pl-foto{background:none;border:0;padding-inline:0}
+.t-oba .pl-foto{background:#F0F0EB}
+.t-swell #zoom img{background:#78645A}.t-ipa #zoom img{background:var(--papel)}
+
+/* IPA: areia cinza em tudo, duna com sombra */
+.t-ipa .abre,.t-ipa .vida{background:var(--papel) url(/img/e/ipa/fundo.webp) 50% 50%/cover no-repeat}
+.t-ipa .plantas,.t-ipa .gal{background:var(--papel)}
+.t-ipa .traco .cheio{fill:#fff;opacity:.35}
+
+/* Riô: areia ondulada, páginas brancas e caramelo */
+.t-rio .abre,.t-rio .vida{background:#CFC2B2 url(/img/e/rio-signature/fundo.webp) 50% 50%/cover no-repeat}
+.t-rio .abre h2{color:#7A3B24}.t-rio .traco{display:none}
+.t-rio .vida .k,.t-rio .vida .linkish,.t-rio .vida .perto b{color:#6E3420}
+.t-rio .esc{background:#8E623E}
+
+/* Céu: papel envelhecido dourado */
+.t-ceu .abre,.t-ceu .inv:not(.cap),.t-ceu .outros{background:var(--papel) url(/img/e/ceu/fundo.webp) 50% 50%/cover no-repeat}
+.t-ceu .cap:not(.cheia),.t-ceu .gal,.t-ceu .plantas,.t-ceu .vida{background:var(--papel2) url(/img/e/ceu/papel.webp) 50% 50%/cover no-repeat}
+.t-ceu .cap.inv{background-image:url(/img/e/ceu/fundo.webp)}
+.t-ceu .lado .f2{border-color:#F5EBDA}.t-ceu .lado.inv .f2{border-color:#F6DFB4}
+
+/* L'azur: mar, areia clara e aço corten */
+.t-lazur .abre,.t-lazur .gal,.t-lazur .plantas,.t-lazur .outros{background:var(--papel) url(/img/e/lazur/papel.webp) 50% 50%/cover no-repeat}
+.t-lazur .nums{background:linear-gradient(rgba(18,72,82,.42),rgba(18,72,82,.42)),#2A6F7A url(/img/e/lazur/mar-fundo.webp) 50% 50%/cover no-repeat}
+.t-lazur .esc{background:#5E3425 url(/img/e/lazur/corten.webp) 0 0/796px}
+
+/* Amaré: páginas brancas e as ondas azuis da capa */
+.t-amare .nums,.t-amare .esc{background:linear-gradient(rgba(45,60,105,.5),rgba(45,60,105,.5)),#2D3C69 url(/img/e/amare/ondas-fundo.webp) 50% 0/760px}
+.t-amare .esc .k{color:var(--a)}
+
+/* ARC: arcos em tons pastel */
+.t-arc .nums{background:#F0EBCD;color:var(--ink)}.t-arc .nums dt{color:var(--real)}
+.t-arc .plantas{background:#fff}.t-arc .fluxo{border-radius:0 120px 0 0}
+.t-arc .inv:not(.cap){background:#D2E1E1}
+.t-arc .esc{background:#D7E6D2;color:var(--ink)}
+.t-arc .esc .k,.t-arc .esc dt{color:var(--real)}.t-arc .esc .tab .linkish{color:var(--real)}
+.t-arc .esc .btn-claro{background:var(--e);color:#fff}.t-arc .esc .btn-line{color:var(--ink);border-color:var(--ink)}
+.t-arc .esc dl div,.t-arc .tab th,.t-arc .tab td{border-color:rgba(44,65,71,.28)}
+.t-arc .vida{background:#F0EBCD}
+
+/* ARTI: verde da capa e caramelo */
+.t-arti .esc{background:#946738}.t-arti .plantas{background:#fff}
+.t-arti .abre h2{color:#8A5E34}
+
+/* OBA: verde fechado com escamas douradas */
+.t-oba .nums,.t-oba .esc{background:linear-gradient(rgba(4,28,26,.5),rgba(4,28,26,.5)),#051E1E url(/img/e/oba/fundo.webp) 50% 50%/900px}
+.t-oba .esc h2,.t-oba .esc .k,.t-oba .esc dt{color:var(--a)}
+
+/* Jaguaripe: capa terracota com a montanha */
+.t-jaguaripe .esc{background:linear-gradient(rgba(90,35,22,.45),rgba(90,35,22,.45)),#6B2C1C url(/img/e/jaguaripe/fundo.webp) 50% 100%/cover no-repeat}
+
+/* LeBleu: noite azul-marinho com a linha de cobre */
+.t-lebleu .esc{background:var(--e)}.t-lebleu .esc dt,.t-lebleu .esc .k{color:var(--a)}
+.t-lebleu .nums{border-bottom:1px solid var(--a)}
+
+/* HUM: vermelho-tijolo da capa e letreiro tom sobre tom */
+.t-hum .nums{background:#914137}.t-hum .nums dt{color:#F4E4D0}
+.t-hum .esc{position:relative;overflow:hidden;isolation:isolate}
+.t-hum .esc::after{content:"H·U·M";position:absolute;z-index:-1;right:-.04em;bottom:-.2em;font:400 clamp(9rem,32vw,30rem)/1 var(--ft);color:#7B2F29;letter-spacing:.02em;white-space:nowrap}
+
+/* Sobre fotos, um tom mais fundo da mesma cor para a letra branca respirar */
+.t-arti :is(.e-hero,.cheia,.frase,.fim,.rio){--e:#2B4F53}
+.t-lazur :is(.frase,.fim){--e:#123F49}
+.t-swell :is(.frase,.fim){--e:#38241B}
+.t-lazur .pl-foto{background:#EFEEEA}.t-lazur .pl-foto img{mix-blend-mode:multiply}
+.t-ceu .esc{background:linear-gradient(180deg,#A4521D,#6B3517)}

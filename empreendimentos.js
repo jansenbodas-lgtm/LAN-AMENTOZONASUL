@@ -124,25 +124,20 @@ window.EMPREENDIMENTOS = [
   precoDe: 2132630, precoTipo: "de", totalUnidades: 74,
   fotos: { capa: "capa", hero: "hero", final: "sol", rio: "aerea" },
   tipos: [
-    { id: "studio", nome: T("Studio"), area: "39–50 m²", preco: 2132630 },
-    { id: "double", nome: T("Double"), area: "81 m²", preco: 4377020 },
-    { id: "garden", nome: T("Garden"), area: "49–88 m²", preco: null },
-    { id: "cobertura", nome: T("Cobertura", "Penthouse", "Penthouse"), area: "67–72 m²", preco: null }
+    { id: "studio", nome: T("Studio"), area: "39–50 m²", preco: 2132630 }
   ],
-  unidades: [["201","studio",50.09,2795910],["202","studio",44.10,2575510],["204","studio",44.35,2680020],["304","studio",44.35,2800050],["306","studio",44.42,2897320],["309","studio",41.13,2159540],["401","studio",50.09,2984240],["404","studio",44.35,2860070],["507","double",81.17,4377020],["601","studio",50.09,3141520],["707","double",81.17,4715380],["708","studio",39.95,2132630],["804","studio",44.35,3251200],["901","studio",50.09,3518170]],
+  unidades: [["309","studio",41.13,2159540],["601","studio",50.09,3141520],["703","studio",44.36,3072190],["708","studio",39.95,2132630],["901","studio",50.09,3518170],["903","studio",44.36,3292590]],
   fluxo: [
     { pct: 12, nome: T("Sinal", "Down payment", "Seña") }, { pct: 3, nome: T("3 parcelas de 1%", "3 instalments of 1%", "3 cuotas de 1%") }, { pct: 15, nome: T("26 mensais", "26 monthly payments", "26 mensuales") },
     { pct: 5, nome: T("4 semestrais", "4 half-yearly payments", "4 semestrales") }, { pct: 4, nome: T("Parcela única", "Single payment", "Cuota única") },
     { pct: 60, nome: T("Financiamento, ago/2029", "Balance / mortgage, Aug 2029", "Saldo / financiación, ago 2029") }, { pct: 1, nome: T("Parcela final", "Final payment", "Cuota final") }
   ],
   plantas: [
-    { src: "p-studio-202", nome: T("Studio · final 02", "Studio · stack 02", "Studio · línea 02") }, { src: "p-studio-308", nome: T("Studio · final 08", "Studio · stack 08", "Studio · línea 08") },
-    { src: "p-double-307", nome: T("Double · final 07", "Double · stack 07", "Double · línea 07") }, { src: "p-garden-208", nome: T("Garden · 208") },
-    { src: "p-cob-1001", nome: T("Cobertura · 1001", "Penthouse · 1001", "Penthouse · 1001") }, { src: "p-cob-1002", nome: T("Cobertura · 1002", "Penthouse · 1002", "Penthouse · 1002") }
+    { src: "p-studio-202", nome: T("Studio · final 02", "Studio · stack 02", "Studio · línea 02") }, { src: "p-studio-308", nome: T("Studio · final 08", "Studio · stack 08", "Studio · línea 08") }
   ],
   numeros: [
     { n: "Nº 16", t: T("na quadra da praia de Ipanema", "on Ipanema's beach block", "en la cuadra de la playa de Ipanema") }, { n: "74", t: T("suítes no prédio inteiro", "suites in the whole building", "suites en todo el edificio") },
-    { n: "14", t: T("unidades na tabela de dezembro", "units on the December price list", "unidades en la lista de diciembre") }, { n: "2029", t: T("entrega prevista em junho", "completion expected in June", "entrega prevista en junio") }
+    { n: "6", t: T("unidades ainda livres", "units still available", "unidades todavía libres") }, { n: "2029", t: T("entrega prevista em junho", "completion expected in June", "entrega prevista en junio") }
   ],
   galeria: ["lobby","spa","cascata","saunas","massagem","rooftop","piscina","academia","studio","studio808","cozinha","banheiro","cobertura","coberturaint","fachada","noite"],
   lazer: [
@@ -180,17 +175,17 @@ window.EMPREENDIMENTOS = [
         "At the top, the edge of the pool vanishes and only the Atlantic remains. A cold drink in hand, sun on your shoulders, Ipanema's sand just below. It is the scene the world pictures when it closes its eyes and thinks of Rio.",
         "En lo alto, el borde de la piscina desaparece y queda el Atlántico. Un trago helado en la mano, sol en los hombros y la arena de Ipanema justo abajo. Es la escena que el mundo imagina cuando cierra los ojos y piensa en Río.") },
     { forma: "lado", fotos: ["studio","varanda"], k: T("A suíte", "The suite", "La suite"), t: T("Não perturbe. Ou melhor: não acorde.", "Do not disturb. Better still: do not wake me.", "No molestar. O mejor: no despertar."),
-      p: T("Lençol branco, madeira, a varanda filtrando o sol da manhã. Studios de 39 a 50 m² e Doubles de 81 m², com projeto Bernardes. Desenho de hotel, alma de casa, escritura no seu nome.",
-        "White sheets, timber, a balcony filtering the morning sun. Studios from 39 to 50 m² and 81 m² Doubles, designed by Bernardes. The design of a hotel, the soul of a home, the deed in your name.",
-        "Sábanas blancas, madera, el balcón filtrando el sol de la mañana. Studios de 39 a 50 m² y Doubles de 81 m², con proyecto de Bernardes. Diseño de hotel, alma de casa, escritura a tu nombre.") }
+      p: T("Lençol branco, madeira, a varanda filtrando o sol da manhã. Studios de 39 a 50 m², com projeto Bernardes. Desenho de hotel, alma de casa, escritura no seu nome.",
+        "White sheets, timber, a balcony filtering the morning sun. Studios from 39 to 50 m², designed by Bernardes. The design of a hotel, the soul of a home, the deed in your name.",
+        "Sábanas blancas, madera, el balcón filtrando el sol de la mañana. Studios de 39 a 50 m², con proyecto de Bernardes. Diseño de hotel, alma de casa, escritura a tu nombre.") }
   ],
   frase: { foto: "canga", t: T("Mais do que um endereço, um destino internacional.", "More than an address, an international destination.", "Más que una dirección, un destino internacional.") },
   escassez: {
     t: T("Ondas voltam. Unidades, não.", "Waves come back. Units do not.", "Las olas vuelven. Las unidades, no."),
-    p: T("São 74 suítes na quadra da praia. Na tabela de dezembro constam 14. Dessas, só 2 são Doubles. A quadra da praia de Ipanema já está construída: para nascer um prédio aqui, outro precisa sair. É por isso que quase nunca acontece.",
-      "There are 74 suites on the beach block. The December price list shows 14. Of those, only 2 are Doubles. Ipanema's beach block is already built: for a new building to rise, another has to go. That is why it almost never happens.",
-      "Son 74 suites en la cuadra de la playa. En la lista de diciembre figuran 14. De esas, solo 2 son Doubles. La cuadra de la playa de Ipanema ya está construida: para que nazca un edificio, otro tiene que salir. Por eso casi nunca sucede."),
-    itens: [["74", T("suítes no total", "suites in total", "suites en total")], ["14", T("na tabela de dezembro", "on the December list", "en la lista de diciembre")], ["2", T("Doubles na tabela", "Doubles on the list", "Doubles en la lista")]]
+    p: T("São 74 suítes na quadra da praia. O espelho de vendas da incorporadora mostra 6 livres e 5 em assinatura. Os Doubles, os gardens e as coberturas já têm dono. A quadra da praia de Ipanema já está construída: para nascer um prédio aqui, outro precisa sair. É por isso que quase nunca acontece.",
+      "There are 74 suites on the beach block. The developer's sales chart shows 6 available and 5 being signed. The Doubles, garden suites and penthouses already have owners. Ipanema's beach block is already built: for a new building to rise, another has to go. That is why it almost never happens.",
+      "Son 74 suites en la cuadra de la playa. El cuadro de ventas de la desarrolladora muestra 6 libres y 5 en proceso de firma. Los Doubles, los gardens y los penthouses ya tienen dueño. La cuadra de la playa de Ipanema ya está construida: para que nazca un edificio, otro tiene que salir. Por eso casi nunca sucede."),
+    itens: [["74", T("suítes no total", "suites in total", "suites en total")], ["6", T("livres", "available", "libres")], ["5", T("em assinatura", "being signed", "en proceso de firma")]]
   },
   investir: {
     t: T("Para quem vive. Para quem investe.", "For those who live. For those who invest.", "Para quien vive. Para quien invierte."),
@@ -561,11 +556,11 @@ window.EMPREENDIMENTOS = [
   precoDe: 3179412, precoTipo: "de", totalUnidades: 190,
   fotos: { capa: "piscina", hero: "hero", final: "terraco", rio: "vista" },
   tipos: [ { id: "studio", nome: T("Studio"), area: "81–85 m²", preco: 3179412 }, { id: "garden", nome: T("Garden"), area: "49–111 m²", preco: null } ],
-  unidades: [["201","studio",85.24,3535947],["410","studio",84.16,3259614],["509","studio",81.49,3179412],["710","studio",84.16,4302249],["802","studio",82.23,3689098],["902","studio",82.23,3781809]],
+  unidades: [["201","studio",85.24,3535947],["410","studio",84.16,3259614],["509","studio",81.49,3179412],["710","studio",84.16,4302249],["802","studio",82.23,3689098]],
   fluxo: [ { pct: 25, nome: T("Sinal", "Down payment", "Seña") }, { pct: 74.5, nome: T("Financiamento, jan/2027", "Balance / mortgage, Jan 2027", "Saldo / financiación, ene 2027") }, { pct: 0.5, nome: T("Parcela final", "Final payment", "Cuota final") } ],
   plantas: [ { src: "p-01-10", nome: T("Studio · finais 01 e 10", "Studio · stacks 01 and 10", "Studio · líneas 01 y 10") }, { src: "p-02-09", nome: T("Studio · finais 02 e 09", "Studio · stacks 02 and 09", "Studio · líneas 02 y 09") } ],
   numeros: [
-    { n: "360º", t: T("mar, lagoa e montanha", "sea, lagoon and mountains", "mar, laguna y montaña") }, { n: "6", t: T("unidades na tabela de dezembro", "units on the December price list", "unidades en la lista de diciembre") },
+    { n: "360º", t: T("mar, lagoa e montanha", "sea, lagoon and mountains", "mar, laguna y montaña") }, { n: "5", t: T("unidades ainda livres", "units still available", "unidades todavía libres") },
     { n: "85 m²", t: T("os maiores studios da tabela", "the largest studios on the list", "los studios más grandes de la lista") }, { n: "0", t: T("meses de espera de obra", "months waiting for construction", "meses de espera de obra") }
   ],
   galeria: ["piscina","terraco","bar","hidro","academia","living","sala","doisirmaos","studio","garden","convivio","gourmet","lobby","lounge","pranchas","acesso"],
@@ -605,11 +600,11 @@ window.EMPREENDIMENTOS = [
   ],
   frase: { foto: "origem", t: T("Bem-vindo a um jeito 360º de viver.", "Welcome to a 360º way of living.", "Bienvenido a una forma 360º de vivir.") },
   escassez: {
-    t: T("De 190, seis na tabela.", "Out of 190, six on the list.", "De 190, seis en la lista."),
-    p: T("O IPA já está de pé. O elevador funciona, a piscina está cheia, a vista é esta mesma. Das 190 unidades do prédio, 6 constam na tabela de dezembro. Quem espera a próxima fase espera em vão: não haverá próxima fase.",
-      "IPA is already standing. The lift works, the pool is full, the view is exactly this one. Of the building's 190 units, 6 appear on the December list. There is no point waiting for the next phase: there will not be one.",
-      "El IPA ya está en pie. El ascensor funciona, la piscina está llena, la vista es esta misma. De las 190 unidades del edificio, 6 figuran en la lista de diciembre. No tiene sentido esperar la próxima etapa: no habrá próxima etapa."),
-    itens: [["190", T("unidades no prédio", "units in the building", "unidades en el edificio")], ["6", T("na tabela de dezembro", "on the December list", "en la lista de diciembre")], ["1", T("prédio, sem próxima fase", "building, no next phase", "edificio, sin próxima etapa")]]
+    t: T("De 190, restam cinco.", "Out of 190, five are left.", "De 190, quedan cinco."),
+    p: T("O IPA já está de pé. O elevador funciona, a piscina está cheia, a vista é esta mesma. Das 190 unidades do prédio, só 5 continuam livres no espelho de vendas. Quem espera a próxima fase espera em vão: não haverá próxima fase.",
+      "IPA is already standing. The lift works, the pool is full, the view is exactly this one. Of the building's 190 units, only 5 are still available on the sales chart. There is no point waiting for the next phase: there will not be one.",
+      "El IPA ya está en pie. El ascensor funciona, la piscina está llena, la vista es esta misma. De las 190 unidades del edificio, solo 5 siguen libres en el cuadro de ventas. No tiene sentido esperar la próxima etapa: no habrá próxima etapa."),
+    itens: [["190", T("unidades no prédio", "units in the building", "unidades en el edificio")], ["5", T("livres", "available", "libres")], ["1", T("prédio, sem próxima fase", "building, no next phase", "edificio, sin próxima etapa")]]
   },
   investir: {
     t: T("Pronto para morar. Pronto para render.", "Ready to live in. Ready to earn.", "Listo para vivir. Listo para rendir."),

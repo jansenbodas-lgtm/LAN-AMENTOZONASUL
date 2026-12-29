@@ -75,27 +75,12 @@
       "tabela": "dezembro de 2026",
       "precoAPartirDe": 2132630,
       "precoReferencia": null,
-      "unidadesNaTabela": 14,
+      "unidadesNaTabela": 6,
       "tipologias": [
         {
           "tipologia": "Studio",
           "metragem": "39–50 m²",
           "valor": 2132630
-        },
-        {
-          "tipologia": "Double",
-          "metragem": "81 m²",
-          "valor": 4377020
-        },
-        {
-          "tipologia": "Garden",
-          "metragem": "49–88 m²",
-          "valor": null
-        },
-        {
-          "tipologia": "Cobertura",
-          "metragem": "67–72 m²",
-          "valor": null
         }
       ],
       "pagina": "/swell",
@@ -300,7 +285,7 @@
       "tabela": "dezembro de 2026",
       "precoAPartirDe": 3179412,
       "precoReferencia": null,
-      "unidadesNaTabela": 6,
+      "unidadesNaTabela": 5,
       "tipologias": [
         {
           "tipologia": "Studio",

@@ -3,7 +3,8 @@
  *
  *  POST /api/leads   público: envia o lead ao CRM unificado
  *  /admin            abre o CRM unificado
- *  /<slug>           endereço limpo de cada empreendimento (para anúncios)
+ *  /en, /es          home em inglês e espanhol
+ *  /<slug>, /en/<slug>, /es/<slug>   página de cada empreendimento
  *
  * Os leads não ficam gravados aqui. Se o CRM não responder, a API devolve erro
  * e o navegador guarda o lead para reenviar na próxima visita.
@@ -27,7 +28,7 @@ async function enviarAoCrm(l, request, env) {
     origem: "Portal Zona Sul · " + (txt(l.origem, 120) || "Site"),
     cta: [
       txt(l.busca, 160) || "Pop-up WhatsApp",
-      txt(l.prazo, 40) && "Compra: " + txt(l.prazo, 40).toLowerCase(),
+      txt(l.idioma, 20) && "Idioma: " + txt(l.idioma, 20),
       l.aceiteContato === false && "NÃO aceitou receber contato"
     ].filter(Boolean).join(" · "),
     utm_source: u.utm_source, utm_medium: u.utm_medium, utm_campaign: u.utm_campaign,
@@ -56,32 +57,38 @@ async function novoLead(request, env) {
   let b;
   try { b = await request.json(); } catch (_) { return json({ error: "JSON inválido" }, 400); }
   const l = (b && b.lead) || b || {};
-  if (txt(l.nome).length < 2 || txt(l.telefone, 40).replace(/\D/g, "").length < 10)
+  if (txt(l.nome).length < 2 || txt(l.telefone, 40).replace(/\D/g, "").length < 8)
     return json({ error: "Nome e telefone são obrigatórios." }, 400);
   return await enviarAoCrm(l, request, env) ? json({ ok: true }, 201) : json({ error: "CRM indisponível" }, 502);
 }
 
-// Serve o index.html com título e descrição do empreendimento; o app.js abre a página dele.
-async function paginaLimpa(request, env, url) {
+// Serve o index.html com idioma, título, descrição e foto da página; o app.js monta o conteúdo.
+const HTML_LANG = { pt: "pt-BR", en: "en", es: "es" };
+async function pagina(request, env, url) {
   if (request.method !== "GET" && request.method !== "HEAD") return null;
-  const m = url.pathname.match(/^\/([a-z0-9-]+)\/?$/);
-  if (!m) return null;
+  const m = url.pathname.match(/^(?:\/(en|es))?(?:\/([a-z0-9-]+))?\/?$/);
+  if (!m || (!m[1] && !m[2])) return null;
+  const lang = m[1] || "pt", slug = m[2] || "";
   const r = await env.ASSETS.fetch(new Request(new URL("/produtos.json", url)));
   if (!r.ok) return null;
-  const e = ((await r.json()).empreendimentos || []).find((x) => x.slug === m[1]);
-  if (!e) return null;
+  const doc = await r.json(), e = slug ? doc.empreendimentos.find((x) => x.slug === slug) : null;
+  if (slug && !e) return null;
+  const seo = (e || doc).seo[lang];
   const res = await env.ASSETS.fetch(new Request(new URL("/", url)));
   if (!res.ok) return null;
-  const preco = e.precoAPartirDe ? ` a partir de R$ ${Number(e.precoAPartirDe).toLocaleString("pt-BR")}` : "";
-  const titulo = `${e.nome}${e.assinatura ? " " + e.assinatura : ""}: ${e.status}${preco} | JBI Imóveis`;
-  const desc = `${e.nome} (${e.bairro}). ${e.status}${e.entrega ? ", entrega " + e.entrega : ""}. Fale com um consultor da JBI Imóveis.`;
+  const end = (l) => url.origin + "/" + [l === "pt" ? "" : l, slug].filter(Boolean).join("/");
   const conteudo = (v) => ({ element(el) { el.setAttribute("content", v); } });
+  const extra = ["pt", "en", "es"].map((l) => `<link rel="alternate" hreflang="${l}" href="${end(l)}">`).join("")
+    + `<link rel="canonical" href="${end(lang)}">` + (e ? `<meta property="og:image" content="${url.origin}${e.foto}">` : "");
+  const headers = new Headers(res.headers); headers.set("content-language", HTML_LANG[lang]); headers.delete("etag");
   return new HTMLRewriter()
-    .on("title", { element(el) { el.setInnerContent(titulo); } })
-    .on('meta[name="description"]', conteudo(desc))
-    .on('meta[property="og:title"]', conteudo(titulo))
-    .on('meta[property="og:description"]', conteudo(desc))
-    .transform(new Response(res.body, { status: 200, headers: res.headers }));
+    .on("html", { element(el) { el.setAttribute("lang", HTML_LANG[lang]); } })
+    .on("head", { element(el) { el.append(extra, { html: true }); } })
+    .on("title", { element(el) { el.setInnerContent(seo.titulo); } })
+    .on('meta[name="description"]', conteudo(seo.desc))
+    .on('meta[property="og:title"]', conteudo(seo.titulo))
+    .on('meta[property="og:description"]', conteudo(seo.desc))
+    .transform(new Response(res.body, { status: 200, headers }));
 }
 
 export default {
@@ -90,6 +97,6 @@ export default {
     if (url.pathname === "/admin") return Response.redirect(env.CRM_URL + "/", 302);
     if (url.pathname === "/api/leads" && request.method === "POST") return novoLead(request, env);
     if (url.pathname.startsWith("/api/")) return json({ error: "Rota não encontrada" }, 404);
-    return (await paginaLimpa(request, env, url)) || env.ASSETS.fetch(request);
+    return (await pagina(request, env, url)) || env.ASSETS.fetch(request);
   }
 };

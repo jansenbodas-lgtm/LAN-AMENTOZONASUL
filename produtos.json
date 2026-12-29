@@ -1,7 +1,255 @@
 {
-  "geradoEm": "2026-12-22",
-  "fonte": "data.js do portal Lançamentos Zona Sul",
-  "observacao": "Valores em reais, 'a partir de', sujeitos a alteração e disponibilidade. valor null = sem preço publicado (tipologia vendida).",
-  "total": 0,
-  "empreendimentos": []
+  "geradoEm": "2026-12-29",
+  "observacao": "Valores em reais, sujeitos a alteração e disponibilidade. null = sob consulta.",
+  "seo": {
+    "pt": {
+      "titulo": "Lançamentos na Zona Sul do Rio · JBI Imóveis",
+      "desc": "Ipanema, Leblon e Humaitá: conheça a história de cada lançamento e fale com um consultor da JBI Imóveis."
+    },
+    "en": {
+      "titulo": "New homes in Rio's South Zone · JBI Imóveis",
+      "desc": "Ipanema, Leblon and Humaitá: discover the story behind each project and talk to a JBI Imóveis consultant."
+    },
+    "es": {
+      "titulo": "Proyectos en la Zona Sur de Río · JBI Imóveis",
+      "desc": "Ipanema, Leblon y Humaitá: conoce la historia de cada proyecto y habla con un consultor de JBI Imóveis."
+    }
+  },
+  "empreendimentos": [
+    {
+      "slug": "lebleu",
+      "nome": "LeBleu",
+      "assinatura": "Signature Studios",
+      "incorporadora": "SIG e New View",
+      "bairro": "Leblon",
+      "endereco": "Av. Bartolomeu Mitre, 204, Leblon",
+      "status": "lancamento",
+      "entrega": "A confirmar",
+      "tabela": "dezembro de 2026",
+      "precoAPartirDe": null,
+      "precoReferencia": 2300000,
+      "unidadesNaTabela": null,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "37–54 m²",
+          "valor": 2300000
+        },
+        {
+          "tipologia": "Double",
+          "metragem": "38 m²",
+          "valor": null
+        },
+        {
+          "tipologia": "Cobertura",
+          "metragem": "44–93 m²",
+          "valor": null
+        }
+      ],
+      "pagina": "/lebleu",
+      "foto": "/img/e/lebleu/capa-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "LeBleu Signature Studios, Leblon: studios a 250 m da praia | JBI Imóveis",
+          "desc": "Studios assinados a 250 metros da areia, em frente à Praça Antero de Quental. Um endereço seu, no lugar que todo mundo quer."
+        },
+        "en": {
+          "titulo": "LeBleu Signature Studios, Leblon: studios 250 m from the beach | JBI Imóveis",
+          "desc": "Signature studios 250 metres from the sand, facing Praça Antero de Quental. An address of your own, in the place everyone wants."
+        },
+        "es": {
+          "titulo": "LeBleu Signature Studios, Leblon: studios a 250 m de la playa | JBI Imóveis",
+          "desc": "Studios de autor a 250 metros de la arena, frente a la Praça Antero de Quental. Una dirección tuya, en el lugar que todos desean."
+        }
+      }
+    },
+    {
+      "slug": "swell",
+      "nome": "SWELL",
+      "assinatura": "Ipanema All Suites",
+      "incorporadora": "SIG e RJZ Cyrela",
+      "bairro": "Ipanema",
+      "endereco": "Rua Farme de Amoedo, 16, Ipanema",
+      "status": "lancamento",
+      "entrega": "Junho de 2029",
+      "tabela": "dezembro de 2026",
+      "precoAPartirDe": 2132630,
+      "precoReferencia": null,
+      "unidadesNaTabela": 14,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "39–50 m²",
+          "valor": 2132630
+        },
+        {
+          "tipologia": "Double",
+          "metragem": "81 m²",
+          "valor": 4377020
+        },
+        {
+          "tipologia": "Garden",
+          "metragem": "49–88 m²",
+          "valor": null
+        },
+        {
+          "tipologia": "Cobertura",
+          "metragem": "67–72 m²",
+          "valor": null
+        }
+      ],
+      "pagina": "/swell",
+      "foto": "/img/e/swell/capa-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "SWELL Ipanema All Suites: studios na quadra da praia | JBI Imóveis",
+          "desc": "Suítes na quadra da praia de Ipanema, com arquitetura Bernardes. Um lugar onde o mundo chega em ondas."
+        },
+        "en": {
+          "titulo": "SWELL Ipanema All Suites: studios on the beach block | JBI Imóveis",
+          "desc": "Suites on Ipanema's beach block, with architecture by Bernardes. A place where the world arrives in waves."
+        },
+        "es": {
+          "titulo": "SWELL Ipanema All Suites: studios en la cuadra de la playa | JBI Imóveis",
+          "desc": "Suites en la cuadra de la playa de Ipanema, con arquitectura de Bernardes. Un lugar donde el mundo llega en olas."
+        }
+      }
+    },
+    {
+      "slug": "arti",
+      "nome": "ARTi",
+      "assinatura": "Leblon",
+      "incorporadora": "SIG, RJDI e Amplitude",
+      "bairro": "Leblon",
+      "endereco": "Rua General Artigas, 119, Leblon",
+      "status": "obras",
+      "entrega": "Outubro de 2028",
+      "tabela": "dezembro de 2026",
+      "precoAPartirDe": 2210816,
+      "precoReferencia": null,
+      "unidadesNaTabela": 19,
+      "tipologias": [
+        {
+          "tipologia": "Studio Design",
+          "metragem": "36–65 m²",
+          "valor": 2210816
+        },
+        {
+          "tipologia": "1 quarto",
+          "metragem": "36 m²",
+          "valor": 2614540
+        },
+        {
+          "tipologia": "Cobertura Linear",
+          "metragem": "53–72 m²",
+          "valor": 3561572
+        }
+      ],
+      "pagina": "/arti",
+      "foto": "/img/e/arti/capa-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "ARTi Leblon: studios e coberturas a 150 m da orla | JBI Imóveis",
+          "desc": "Arquitetura de Miguel Pinto Guimarães, arte pintada à mão na fachada e a orla do Leblon a 150 metros."
+        },
+        "en": {
+          "titulo": "ARTi Leblon: studios and penthouses 150 m from the seafront | JBI Imóveis",
+          "desc": "Architecture by Miguel Pinto Guimarães, hand-painted art on the façade and the Leblon seafront 150 metres away."
+        },
+        "es": {
+          "titulo": "ARTi Leblon: studios y penthouses a 150 m de la costa | JBI Imóveis",
+          "desc": "Arquitectura de Miguel Pinto Guimarães, arte pintada a mano en la fachada y la costa de Leblon a 150 metros."
+        }
+      }
+    },
+    {
+      "slug": "ipa",
+      "nome": "IPA",
+      "assinatura": "Studios Design",
+      "incorporadora": "SIG",
+      "bairro": "Ipanema",
+      "endereco": "Rua Prudente de Morais, 1.117, Ipanema",
+      "status": "pronto",
+      "entrega": "Pronto, habite-se de nov/2025",
+      "tabela": "dezembro de 2026",
+      "precoAPartirDe": 3179412,
+      "precoReferencia": null,
+      "unidadesNaTabela": 6,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "81–85 m²",
+          "valor": 3179412
+        },
+        {
+          "tipologia": "Garden",
+          "metragem": "49–111 m²",
+          "valor": null
+        }
+      ],
+      "pagina": "/ipa",
+      "foto": "/img/e/ipa/piscina-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "IPA Studios Design, Ipanema: studios prontos com rooftop 360º | JBI Imóveis",
+          "desc": "Studios de mais de 80 m² em Ipanema, prontos. Um jeito 360º de viver, com a chave na mão agora."
+        },
+        "en": {
+          "titulo": "IPA Studios Design, Ipanema: ready studios with a 360º rooftop | JBI Imóveis",
+          "desc": "Studios of more than 80 m² in Ipanema, ready. A 360º way of living, with the key in your hand now."
+        },
+        "es": {
+          "titulo": "IPA Studios Design, Ipanema: studios terminados con rooftop 360º | JBI Imóveis",
+          "desc": "Studios de más de 80 m² en Ipanema, terminados. Una forma 360º de vivir, con la llave en la mano ahora."
+        }
+      }
+    },
+    {
+      "slug": "hum",
+      "nome": "HUM",
+      "assinatura": "Humaitá",
+      "incorporadora": "TAO Empreendimentos",
+      "bairro": "Humaitá",
+      "endereco": "Rua Humaitá, 52, Humaitá",
+      "status": "consulta",
+      "entrega": "Sob consulta",
+      "tabela": null,
+      "precoAPartirDe": null,
+      "precoReferencia": null,
+      "unidadesNaTabela": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "55–90 m²",
+          "valor": null
+        },
+        {
+          "tipologia": "3 quartos",
+          "metragem": "85–101 m²",
+          "valor": null
+        },
+        {
+          "tipologia": "Garden",
+          "metragem": "96–129 m²",
+          "valor": null
+        }
+      ],
+      "pagina": "/hum",
+      "foto": "/img/e/hum/capa-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "HUM Humaitá: 2 e 3 quartos com vista para o Cristo | JBI Imóveis",
+          "desc": "Histórico, único, moderno. Um casarão preservado e 92 apartamentos entre a Lagoa, o Jardim Botânico e Botafogo."
+        },
+        "en": {
+          "titulo": "HUM Humaitá: 2 and 3 bedrooms with a view of Christ | JBI Imóveis",
+          "desc": "Historic, unique, modern. A preserved mansion and 92 apartments between Lagoa, Jardim Botânico and Botafogo."
+        },
+        "es": {
+          "titulo": "HUM Humaitá: 2 y 3 dormitorios con vista al Cristo | JBI Imóveis",
+          "desc": "Histórico, único, moderno. Una casona preservada y 92 apartamentos entre Lagoa, Jardim Botânico y Botafogo."
+        }
+      }
+    }
+  ]
 }

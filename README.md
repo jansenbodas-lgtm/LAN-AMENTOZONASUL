@@ -1,38 +1,27 @@
 # Lançamentos Zona Sul · JBI Imóveis
 
-Portal de lançamentos na Zona Sul do Rio: busca por bairro, tipologia, preço e prazo; página de cada empreendimento; formulário que envia o lead ao CRM unificado e abre o WhatsApp. Baseado no portal `apartamentos` (Barra).
+Portal de lançamentos na Zona Sul do Rio. Home com a seleção e uma página por empreendimento, no visual do book de cada um, em português, inglês e espanhol. O formulário envia o lead ao CRM e abre o WhatsApp do Rafael.
 
-**Situação:** estrutura pronta, sem empreendimentos cadastrados e ainda não publicada.
+| Arquivo | O que tem |
+|---|---|
+| `empreendimentos.js` | fatos, preços, cores, fontes e história de cada projeto, em três idiomas |
+| `textos.js` | botões, títulos comuns, número do turismo com fonte, depoimentos |
+| `data.js` | WhatsApp, faixas de preço, tipologias, IDs de anúncios |
+| `app.js` / `estilo.css` | montagem das páginas e visual |
+| `worker.js` | endereços, título por idioma e envio do lead ao CRM |
 
-## Cadastrar um empreendimento
+## Endereços
 
-1. Fotos em WebP em `img/e/<slug>/` (`capa.webp`, `00.webp`…, `planta-0.webp`…). Depois rode `python3 scripts/miniaturas.py`.
-2. Inclua o bloco em `EMPREENDIMENTOS`, no `data.js`. Use só dados do book ou da tabela oficial.
-3. Rode `node scripts/produtos.js` para atualizar o `produtos.json`.
+`/`, `/en`, `/es`, `/<slug>`, `/en/<slug>`, `/es/<slug>`. Para anúncios: `/<slug>?utm_source=…`, `?ver=plantas`, `?ver=precos`, `/#bairro-leblon`, `/#tipo-studio`.
 
-```js
-{
-  slug: "nome-do-empreendimento",
-  status: "lancamento",            // lancamento | obras | pronto
-  entrega: "Maio de 2029",
-  nome: "", assinatura: "", incorporadora: "",
-  bairro: "Botafogo",              // antes de " · " = bairro usado no filtro
-  endereco: "", chamada: "",
-  cor: "#2F6B4F", tema: { escuro: "#1F3D2E", acento: "#D2BC86" },
-  pitch: { titulo: "", desejos: [{ t: "", d: "" }], local: "" },
-  capa: "img/e/<slug>/capa.webp",
-  galeria: [{ src: "img/e/<slug>/00.webp", legenda: "Piscina", cat: "lazer" }],  // lazer | vista | fachada | apto
-  plantas: [{ src: "img/e/<slug>/planta-0.webp", tipo: "2 quartos" }],
-  unidades: [{ tipo: "2q", nome: "2 quartos", area: "70 m²", preco: null }],     // null = Sob consulta
-  lazer: [], proximidades: []
-}
-```
+## Quando chegar tabela nova
 
-## Antes de publicar
+Em `empreendimentos.js`, trocar `tabela`, `precoDe`, `unidades` e `fluxo` (a soma dos `pct` é 100), e os números citados em `numeros` e `escassez`. Depois rodar `node scripts/produtos.js`.
 
-- Definir o domínio em `wrangler.jsonc` (`routes`).
-- Google Ads e Meta estão desligados: preencher os IDs em `CONFIG` (`data.js`) e `META_PIXEL_ID` (`wrangler.jsonc`).
+## Novo empreendimento
 
-## Links para anúncios
+1. Fotos em WebP em `img/e/<slug>/`: `nome.webp` (até 1900 px) e `nome-m.webp` (até 1000 px); `logo.webp` com fundo transparente; plantas `p-….webp`.
+2. Copiar um bloco de `empreendimentos.js` e preencher só com dados do book ou da tabela oficial.
+3. Rodar `node scripts/produtos.js`.
 
-`/<slug>`, `/#bairro-botafogo`, `/#tipo-3q`, `/#preco-1m-2m`, `/?utm_source=instagram&utm_campaign=x#<slug>`.
+Regra: escassez e números só com fonte (book, tabela ou reportagem citada). O simulador é hipótese do visitante, nunca promessa de rentabilidade.

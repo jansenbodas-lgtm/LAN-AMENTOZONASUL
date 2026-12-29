@@ -285,7 +285,7 @@ window.EMPREENDIMENTOS = [
   ],
   frase: { foto: "mulher", t: T("O mundo descobriu o nosso Rio de Ipanema. E se apaixonou.", "The world discovered our Rio of Ipanema. And fell in love.", "El mundo descubrió nuestro Río de Ipanema. Y se enamoró.") },
   escassez: {
-    t: T("Quarenta pessoas chegaram antes. Ainda há cinco chaves.", "Forty people got here first. Five keys are left.", "Cuarenta personas llegaron antes. Todavía hay cinco llaves."),
+    t: T("Quarenta apartamentos já se foram. Ainda há cinco chaves.", "Forty apartments are gone. Five keys are left.", "Cuarenta apartamentos ya se fueron. Todavía hay cinco llaves."),
     p: T("No mapa de vendas consultado em 29 de dezembro de 2026, quase tudo está em vermelho: as duas coberturas e todos os apartamentos de 43 a 67 m² saíram. Em verde, só 101, 102, 103, 205 e 705. No sétimo andar, um único. Quando o último mudar de cor, resta esperar que alguém desista.",
       "On the sales map checked on 29 December 2026, almost everything is red: both penthouses and every apartment from 43 to 67 m² are gone. In green, only 101, 102, 103, 205 and 705. On the seventh floor, just one. When the last one changes colour, all you can do is hope someone changes their mind.",
       "En el mapa de ventas consultado el 29 de diciembre de 2026, casi todo está en rojo: los dos penthouses y todos los apartamentos de 43 a 67 m² ya salieron. En verde, solo 101, 102, 103, 205 y 705. En el séptimo piso, uno solo. Cuando el último cambie de color, quedará esperar que alguien desista."),

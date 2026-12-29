@@ -111,6 +111,48 @@
       }
     },
     {
+      "slug": "jaguaripe",
+      "nome": "Jaguaripe",
+      "assinatura": "289",
+      "incorporadora": "Piimo",
+      "bairro": "Ipanema",
+      "endereco": "Rua Barão de Jaguaripe, 289, Ipanema",
+      "status": "lancamento",
+      "entrega": "31 de março de 2029 (previsão)",
+      "tabela": "dezembro de 2026",
+      "precoAPartirDe": 1389000,
+      "precoReferencia": null,
+      "unidadesNaTabela": 5,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "29 m²",
+          "valor": 1389000
+        },
+        {
+          "tipologia": "1 quarto",
+          "metragem": "30–36 m²",
+          "valor": 1433000
+        }
+      ],
+      "pagina": "/jaguaripe",
+      "foto": "/img/e/jaguaripe/piscina-m.webp",
+      "seo": {
+        "pt": {
+          "titulo": "Jaguaripe 289, Ipanema: studios e 1 quarto com rooftop para o Cristo | JBI Imóveis",
+          "desc": "Quarenta e cinco apartamentos na Barão de Jaguaripe, com piscina no alto olhando para o Cristo. O novo luxo não é se hospedar em Ipanema. É pertencer a ela."
+        },
+        "en": {
+          "titulo": "Jaguaripe 289, Ipanema: studios and 1-bedrooms by the Lagoon | JBI Imóveis",
+          "desc": "Forty-five apartments on Rua Barão de Jaguaripe, with a pool up top gazing at Christ the Redeemer. The new luxury is not staying in Ipanema. It is belonging to it."
+        },
+        "es": {
+          "titulo": "Jaguaripe 289, Ipanema: studios y 1 dormitorio con rooftop al Cristo | JBI Imóveis",
+          "desc": "Cuarenta y cinco apartamentos en Barão de Jaguaripe, con una piscina en lo alto que mira al Cristo. El nuevo lujo no es hospedarse en Ipanema. Es pertenecer a ella."
+        }
+      }
+    },
+    {
       "slug": "swell",
       "nome": "SWELL",
       "assinatura": "Ipanema All Suites",
@@ -172,15 +214,15 @@
       "seo": {
         "pt": {
           "titulo": "Riô Signature Résidence & Spa, Ipanema: última cobertura duplex | JBI Imóveis",
-          "desc": "Uma única cobertura duplex a 100 metros do mar de Ipanema, com spa L'Occitane en Provence no prédio. As outras trinta portas já têm dono."
+          "desc": "Uma única cobertura duplex a 100 metros do mar de Ipanema, com spa L'Occitane en Provence no prédio. As outras trinta portas já se fecharam."
         },
         "en": {
           "titulo": "Riô Signature Résidence & Spa, Ipanema: the last duplex penthouse | JBI Imóveis",
-          "desc": "One single duplex penthouse 100 metres from Ipanema beach, with a L'Occitane en Provence spa in the building. The other thirty doors already have owners."
+          "desc": "One single duplex penthouse 100 metres from Ipanema beach, with a L'Occitane en Provence spa in the building. The other thirty doors have already closed."
         },
         "es": {
           "titulo": "Riô Signature Résidence & Spa, Ipanema: último penthouse dúplex | JBI Imóveis",
-          "desc": "Un único penthouse dúplex a 100 metros del mar de Ipanema, con spa L'Occitane en Provence en el edificio. Las otras treinta puertas ya tienen dueño."
+          "desc": "Un único penthouse dúplex a 100 metros del mar de Ipanema, con spa L'Occitane en Provence en el edificio. Las otras treinta puertas ya se cerraron."
         }
       }
     },
@@ -219,7 +261,7 @@
       "seo": {
         "pt": {
           "titulo": "ARC Ipanema: 2 quartos, garden e cobertura entre a praia e a Lagoa | JBI Imóveis",
-          "desc": "Uma casa dos anos 30 abre o portão. Atrás dela, 32 apartamentos entre a praia e a Lagoa. Em Ipanema, isso não se repete."
+          "desc": "Uma casa dos anos 30 abre o portão. Atrás dela, 32 apartamentos, com o mar e a Lagoa por perto. Em Ipanema, isso não se repete."
         },
         "en": {
           "titulo": "ARC Ipanema: 2-bedroom, garden and penthouse homes by beach and lagoon | JBI Imóveis",
@@ -227,7 +269,7 @@
         },
         "es": {
           "titulo": "ARC Ipanema: 2 dormitorios, garden y penthouse entre la playa y la Laguna | JBI Imóveis",
-          "desc": "Una casa de los años 30 abre el portón. Detrás, 32 apartamentos entre la playa y la Laguna. En Ipanema, esto no se repite."
+          "desc": "Una casa de los años 30 abre el portón. Detrás, 32 apartamentos, con el mar y la Laguna cerca. En Ipanema, esto no se repite."
         }
       }
     },

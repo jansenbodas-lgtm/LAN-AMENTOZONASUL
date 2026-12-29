@@ -252,22 +252,6 @@ footer .wrap{padding-block:34px;display:flex;flex-wrap:wrap;gap:14px 32px;align-
 .fluxo li b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .fluxo ul{margin-top:12px}
 
-.sim{background:var(--e);color:#fff}
-.sim .k{color:var(--a)}
-.sim-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,96px);padding-block:clamp(64px,9vw,130px)}
-.sim-grid p{margin-top:16px}
-.sim-ctl{display:grid;gap:26px;margin-top:34px}
-.sim-ctl label{display:grid;gap:10px}
-.sim-ctl span{display:flex;justify-content:space-between;gap:16px}
-.sim-ctl output{font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
-.sim-ctl input{width:100%;accent-color:var(--a);height:28px}
-.sim-out{align-self:center;display:grid;gap:24px;border-left:1px solid rgba(255,255,255,.35);padding-left:clamp(22px,4vw,52px)}
-.sim-out small{display:block;font-size:.9rem}
-.sim-out b{font-family:var(--ft);font-weight:var(--fw,400);font-size:clamp(1.5rem,2.4vw,2.1rem);font-variant-numeric:tabular-nums}
-.sim-out .g b{display:block;font-size:clamp(2rem,3.8vw,3.3rem);color:var(--a);line-height:1.2}
-.t-amare .sim-out b{font-size:1.3rem}.t-amare .sim-out .g b{font-size:clamp(1.5rem,2.6vw,2.1rem)}
-.t-arti .sim-out b{font-size:1.4rem}.t-arti .sim-out .g b{font-size:clamp(1.6rem,2.8vw,2.3rem)}
-.sim-nota{grid-column:1/-1;max-width:90ch;margin:0!important}
 
 .plantas{background:var(--claro)}
 .plantas .wrap{padding-block:clamp(64px,9vw,130px)}
@@ -331,14 +315,13 @@ footer .wrap{padding-block:34px;display:flex;flex-wrap:wrap;gap:14px 32px;align-
 .outros-g .logo{height:44px;width:auto;max-width:80%;object-fit:contain;object-position:left bottom;align-self:flex-start}
 .fixo{display:none}
 @media (max-width:900px){
-  .cap-grid,.cap.inv .cap-grid,.inv-grid,.sim-grid,.esc-grid,.vida-grid{grid-template-columns:minmax(0,1fr)}
+  .cap-grid,.cap.inv .cap-grid,.inv-grid,.esc-grid,.vida-grid{grid-template-columns:minmax(0,1fr)}
   .cap.inv .cap-fotos{order:0}
   .cheia::after,.cheia.dir::after{background:linear-gradient(180deg,transparent 12%,color-mix(in srgb,var(--e) 74%,transparent) 50%,var(--e) 77%)}
   .cheia .wrap{min-height:min(165vw,720px)}
   .cheia>img{height:78%}
   .nums dl,.outros-g{grid-template-columns:repeat(2,minmax(0,1fr))}
   .outros-g a{aspect-ratio:3/4}
-  .sim-out{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.35);padding-top:24px}
   .e-hero::after{background:linear-gradient(180deg,color-mix(in srgb,var(--e) 50%,transparent),transparent 24%,color-mix(in srgb,var(--e) 66%,transparent) 48%,color-mix(in srgb,var(--e) 94%,transparent))}
   .e-hero .cta-row .btn{flex:1 1 auto}
   .e-fatos{gap:12px 30px;font-size:.95rem}
@@ -377,10 +360,9 @@ dialog::backdrop{background:color-mix(in srgb,var(--e) 78%,transparent)}
 @media (min-width:901px){.t-ipa .e-hero h1{max-width:12ch}.t-ipa .e-res{max-width:36ch}}
 
 /* Amaré e Céu: ajustes de leitura */
-.t-ceu .nums dt,.t-ceu .esc dt,.t-ceu .rio-n dt,.t-ceu .sim-out b,.t-ceu .tipos h3{font-family:var(--fc),sans-serif;font-weight:500;letter-spacing:0;text-transform:none}
+.t-ceu .nums dt,.t-ceu .esc dt,.t-ceu .rio-n dt,.t-ceu .tipos h3{font-family:var(--fc),sans-serif;font-weight:500;letter-spacing:0;text-transform:none}
 .t-ceu .nums dt,.t-ceu .esc dt{font-size:clamp(1.7rem,3.2vw,2.7rem)}
 .t-ceu .rio-n dt{font-size:clamp(1.6rem,3vw,2.5rem)}
-.t-ceu .sim-out b{font-size:1.35rem}.t-ceu .sim-out .g b{font-size:clamp(1.7rem,2.8vw,2.3rem)}
 .t-ceu .tipos h3{font-size:1.1rem}
 .t-ceu .frase p{text-transform:uppercase;letter-spacing:.03em}
 .t-amare .duo .f1 img{object-position:26% 50%}
@@ -428,3 +410,21 @@ dialog::backdrop{background:color-mix(in srgb,var(--e) 78%,transparent)}
 @media (max-width:900px){.t-lazur .e-hero>img{object-position:78% 50%}}
 .t-dias .nums dt,.t-dias .esc dt,.t-dias .rio-n dt{font-size:clamp(1.5rem,2.9vw,2.4rem)}
 @media (max-width:900px){.t-lazur .e-hero::after,.t-dias .e-hero::after{background:linear-gradient(180deg,color-mix(in srgb,var(--e) 62%,transparent),color-mix(in srgb,var(--e) 40%,transparent) 34%,color-mix(in srgb,var(--e) 90%,transparent) 82%)}}
+
+/* Jaguaripe 289 */
+.t-jaguaripe{--ls:.12em;--fw:300;--tt:uppercase;--rb:0;--kt:.28em}
+.t-jaguaripe h2{font-size:clamp(1.35rem,2.6vw,2.25rem);line-height:1.4}
+.t-jaguaripe h3{font-size:1.1rem;font-weight:400}
+.t-jaguaripe .e-hero h1{font-size:clamp(1.6rem,3.7vw,3.3rem);line-height:1.3;max-width:20ch}
+.t-jaguaripe .e-hero .logo{height:clamp(130px,16vw,210px)}
+.t-jaguaripe .abre h2{font-size:clamp(1.4rem,3vw,2.65rem);max-width:26ch}
+.t-jaguaripe .frase p{font-size:clamp(1.3rem,2.9vw,2.5rem);line-height:1.4;text-transform:uppercase;letter-spacing:.1em}
+.t-jaguaripe .traco svg{right:0;bottom:0;height:100%;opacity:.14}
+@media (max-width:900px){.t-jaguaripe .e-hero::after{background:linear-gradient(180deg,color-mix(in srgb,var(--e) 55%,transparent),color-mix(in srgb,var(--e) 34%,transparent) 34%,color-mix(in srgb,var(--e) 90%,transparent) 82%)}}
+.capa .logo[src*="jaguaripe"]{height:112px}
+.fim .logo[src*="jaguaripe"]{height:132px}
+.outros-g .logo[src*="jaguaripe"]{height:72px}
+.rio-n dt{white-space:nowrap}
+.t-arti .rio-n dt{font-size:clamp(1.5rem,2.7vw,2.35rem)}
+.fixo b{white-space:nowrap}
+@media (max-width:900px){.fixo .btn{padding-inline:14px;font-size:.92rem;line-height:1.25}}

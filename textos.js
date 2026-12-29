@@ -13,7 +13,7 @@ window.TEXTOS = {
   ver: T("Escolher o meu endereço", "Choose my address", "Elegir mi dirección"),
   cred: T("Perspectiva ilustrada: LeBleu Signature Studios", "Artist's impression: LeBleu Signature Studios", "Perspectiva ilustrada: LeBleu Signature Studios"),
   listaK: T("A seleção", "The selection", "La selección"),
-  listaT: T("Onze histórias. Uma delas começa com você.", "Eleven stories. One of them begins with you.", "Once historias. Una de ellas empieza contigo."),
+  listaT: T("Doze histórias. Uma delas começa com você.", "Twelve stories. One of them begins with you.", "Doce historias. Una de ellas empieza contigo."),
   listaP: T("Cada endereço tem um humor, uma luz, uma noite diferente. Entre devagar e repare em qual deles acelera o seu pulso.", "Each address has its own mood, its own light, its own kind of night. Step in slowly and notice which one quickens your pulse.", "Cada dirección tiene su humor, su luz, su noche. Entra despacio y fíjate cuál te acelera el pulso."),
   fBairro: T("Bairro", "Neighbourhood", "Barrio"), fTipo: T("Tipologia", "Type", "Tipología"), fPreco: T("Preço", "Price", "Precio"), fMom: T("Momento", "Stage", "Etapa"),
   qualquer: T("Todos", "All", "Todos"), limpar: T("Limpar filtros", "Clear filters", "Limpiar filtros"),
@@ -35,30 +35,19 @@ window.TEXTOS = {
   fonte: T("Fonte", "Source", "Fuente"),
 
   voltar: T("Todos os empreendimentos", "All projects", "Todos los proyectos"),
-  quero: T("Quero este endereço", "I want this address", "Quiero esta dirección"),
-  receber: T("Receber tabela e plantas", "Get prices and floor plans", "Recibir precios y plantas"),
   role: T("Role para entrar", "Scroll to step in", "Desliza para entrar"),
   entregaL: T("Entrega", "Completion", "Entrega"), enderecoL: T("Endereço", "Address", "Dirección"), incorpL: T("Incorporação", "Developer", "Desarrolladora"),
-  galK: T("Galeria", "Gallery", "Galería"), galT: T("Olhe sem pressa", "Take your time looking", "Mira sin prisa"),
+  galK: T("Galeria", "Gallery", "Galería"), 
   galNota: T("Perspectivas e imagens ilustrativas do book do empreendimento.", "Artist's impressions and illustrative images from the project brochure.", "Perspectivas e imágenes ilustrativas del book del proyecto."),
   investK: T("O investimento", "The investment", "La inversión"),
   fluxoT: T("Como se paga", "How you pay", "Cómo se paga"), fluxoU: T("Unidade", "Unit", "Unidad"), fluxoRef: T("Linha de referência da tabela", "Price list reference line", "Línea de referencia de la lista"),
   fluxoN: T("Tabela de {m}. Valores em reais, corrigidos conforme contrato e sujeitos a alteração e disponibilidade.", "Price list of {m}. Amounts in Brazilian reais (R$), index-linked under the contract and subject to change and availability.", "Lista de {m}. Valores en reales (R$), ajustados según contrato y sujetos a cambios y disponibilidad."),
-  simK: T("Simulação", "Simulation", "Simulación"), simT: T("Quanto o desejo dos outros pode render para você?", "How much could other people's desire earn you?", "¿Cuánto puede rendirte el deseo de los otros?"),
-  simP: T("Mexa nos controles e teste os seus próprios cenários de locação.", "Move the controls and test your own rental scenarios.", "Mueve los controles y prueba tus propios escenarios de alquiler."),
-  simPreco: T("Valor do imóvel", "Property price", "Valor del inmueble"), simDiaria: T("Diária média", "Average nightly rate", "Tarifa media por noche"), simOcup: T("Ocupação", "Occupancy", "Ocupación"), simCusto: T("Custos (administração, condomínio, limpeza, impostos)", "Costs (management, condo fees, cleaning, taxes)", "Costos (administración, expensas, limpieza, impuestos)"),
-  simBruta: T("Receita bruta por mês", "Gross income per month", "Ingreso bruto por mes"), simLiq: T("Sobra por mês, depois dos custos", "Left per month after costs", "Queda por mes, tras los costos"), simAno: T("Sobra por ano", "Left per year", "Queda por año"), simPct: T("do valor do imóvel ao ano", "of the property price per year", "del valor del inmueble al año"),
-  simN: T("Simulação com números escolhidos por você. Os valores iniciais são hipotéticos, não são média de mercado nem promessa de rentabilidade. Não inclui financiamento, vacância extra nem valorização. A locação por temporada depende da convenção do condomínio e da legislação vigente.",
-    "A simulation using figures you choose. The starting values are hypothetical: they are not market averages or a promise of returns. Mortgage costs, extra vacancy and appreciation are not included. Short-stay rental depends on the condominium rules and current law.",
-    "Simulación con números elegidos por ti. Los valores iniciales son hipotéticos: no son promedio de mercado ni promesa de rentabilidad. No incluye financiación, vacancia extra ni valorización. El alquiler temporario depende del reglamento del condominio y de la legislación vigente."),
-  plK: T("As plantas", "Floor plans", "Las plantas"), plT: T("Imagine-se aqui dentro", "Picture yourself inside", "Imagínate aquí dentro"), plBtn: T("Quero esta planta", "I want this layout", "Quiero esta planta"),
-  escK: T("Poucos terão", "Few will have it", "Pocos lo tendrán"),
+  plK: T("As plantas", "Floor plans", "Las plantas"),
   tabT: T("O que consta na tabela", "What is on the price list", "Lo que figura en la lista"), tabU: T("Unidade", "Unit", "Unidad"), tabTipo: T("Tipologia", "Type", "Tipología"), tabA: T("Área privativa", "Private area", "Área privada"), tabV: T("Valor", "Price", "Valor"), tabQ: T("Quero", "I want it", "La quiero"),
   tabMais: T("Ver as {n} unidades", "See all {n} units", "Ver las {n} unidades"), tabN: T("Tabela de {m}. A disponibilidade muda sem aviso: confirme com o consultor.", "Price list of {m}. Availability changes without notice: please confirm with the consultant.", "Lista de {m}. La disponibilidad cambia sin aviso: confirma con el consultor."),
-  lazK: T("O que espera por você", "What awaits you", "Lo que te espera"), locK: T("Onde fica", "Where it is", "Dónde queda"), mapa: T("Abrir no mapa", "Open in maps", "Abrir en el mapa"),
-  outros: T("Outras histórias na Zona Sul", "Other stories in the South Zone", "Otras historias en la Zona Sur"),
+  locK: T("Onde fica", "Where it is", "Dónde queda"), mapa: T("Abrir no mapa", "Open in maps", "Abrir en el mapa"),
   incorpT: T("Realização: {i}. {a}.", "Developed by {i}. {a}.", "Desarrollo: {i}. {a}."),
-  legal: T("Imagens, perspectivas e plantas são ilustrativas e fazem parte do material do empreendimento. Medidas, acabamentos, valores e prazos sujeitos a alteração.", "Images, artist's impressions and floor plans are illustrative and come from the project's own material. Measurements, finishes, prices and dates are subject to change.", "Las imágenes, perspectivas y plantas son ilustrativas y forman parte del material del proyecto. Medidas, terminaciones, valores y plazos sujetos a cambios."),
+  legal: T("Imagens, perspectivas e plantas são ilustrativas e fazem parte do material do empreendimento. Medidas, acabamentos, valores e prazos sujeitos a alteração. Dados de turismo, eventos e mercado são informações públicas e não garantem rentabilidade. O aluguel por temporada depende da convenção do condomínio e da lei.", "Images, artist's impressions and floor plans are illustrative and come from the project's own material. Measurements, finishes, prices and dates are subject to change. Tourism, event and market figures are public information and do not guarantee returns. Short-stay letting depends on the condominium rules and the law.", "Las imágenes, perspectivas y plantas son ilustrativas y forman parte del material del proyecto. Medidas, terminaciones, valores y plazos sujetos a cambios. Los datos de turismo, eventos y mercado son información pública y no garantizan rentabilidad. El alquiler temporario depende del reglamento del condominio y de la ley."),
 
   depK: T("Quem atende você", "Who looks after you", "Quién te atiende"), depT: T("Mais de 20 anos de mercado, do lançamento às chaves.", "Over 20 years in the market, from launch to keys.", "Más de 20 años de mercado, del lanzamiento a las llaves."),
   dep1: T("À frente da JBI Imóveis, o corretor Rafael Bodas atua no mercado imobiliário do Rio há mais de 20 anos e acompanha cada etapa da compra: escolha da unidade, leitura da tabela, financiamento, proposta e assinatura.",
@@ -84,7 +73,20 @@ window.TEXTOS = {
   waGeral: T("os lançamentos da Zona Sul", "the South Zone projects", "los proyectos de la Zona Sur"), waOpc: T("conhecer as opções", "seeing the options", "conocer las opciones"),
   fechar: T("Fechar", "Close", "Cerrar"), ant: T("Anterior", "Previous", "Anterior"), prox: T("Próxima", "Next", "Siguiente"), ampliar: T("Ampliar", "Enlarge", "Ampliar")
 };
-window.FONTE_TURISMO = { nome: "Diário do Rio, 14/12/2026", url: "https://diariodorio.com/turismo-e-viagem/2026/12/14/rio-de-janeiro-recebe-quase-22-milhoes-de-turistas-estrangeiros-e-concentra-264-das-chegadas-ao-brasil.html" };
+/* Fontes dos números de turismo, eventos e mercado (voz.rio de cada projeto aponta para uma chave daqui) */
+window.FONTES = {
+  tur: { nome: "Diário do Rio, 14/12/2026", url: "https://diariodorio.com/turismo-e-viagem/2026/12/14/rio-de-janeiro-recebe-quase-22-milhoes-de-turistas-estrangeiros-e-concentra-264-das-chegadas-ao-brasil.html" },
+  car: { nome: "HotéisRIO, Carnaval 2026", url: "https://www.mercadoeeventos.com.br/noticias/hotelaria/carnaval-2026-rio-bate-recorde-e-atinge-9902-de-ocupacao-hoteleira/" },
+  rev: { nome: "HotéisRIO, Réveillon 2025/26", url: "https://diariodorio.com/hoteis-cheios-na-virada-ocupacao-hoteleira-do-rio-fica-em-9058-diz-hoteisrio" },
+  copa: { nome: "Governo Federal, Copa 2027", url: "https://www.gov.br/copa2027/pt-br/noticias/central/copa-do-mundo-feminina-2027-tem-horarios-e-confrontos-definidos-nas-oito-cidades-sede-brasileiras" },
+  rir: { nome: "Rock in Rio 2026, via Terra", url: "https://www.terra.com.br/diversao/musica/rock-in-rio/rock-in-rio-2026-gera-impacto-de-r-336-bilhoes-e-confirma-proxima-edicao-para-2028,aa0225c3e7018a3d83f56922fbb0661cziyw7e3o.html" },
+  ws: { nome: "Web Summit Rio", url: "https://rio.websummit.com/blog/news/record-breaking-web-summit-rio-welcomes-largest-ever-gathering-with-40287-attendees-and-1572-startups/" },
+  ro: { nome: "Rio Open 2027, Visit Rio", url: "https://visitrio.com.br/evento/rio-open-2027/" },
+  fz: { nome: "FipeZAP ago/2026, via Forbes", url: "https://forbes.com.br/forbes-money/forbes-real-estate/2026/09/bairros-metro-quadrado-mais-caro-brasil/" },
+  tij: { nome: "ICMBio, via PANROTAS", url: "https://www.panrotas.com.br/mercado/destinos/2026/04/parque-nacional-da-tijuca-rj-bate-recorde-e-se-aproxima-de-5-mi-de-visitantes-em-2025_227590.html" },
+  bon: { nome: "Parque Bondinho, via Diário do Rio", url: "https://diariodorio.com/parque-bondinho-pao-de-acucar-celebra-113-anos-com-festa-musica-e-acoes-de-sustentabilidade/" },
+  sap: { nome: "Rio Carnaval 2027, via Diário do Rio", url: "https://diariodorio.com/grupo-especial-do-carnaval-rio-2027-tem-ordem-dos-desfiles-definida-em-festa-na-cidade-do-samba/" }
+};
 
 /* Avaliações do Google. Inglês e espanhol são traduções (a página avisa). */
 window.DEPOIMENTOS = [

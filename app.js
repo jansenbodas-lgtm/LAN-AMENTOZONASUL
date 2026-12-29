@@ -99,9 +99,9 @@
   const rioHTML = (e) => `
     <section class="rio" ${e ? `style="--foto:url(${foto(e, e.fotos.rio)})"` : ""}>
       <div class="wrap rio-in">
-        <div class="rio-txt"><span class="k">${t("rioK")}</span><h2>${t("rioT")}</h2><p>${t("rioP")}</p></div>
-        <dl class="rio-n">${[1, 2, 3].map((i) => `<div><dt>${t("rio" + i + "n")}</dt><dd>${t("rio" + i)}</dd></div>`).join("")}</dl>
-        <p class="fonte">${t("fonte")}: <a href="${window.FONTE_TURISMO.url}" target="_blank" rel="noopener">${window.FONTE_TURISMO.nome}</a></p>
+        <div class="rio-txt"><span class="k">${t("rioK")}</span><h2>${e ? esc(L(e.voz.rioT)) : t("rioT")}</h2><p>${e ? esc(L(e.voz.rioP)) : t("rioP")}</p></div>
+        <dl class="rio-n">${(e ? e.voz.rio.map((x) => [L(x[0]), L(x[1])]) : [1, 2, 3].map((i) => [t("rio" + i + "n"), t("rio" + i)])).map((x) => `<div><dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd></div>`).join("")}</dl>
+        <p class="fonte">${t("fonte")}: ${[...new Set(e ? e.voz.rio.map((x) => x[2]) : ["tur"])].map((k) => `<a href="${window.FONTES[k].url}" target="_blank" rel="noopener">${window.FONTES[k].nome}</a>`).join(" · ")}</p>
       </div>
     </section>`;
 
@@ -189,6 +189,7 @@
     rio: '<svg viewBox="0 0 1200 420" preserveAspectRatio="none"><path d="M-40 0 C30 90 -90 170 -10 250 S-30 360 20 420 M24 0 C94 90 -26 170 54 250 S34 360 84 420 M88 0 C158 90 38 170 118 250 S98 360 148 420 M152 0 C222 90 102 170 182 250 S162 360 212 420 M216 0 C286 90 166 170 246 250 S226 360 276 420 M280 0 C350 90 230 170 310 250 S290 360 340 420 M344 0 C414 90 294 170 374 250 S354 360 404 420 M408 0 C478 90 358 170 438 250 S418 360 468 420 M472 0 C542 90 422 170 502 250 S482 360 532 420 M536 0 C606 90 486 170 566 250 S546 360 596 420 M600 0 C670 90 550 170 630 250 S610 360 660 420 M664 0 C734 90 614 170 694 250 S674 360 724 420 M728 0 C798 90 678 170 758 250 S738 360 788 420 M792 0 C862 90 742 170 822 250 S802 360 852 420 M856 0 C926 90 806 170 886 250 S866 360 916 420 M920 0 C990 90 870 170 950 250 S930 360 980 420 M984 0 C1054 90 934 170 1014 250 S994 360 1044 420 M1048 0 C1118 90 998 170 1078 250 S1058 360 1108 420 M1112 0 C1182 90 1062 170 1142 250 S1122 360 1172 420 M1176 0 C1246 90 1126 170 1206 250 S1186 360 1236 420"/></svg>',
     oba: '<svg viewBox="0 0 1200 200" preserveAspectRatio="xMidYMax slice"><path d="M-100 200 V100 A100 100 0 0 1 100 100 V200 M0 200 V100 A100 100 0 0 1 200 100 V200 M100 200 V100 A100 100 0 0 1 300 100 V200 M200 200 V100 A100 100 0 0 1 400 100 V200 M300 200 V100 A100 100 0 0 1 500 100 V200 M400 200 V100 A100 100 0 0 1 600 100 V200 M500 200 V100 A100 100 0 0 1 700 100 V200 M600 200 V100 A100 100 0 0 1 800 100 V200 M700 200 V100 A100 100 0 0 1 900 100 V200 M800 200 V100 A100 100 0 0 1 1000 100 V200 M900 200 V100 A100 100 0 0 1 1100 100 V200 M1000 200 V100 A100 100 0 0 1 1200 100 V200 M1100 200 V100 A100 100 0 0 1 1300 100 V200"/></svg>',
     lazur: '<svg viewBox="0 0 1200 300" preserveAspectRatio="none"><path d="M0 90 C150 0 250 0 400 90 S650 180 800 90 S1050 0 1200 90 M0 180 C150 90 250 90 400 180 S650 270 800 180 S1050 90 1200 180 M0 270 C150 180 250 180 400 270 S650 360 800 270 S1050 180 1200 270"/></svg>',
+    jaguaripe: '<svg viewBox="0 0 600 420"><path d="M60 420 V0 M200 420 V0 M340 420 V0 M480 420 V0 M0 80 L600 20 M0 180 L600 120 M0 280 L600 220 M0 380 L600 320"/></svg>',
     dias: '<svg viewBox="0 0 900 420"><path d="M0 60 H640 A120 120 0 0 1 760 180 V420 M0 130 H620 A90 90 0 0 1 710 220 V420 M0 200 H600 A60 60 0 0 1 660 260 V420 M0 270 H580 A30 30 0 0 1 610 300 V420"/></svg>',
     hum: '<svg viewBox="0 0 600 240"><path d="M0 238 H600 M60 238 V90 A60 60 0 0 1 180 90 V238 M240 238 V90 A60 60 0 0 1 360 90 V238 M420 238 V90 A60 60 0 0 1 540 90 V238"/></svg>'
   };
@@ -198,7 +199,7 @@
     return `<section class="cap ${c.forma} ${i % 2 ? "inv" : ""}"><div class="wrap cap-grid"><div class="cap-fotos">${c.fotos.map((k, j) => `<figure class="f${j + 1}">${img(e, k)}</figure>`).join("")}</div>${txt}</div></section>`;
   };
   // vendido: o 1º botão vira lista de espera e o 2º leva ao projeto em `alternativa`
-  const cta = (e, k = "quero", tipo = "", cls = "btn-acc") => vendido(e) && k === "receber" && emp(e.alternativa) ? `<a class="btn ${cls}" href="${url(e.alternativa)}">${t("conhecer", { e: emp(e.alternativa).nome })}</a>` : `<button class="btn ${cls}" type="button" data-lead="${e.slug}" data-tipo="${tipo}">${t(vendido(e) ? "espera" : k)}</button>`;
+  const cta = (e, k = "quero", tipo = "", cls = "btn-acc") => vendido(e) && k === "receber" && emp(e.alternativa) ? `<a class="btn ${cls}" href="${url(e.alternativa)}">${t("conhecer", { e: emp(e.alternativa).nome })}</a>` : `<button class="btn ${cls}" type="button" data-lead="${e.slug}" data-tipo="${tipo}">${vendido(e) ? t("espera") : esc(L(e.voz[k]))}</button>`;
 
   function pagina(e) {
     const th = e.tema, S = (x) => document.body.style.setProperty(...x);
@@ -226,7 +227,7 @@
       ${caps.slice(0, 2).join("")}
       <section class="nums"><dl class="wrap">${e.numeros.map((n) => `<div><dt>${esc(lang === "en" ? n.n.replace("9.300", "9,300").replace("2 e 3", "2 & 3").replace("Nº", "No.") : lang === "es" ? n.n.replace(" e ", " y ") : n.n)}</dt><dd>${esc(L(n.t))}</dd></div>`).join("")}</dl></section>
       ${caps.slice(2).join("")}
-      <section class="gal"><div class="wrap gal-head"><div><span class="k">${t("galK")}</span><h2>${t("galT")}</h2></div><div class="gal-nav"><button type="button" data-g="-1" aria-label="${t("ant")}">←</button><button type="button" data-g="1" aria-label="${t("prox")}">→</button></div></div>
+      <section class="gal"><div class="wrap gal-head"><div><span class="k">${t("galK")}</span><h2>${esc(L(e.voz.gal))}</h2></div><div class="gal-nav"><button type="button" data-g="-1" aria-label="${t("ant")}">←</button><button type="button" data-g="1" aria-label="${t("prox")}">→</button></div></div>
         <div class="gal-faixa" id="faixa" tabindex="0" aria-label="${t("galK")}">${e.galeria.map((k) => `<button type="button" data-zoom="${foto(e, k)}" aria-label="${t("ampliar")}">${img(e, k, 'loading="lazy"', "(max-width:900px) 85vw, 640px")}</button>`).join("")}</div>
         <p class="wrap mini">${t("galNota")}</p></section>
       ${rioHTML(e)}
@@ -235,25 +236,21 @@
         ${e.fluxo.length ? `<div class="fluxo"><h3>${t("fluxoT")}</h3>${refs.length > 1 ? `<label><span>${t("fluxoU")}</span><select id="fluxoSel">${refs.map((r, i) => `<option value="${r.v}" ${i === ini ? "selected" : ""}>${esc(r.r)} · ${brl(r.v)}</option>`).join("")}</select></label>` : `<p class="fluxo-ref">${esc(refs[0].r)}: <b>${brl(refs[0].v)}</b></p>`}<div id="fluxo"></div><p class="mini">${t("fluxoN", { m: mes })}</p></div>`
         : `<figure class="inv-foto">${img(e, e.galeria[4])}</figure>`}
       </div></section>
-      ${e.precoDe && e.fluxo.length ? `<section class="sim"><div class="wrap sim-grid"><div><span class="k">${t("simK")}</span><h2>${t("simT")}</h2><p>${t("simP")}</p><div class="sim-ctl">
-        ${[["preco", "simPreco", 500000, 9000000, 10000, e.precoDe], ["diaria", "simDiaria", 200, 4000, 10, e.simDiaria || 800], ["ocup", "simOcup", 20, 95, 5, 60], ["custo", "simCusto", 10, 60, 5, 30]].map(([id, r, a, b, s, v]) => `<label><span>${t(r)}<output id="o-${id}"></output></span><input type="range" id="s-${id}" min="${a}" max="${b}" step="${s}" value="${v}"></label>`).join("")}</div></div>
-        <div class="sim-out" aria-live="polite"><div><small>${t("simBruta")}</small><b id="r-bruta"></b></div><div><small>${t("simLiq")}</small><b id="r-liq"></b></div><div class="g"><small>${t("simAno")}</small><b id="r-ano"></b><span id="r-pct"></span></div></div>
-        <p class="mini sim-nota">${t("simN")}</p></div></section>` : ""}
-      <section class="plantas" id="plantas"><div class="wrap"><span class="k">${t("plK")}</span><h2>${t("plT")}</h2>
+      <section class="plantas" id="plantas"><div class="wrap"><span class="k">${t("plK")}</span><h2>${esc(L(e.voz.pl))}</h2>
         <div class="abas" role="group" aria-label="${t("plK")}">${e.plantas.map((p, i) => `<button type="button" data-pl="${i}" aria-pressed="${!i}">${esc(L(p.nome))}</button>`).join("")}</div>
         <button class="pl-foto" type="button" id="plFoto" aria-label="${t("ampliar")}"><img alt="" id="plImg"></button>
-        <div class="tipos">${e.tipos.map((x) => `<div><h3>${esc(L(x.nome))}</h3><span>${x.area}</span><p>${x.preco ? `<small>${t(e.precoTipo === "ref" ? "referencia" : "aPartir")}</small> ${brl(x.preco)}` : t(semPreco(e))}</p><button class="linkish" type="button" data-lead="${e.slug}" data-tipo="${x.id}">${t(vendido(e) ? "avisar" : "plBtn")} →</button></div>`).join("")}</div>
+        <div class="tipos">${e.tipos.map((x) => `<div><h3>${esc(L(x.nome))}</h3><span>${x.area}</span><p>${x.preco ? `<small>${t(e.precoTipo === "ref" ? "referencia" : "aPartir")}</small> ${brl(x.preco)}` : t(semPreco(e))}</p><button class="linkish" type="button" data-lead="${e.slug}" data-tipo="${x.id}">${vendido(e) ? t("avisar") : esc(L(e.voz.planta))} →</button></div>`).join("")}</div>
       </div></section>
       <section class="frase">${img(e, e.frase.foto, 'loading="lazy"', "100vw")}<p class="wrap">${esc(L(e.frase.t))}</p></section>
-      <section class="esc" id="precos"><div class="wrap esc-grid"><div><span class="k">${t("escK")}</span><h2>${esc(L(e.escassez.t))}</h2><p>${esc(L(e.escassez.p))}</p>${cta(e, "quero", "", "btn-claro")}</div>
+      <section class="esc" id="precos"><div class="wrap esc-grid"><div><span class="k">${esc(L(e.voz.esc))}</span><h2>${esc(L(e.escassez.t))}</h2><p>${esc(L(e.escassez.p))}</p>${cta(e, "quero", "", "btn-claro")}</div>
         <dl>${e.escassez.itens.map((i) => `<div><dt>${i[0]}</dt><dd>${esc(L(i[1]))}</dd></div>`).join("")}</dl></div>
         ${e.unidades.length ? `<div class="wrap tab"><h3>${t("tabT")}</h3><div class="tab-x"><table class="${e.unidades.length > 7 ? "curta" : ""}" id="tab"><thead><tr><th>${t("tabU")}</th><th>${t("tabTipo")}</th><th>${t("tabA")}</th><th>${t("tabV")}</th><th></th></tr></thead><tbody>${[...e.unidades].sort((a, b) => a[3] - b[3]).map((u) => `<tr><td>${u[0]}</td><td>${esc(tipoNome(u[1]))}</td><td>${u[2] ? area(u[2]) : t("consulta")}</td><td><b>${brl(u[3])}</b></td><td><button class="linkish" type="button" data-lead="${e.slug}" data-tipo="${u[1]}" data-unid="${u[0]}">${t("tabQ")} →</button></td></tr>`).join("")}</tbody></table></div>
           ${e.unidades.length > 7 ? `<button class="btn btn-line" type="button" id="tabMais">${t("tabMais", { n: e.unidades.length })}</button>` : ""}<p class="mini">${t("tabN", { m: mes })}</p></div>` : ""}
       </section>
-      <section class="vida"><div class="wrap vida-grid"><div><span class="k">${t("lazK")}</span><ul class="laz">${e.lazer.map((x) => `<li>${esc(L(x))}</li>`).join("")}</ul></div>
+      <section class="vida"><div class="wrap vida-grid"><div><span class="k">${esc(L(e.voz.laz))}</span><ul class="laz">${e.lazer.map((x) => `<li>${esc(L(x))}</li>`).join("")}</ul></div>
         <div><span class="k">${t("locK")}</span><ul class="perto">${e.perto.map((p) => `<li><span>${esc(L(p[0]))}</span><b>${esc(L(p[1]))}</b></li>`).join("")}</ul><p class="end">${esc(e.endereco)}</p><a class="linkish" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.mapa)}" target="_blank" rel="noopener">${t("mapa")} →</a></div></div></section>
       <section class="fim">${img(e, e.fotos.final, 'loading="lazy"', "100vw")}<div class="wrap">${logo(e)}<h2>${esc(L(e.fim.t))}</h2><p>${esc(L(e.fim.p))}</p>${cta(e)}</div></section>
-      <section class="outros"><div class="wrap"><h2>${t("outros")}</h2><div class="outros-g">${EMPS.filter((o) => o !== e).map((o) => `<a href="${url(o.slug)}" style="--e:${o.tema.escuro}">${img(o, o.fotos.capa, 'loading="lazy"', "(max-width:900px) 50vw, 25vw")}${logo(o)}<small>${esc(o.bairro)}</small></a>`).join("")}</div>
+      <section class="outros"><div class="wrap"><h2>${esc(L(e.voz.outros))}</h2><div class="outros-g">${EMPS.filter((o) => o !== e).map((o) => `<a href="${url(o.slug)}" style="--e:${o.tema.escuro}">${img(o, o.fotos.capa, 'loading="lazy"', "(max-width:900px) 50vw, 25vw")}${logo(o)}<small>${esc(o.bairro)}</small></a>`).join("")}</div>
         <p class="mini">${esc(t("incorpT", { i: lang === "en" ? e.incorporadora.replace(" e ", " and ") : lang === "es" ? e.incorporadora.replace(" e ", " y ") : e.incorporadora, a: L(e.arquitetura) }))} ${esc(L(e.legal))} ${t("legal")}</p></div></section>
       <div class="fixo"><span>${precoTxt(e)}</span>${cta(e)}</div>`;
 
@@ -268,17 +265,8 @@
     if (e.fluxo.length) {
       const mostra = (v) => { $("#fluxo").innerHTML = `<div class="barra" aria-hidden="true">${e.fluxo.map((p, i) => `<i style="flex:${p.pct};--o:${1 - i * .11}"></i>`).join("")}</div><ul>${e.fluxo.map((p) => `<li><span>${esc(L(p.nome))}</span><small>${nf(p.pct)}%</small><b>${brl(v * p.pct / 100)}</b></li>`).join("")}</ul>`; };
       const s = $("#fluxoSel"); mostra(s ? +s.value : e.precoDe);
-      if (s) s.onchange = () => { mostra(+s.value); $("#s-preco").value = s.value; sim(); };
+      if (s) s.onchange = () => { mostra(+s.value); };
     }
-    // simulador
-    function sim() {
-      const v = (id) => +$("#s-" + id).value, preco = v("preco"), d = v("diaria"), o = v("ocup"), c = v("custo");
-      $("#o-preco").textContent = brl(preco); $("#o-diaria").textContent = brl(d); $("#o-ocup").textContent = o + "%"; $("#o-custo").textContent = c + "%";
-      const ano = d * 365 * o / 100, liq = ano * (1 - c / 100);
-      $("#r-bruta").textContent = brl(ano / 12); $("#r-liq").textContent = brl(liq / 12); $("#r-ano").textContent = brl(liq);
-      $("#r-pct").textContent = nf(liq / preco * 100, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + "% " + t("simPct");
-    }
-    if ($(".sim")) { $$(".sim input").forEach((i) => i.oninput = sim); sim(); }
     // ?ver=plantas|precos: links dos anúncios que abrem direto na seção
     const ver = new URLSearchParams(location.search).get("ver"); if (/^(plantas|precos)$/.test(ver)) setTimeout(() => $("#" + ver).scrollIntoView(), 300);
   }

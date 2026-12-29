@@ -2,6 +2,7 @@
 :root{--e:#0A3A5E;--a:#A9D8F0;--ink:#0B2E4A;--real:#0C6799;--papel:#EDF4F8;--papel2:#D6E8F4;--claro:#fff;--ft:"Tenor Sans";--fc:"Manrope";--wa:#137A3C;--topo:64px;color-scheme:light}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:var(--topo)}
+#lazer,#local,#precos .tab{scroll-margin-top:28px}
 body{margin:0;background:var(--papel);color:var(--ink);font:400 17px/1.65 var(--fc),system-ui,sans-serif;overflow-x:hidden}
 img{max-width:100%;display:block}
 [hidden]{display:none!important}
@@ -292,6 +293,17 @@ footer .wrap{padding-block:34px;display:flex;flex-wrap:wrap;gap:14px 32px;align-
 .tab .linkish{color:#fff;padding:0}
 .tab .btn{margin-top:22px}
 .tab .mini{margin-top:18px;opacity:1}
+/* celular: cada unidade em duas linhas, com o valor sempre à vista */
+@media (max-width:640px){
+.tab table{min-width:0;display:block}.tab tbody{display:block}
+.tab thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tab tbody tr{display:grid;grid-template-columns:2.8em minmax(0,1fr) auto;gap:2px 10px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.28)}
+.tab tbody td{padding:0;border:0}
+.tab td:nth-child(3){grid-column:2;grid-row:2;font-size:.92em}
+.tab td:nth-child(4),.tab td:nth-child(5){grid-column:3;text-align:right;white-space:nowrap}
+.tab td:nth-child(4){grid-row:1}.tab td:nth-child(5){grid-row:2}
+.t-arc .esc .tab tbody tr{border-color:rgba(44,65,71,.28)}
+}
 
 .vida-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,96px);padding-block:clamp(64px,9vw,130px)}
 .laz{columns:2 220px;column-gap:36px}

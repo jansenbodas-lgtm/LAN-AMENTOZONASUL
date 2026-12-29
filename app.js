@@ -280,7 +280,7 @@
       if (s) s.onchange = () => { mostra(+s.value); };
     }
     // ?ver=plantas|precos|fotos|pagamento|lazer|local: links dos anúncios que abrem direto na seção
-    irPara({ plantas: "#plantas", precos: "#precos", fotos: "#fotos", pagamento: "#pagamento", lazer: "#lazer", local: "#local" }[busca.get("ver")]);
+    irPara({ plantas: "#plantas", precos: $("#precos .tab") ? "#precos .tab" : "#precos", fotos: "#fotos", pagamento: "#pagamento", lazer: "#lazer", local: "#local" }[busca.get("ver")]);
   }
 
   /* ---------- foto ampliada ---------- */
